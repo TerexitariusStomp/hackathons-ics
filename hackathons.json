@@ -110,6 +110,40 @@
       "tags": ["ethereum", "longevity", "irl"]
     },
     {
+      "slug": "meta-earth-harbor-hackathon",
+      "title": "Meta Earth HARBOR Hackathon",
+      "url": "https://www.mec.me/en-US/hackathon/harbor",
+      "start": "2026-11-16",
+      "end": "2027-01-05",
+      "reg_deadline": "2026-11-27T15:59:00Z",
+      "sub_deadline": "2027-01-05",
+      "location": "Online",
+      "prize": "$100,000 USDT (1st $40k / 2nd $30k / 3rd 2x$10k + outstanding awards)",
+      "tags": ["web3", "usdt", "meta-earth"]
+    },
+    {
+      "slug": "hackerrank-orchestrate-dec2026",
+      "title": "HackerRank Orchestrate (Holiday Edition)",
+      "url": "https://www.hackerrank.com/hackerrank-orchestrate-december26",
+      "start": "2026-12-12T12:30:00Z",
+      "end": "2026-12-13T13:30:00Z",
+      "sub_deadline": "2026-12-13T12:30:00Z",
+      "location": "Online (+Bangalore in-person option)",
+      "prize": "$1,200 1st; $300 for 2nd–5th",
+      "tags": ["ai-agents", "24h", "sprint"]
+    },
+    {
+      "slug": "cmc-api-hackathon-round2",
+      "title": "Build with CMC: API Hackathon",
+      "url": "https://coinmarketcap.com/api/resources/api-hackathon-2026-11/",
+      "start": "2026-11-18",
+      "end": "2026-12-09",
+      "sub_deadline": "2026-12-09",
+      "location": "Online",
+      "prize": "Non-cash: top 3 win 1yr CMC API access (Pro/Growth/Startup); swag top 30",
+      "tags": ["crypto", "api", "agents"]
+    },
+    {
       "slug": "terminal3-build-scale-grant",
       "title": "Terminal 3 Build+Scale Agent Grant",
       "url": "https://dorahacks.io/hackathon/t3-build-scale-grant",

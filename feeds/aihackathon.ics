@@ -1,0 +1,1063 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hackathons-ics//hackathon-megaplan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon Megaplan — aihackathon
+BEGIN:VEVENT
+SUMMARY:[NEW] AMD AI League — build window
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20261202
+UID:hack-aih-amd-ai-league-window@hackathons-ics
+DESCRIPTION:Prize: $5\\\,000 — League leaderboard top three: $2\\\,500 /
+  $1\\\,500 / $1\\\,000. Each of six Matches also pays $500 cash and $250 i
+ n GPU credits\\\, with $100 credits for the top 50 valid entries. A separa
+ te referral board pays $1\\\,000 / $600 / $400. · Tags: open\\\, lablab 
+ · Source: aihackathon
+LOCATION:Online
+URL:https://lablab.ai/ai-hackathons/amd-lablab-ai-academy-challenge
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: AMD AI League submissions
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+UID:hack-aih-amd-ai-league-sub@hackathons-ics
+DESCRIPTION:Prize: $5\\\,000 — League leaderboard top three: $2\\\,500 /
+  $1\\\,500 / $1\\\,000. Each of six Matches also pays $500 cash and $250 i
+ n GPU credits\\\, with $100 credits for the top 50 valid entries. A separa
+ te referral board pays $1\\\,000 / $600 / $400. · Tags: open\\\, lablab 
+ · Source: aihackathon
+LOCATION:Online
+URL:https://lablab.ai/ai-hackathons/amd-lablab-ai-academy-challenge
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Alipay Agent Emergence Awards 2026: First Round — build wi
+ ndow
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20261206
+UID:hack-aih-alipay-agent-emergence-2026-window@hackathons-ics
+DESCRIPTION:Prize: First round: the top 200 entries each get a creative in
+ centive worth CNY 5\\\,000\\\; the rules do not say it is cash. The annual
+  best agent\\\, chosen in late 2027 from all rounds\\\, wins CNY 1\\\,000
+ \\\,000. · Tags: agents\\\, alipay · Source: aihackathon
+LOCATION:Online
+URL:https://emerge.alipay.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Alipay Agent Emergence Awards 2026: First Round su
+ bmissions
+DTSTART:20261205T160000Z
+DTEND:20261205T170000Z
+UID:hack-aih-alipay-agent-emergence-2026-sub@hackathons-ics
+DESCRIPTION:Prize: First round: the top 200 entries each get a creative in
+ centive worth CNY 5\\\,000\\\; the rules do not say it is cash. The annual
+  best agent\\\, chosen in late 2027 from all rounds\\\, wins CNY 1\\\,000
+ \\\,000. · Tags: agents\\\, alipay · Source: aihackathon
+LOCATION:Online
+URL:https://emerge.alipay.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Enveda CASMI 2026 - Molecule ID From Mass Spectra — build 
+ window
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20261215
+UID:hack-aih-enveda-casmi-2026-window@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 total cash prizes: $16\\\,000 / $12\\\,000 /
+  $9\\\,000 / $7\\\,000 / $6\\\,000 for 1st through 5th place. · Tags: ind
+ ustry\\\, kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-sp
+ ectra
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Enveda CASMI 2026 - Molecule ID From Mass Spectra 
+ registration
+DTSTART:20261207T235900Z
+DTEND:20261208T005900Z
+UID:hack-aih-enveda-casmi-2026-reg@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 total cash prizes: $16\\\,000 / $12\\\,000 /
+  $9\\\,000 / $7\\\,000 / $6\\\,000 for 1st through 5th place. · Tags: ind
+ ustry\\\, kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-sp
+ ectra
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Enveda CASMI 2026 - Molecule ID From Mass Spectra 
+ submissions
+DTSTART:20261214T235900Z
+DTEND:20261215T005900Z
+UID:hack-aih-enveda-casmi-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 total cash prizes: $16\\\,000 / $12\\\,000 /
+  $9\\\,000 / $7\\\,000 / $6\\\,000 for 1st through 5th place. · Tags: ind
+ ustry\\\, kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-sp
+ ectra
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Gemma 4 Developer Agent Competition — build window
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20261203
+UID:hack-aih-kaggle-gemma4-agent-window@hackathons-ics
+DESCRIPTION:Prize: $65\\\,000 in cash: $37\\\,000 / $18\\\,000 / $10\\\,00
+ 0. A separate paper track offers $35\\\,000\\\, and a $10\\\,000 bonus goe
+ s to the best entry built on Gemma E2B or E4B. · Tags: agents\\\, kaggle 
+ · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/gemma-4-developer-agent
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Gemma 4 Developer Agent Competition registration
+DTSTART:20261125T235900Z
+DTEND:20261126T005900Z
+UID:hack-aih-kaggle-gemma4-agent-reg@hackathons-ics
+DESCRIPTION:Prize: $65\\\,000 in cash: $37\\\,000 / $18\\\,000 / $10\\\,00
+ 0. A separate paper track offers $35\\\,000\\\, and a $10\\\,000 bonus goe
+ s to the best entry built on Gemma E2B or E4B. · Tags: agents\\\, kaggle 
+ · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/gemma-4-developer-agent
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Gemma 4 Developer Agent Competition submissions
+DTSTART:20261202T235900Z
+DTEND:20261203T005900Z
+UID:hack-aih-kaggle-gemma4-agent-sub@hackathons-ics
+DESCRIPTION:Prize: $65\\\,000 in cash: $37\\\,000 / $18\\\,000 / $10\\\,00
+ 0. A separate paper track offers $35\\\,000\\\, and a $10\\\,000 bonus goe
+ s to the best entry built on Gemma E2B or E4B. · Tags: agents\\\, kaggle 
+ · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/gemma-4-developer-agent
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Smart Buildings Competition — build window
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20270116
+UID:hack-aih-neurips-2026-smart-buildings-window@hackathons-ics
+DESCRIPTION:Prize: $40\\\,000 total cash prizes: $25\\\,000 main leaderboa
+ rd ($5\\\,750 / $3\\\,750 / $3\\\,000 / five at $2\\\,500) and $15\\\,000 
+ paper track ($10\\\,000 final papers due Jan 15: $3\\\,000 / $1\\\,750 / $
+ 750 / nine at $500\\\; Nov 13 poster round closed). · Tags: industry\\\, 
+ kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/neurips-2026-smart-buildings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Smart Buildings Competition registration
+DTSTART:20270103T235900Z
+DTEND:20270104T005900Z
+UID:hack-aih-neurips-2026-smart-buildings-reg@hackathons-ics
+DESCRIPTION:Prize: $40\\\,000 total cash prizes: $25\\\,000 main leaderboa
+ rd ($5\\\,750 / $3\\\,750 / $3\\\,000 / five at $2\\\,500) and $15\\\,000 
+ paper track ($10\\\,000 final papers due Jan 15: $3\\\,000 / $1\\\,750 / $
+ 750 / nine at $500\\\; Nov 13 poster round closed). · Tags: industry\\\, 
+ kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/neurips-2026-smart-buildings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Smart Buildings Competition submissions
+DTSTART:20270115T235900Z
+DTEND:20270116T005900Z
+UID:hack-aih-neurips-2026-smart-buildings-sub@hackathons-ics
+DESCRIPTION:Prize: $40\\\,000 total cash prizes: $25\\\,000 main leaderboa
+ rd ($5\\\,750 / $3\\\,750 / $3\\\,000 / five at $2\\\,500) and $15\\\,000 
+ paper track ($10\\\,000 final papers due Jan 15: $3\\\,000 / $1\\\,750 / $
+ 750 / nine at $500\\\; Nov 13 poster round closed). · Tags: industry\\\, 
+ kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/neurips-2026-smart-buildings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Manycore Aholo Global 3D AI Hackathon — build window
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261120
+UID:hack-aih-aholo-global-3d-ai-2026-window@hackathons-ics
+DESCRIPTION:Prize: $47\\\,971 — CNY 320\\\,000 total prize pool (about $
+ 47\\\,971 at 6.6707 CNY/USD\\\; page states approx. $47\\\,900): ¥100\\\,
+ 000 Special Award\\\, ¥50\\\,000 First\\\, 2×¥30\\\,000 Second\\\, 3×
+ ¥10\\\,000 Third\\\, and 12×¥5\\\,000 Application/Creativity/Popularity
+  awards (listed awards sum to ¥300\\\,000). · Tags: video-image\\\, ahol
+ o · Source: aihackathon
+LOCATION:Online
+URL:https://www.aholo.ai/hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Manycore Aholo Global 3D AI Hackathon submissions
+DTSTART:20261119T110000Z
+DTEND:20261119T120000Z
+UID:hack-aih-aholo-global-3d-ai-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $47\\\,971 — CNY 320\\\,000 total prize pool (about $
+ 47\\\,971 at 6.6707 CNY/USD\\\; page states approx. $47\\\,900): ¥100\\\,
+ 000 Special Award\\\, ¥50\\\,000 First\\\, 2×¥30\\\,000 Second\\\, 3×
+ ¥10\\\,000 Third\\\, and 12×¥5\\\,000 Application/Creativity/Popularity
+  awards (listed awards sum to ¥300\\\,000). · Tags: video-image\\\, ahol
+ o · Source: aihackathon
+LOCATION:Online
+URL:https://www.aholo.ai/hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Google Quantum AI - Verifiable Quantum Circuit Compilation 
+ — build window
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20270121
+UID:hack-aih-google-verifiable-quantum-circuit-compilation-2027-window@hac
+ kathons-ics
+DESCRIPTION:Prize: $150\\\,000 — Total cash prizes: USD 150\\\,000 ($150
+ \\\,000 total prize pool: $90\\\,000 final leaderboard ($50\\\,000 1st\\\,
+  $25\\\,000 2nd\\\, $10\\\,000 3rd\\\, $5\\\,000 4th-6th)\\\, $10\\\,000 m
+ id-competition milestone\\\, $10\\\,000 longest leader\\\, and $30\\\,000 
+ single task performance prizes.)\\\; Credits (unknown): amount not stated 
+ (Not stated on the event page.) · Tags: vibe-coding\\\, agents\\\, kaggle
+  · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
+ compilation
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Google Quantum AI - Verifiable Quantum Circuit Com
+ pilation registration
+DTSTART:20270113T235900Z
+DTEND:20270114T005900Z
+UID:hack-aih-google-verifiable-quantum-circuit-compilation-2027-reg@hackat
+ hons-ics
+DESCRIPTION:Prize: $150\\\,000 — Total cash prizes: USD 150\\\,000 ($150
+ \\\,000 total prize pool: $90\\\,000 final leaderboard ($50\\\,000 1st\\\,
+  $25\\\,000 2nd\\\, $10\\\,000 3rd\\\, $5\\\,000 4th-6th)\\\, $10\\\,000 m
+ id-competition milestone\\\, $10\\\,000 longest leader\\\, and $30\\\,000 
+ single task performance prizes.)\\\; Credits (unknown): amount not stated 
+ (Not stated on the event page.) · Tags: vibe-coding\\\, agents\\\, kaggle
+  · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
+ compilation
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Google Quantum AI - Verifiable Quantum Circuit Com
+ pilation submissions
+DTSTART:20270120T235900Z
+DTEND:20270121T005900Z
+UID:hack-aih-google-verifiable-quantum-circuit-compilation-2027-sub@hackat
+ hons-ics
+DESCRIPTION:Prize: $150\\\,000 — Total cash prizes: USD 150\\\,000 ($150
+ \\\,000 total prize pool: $90\\\,000 final leaderboard ($50\\\,000 1st\\\,
+  $25\\\,000 2nd\\\, $10\\\,000 3rd\\\, $5\\\,000 4th-6th)\\\, $10\\\,000 m
+ id-competition milestone\\\, $10\\\,000 longest leader\\\, and $30\\\,000 
+ single task performance prizes.)\\\; Credits (unknown): amount not stated 
+ (Not stated on the event page.) · Tags: vibe-coding\\\, agents\\\, kaggle
+  · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
+ compilation
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Codegeist 2026 — build window
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261223
+UID:hack-aih-codegeist-2026-window@hackathons-ics
+DESCRIPTION:Prize: $120\\\,000 total pool across three tracks\\\, plus $1
+ \\\,500 bonus awards. Per-track amounts not read on the organizer post. ·
+  Tags: agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://codegeist2026.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Codegeist 2026 submissions
+DTSTART:20261222T200000Z
+DTEND:20261222T210000Z
+UID:hack-aih-codegeist-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $120\\\,000 total pool across three tracks\\\, plus $1
+ \\\,500 bonus awards. Per-track amounts not read on the organizer post. ·
+  Tags: agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://codegeist2026.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] 2026 Qoder Campus Creativity Competition — build window
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261201
+UID:hack-aih-qoder-campus-creativity-2026-window@hackathons-ics
+DESCRIPTION:Prize: $12\\\,465 — CNY 88\\\,500 in cash before tax (about 
+ $12\\\,465)\\\, split across three tracks: CNY 5\\\,000 / 3\\\,000 / 2\\\,
+ 000 / 500 per place. Each team can win only one cash prize. · Tags: vibe-
+ coding\\\, alibaba · Source: aihackathon
+LOCATION:Online
+URL:https://tianchi.aliyun.com/competition/entrance/532536/introduction
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: 2026 Qoder Campus Creativity Competition registrat
+ ion
+DTSTART:20261130T100000Z
+DTEND:20261130T110000Z
+UID:hack-aih-qoder-campus-creativity-2026-reg@hackathons-ics
+DESCRIPTION:Prize: $12\\\,465 — CNY 88\\\,500 in cash before tax (about 
+ $12\\\,465)\\\, split across three tracks: CNY 5\\\,000 / 3\\\,000 / 2\\\,
+ 000 / 500 per place. Each team can win only one cash prize. · Tags: vibe-
+ coding\\\, alibaba · Source: aihackathon
+LOCATION:Online
+URL:https://tianchi.aliyun.com/competition/entrance/532536/introduction
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: 2026 Qoder Campus Creativity Competition submissio
+ ns
+DTSTART:20261130T100000Z
+DTEND:20261130T110000Z
+UID:hack-aih-qoder-campus-creativity-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $12\\\,465 — CNY 88\\\,500 in cash before tax (about 
+ $12\\\,465)\\\, split across three tracks: CNY 5\\\,000 / 3\\\,000 / 2\\\,
+ 000 / 500 per place. Each team can win only one cash prize. · Tags: vibe-
+ coding\\\, alibaba · Source: aihackathon
+LOCATION:Online
+URL:https://tianchi.aliyun.com/competition/entrance/532536/introduction
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Kiroween 2026 — build window
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261205
+UID:hack-aih-kiroween-2026-window@hackathons-ics
+DESCRIPTION:Prize: $100\\\,000 total. Reported split: $30\\\,000 / $20\\\,
+ 000 / $10\\\,000 overall\\\, $5\\\,000 each for three category prizes\\\, 
+ plus student prizes. · Tags: vibe-coding\\\, devpost · Source: aihackath
+ on
+LOCATION:Online
+URL:https://kiroween.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Kiroween 2026 submissions
+DTSTART:20261204T220000Z
+DTEND:20261204T230000Z
+UID:hack-aih-kiroween-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $100\\\,000 total. Reported split: $30\\\,000 / $20\\\,
+ 000 / $10\\\,000 overall\\\, $5\\\,000 each for three category prizes\\\, 
+ plus student prizes. · Tags: vibe-coding\\\, devpost · Source: aihackath
+ on
+LOCATION:Online
+URL:https://kiroween.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] AI Agents for Founders Challenge — HETIC 2026 — build wi
+ ndow
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261219
+UID:hack-aih-ai-agents-for-founders-challenge-hetic-2026-31480-window@hack
+ athons-ics
+DESCRIPTION:Prize: $1\\\,108 — Total cash prizes: EUR 1\\\,000 (3 cash p
+ rizes) · Tags: agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://ai-agents-founders-hetic-26.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: AI Agents for Founders Challenge — HETIC 2026 su
+ bmissions
+DTSTART:20261218T220000Z
+DTEND:20261218T230000Z
+UID:hack-aih-ai-agents-for-founders-challenge-hetic-2026-31480-sub@hackath
+ ons-ics
+DESCRIPTION:Prize: $1\\\,108 — Total cash prizes: EUR 1\\\,000 (3 cash p
+ rizes) · Tags: agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://ai-agents-founders-hetic-26.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] AI OpenBuild — build window
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261212
+UID:hack-aih-ai-openbuild-31994-window@hackathons-ics
+DESCRIPTION:Prize: $150 — Total cash prizes: USD 150 (1 cash\\\, 1 other
+ ) · Tags: open\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://ai-openbuild.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: AI OpenBuild submissions
+DTSTART:20261211T044500Z
+DTEND:20261211T054500Z
+UID:hack-aih-ai-openbuild-31994-sub@hackathons-ics
+DESCRIPTION:Prize: $150 — Total cash prizes: USD 150 (1 cash\\\, 1 other
+ ) · Tags: open\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://ai-openbuild.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Zhihu Hackathon S3: Greater Bay Area Co-Creation Season — 
+ build window
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261208
+UID:hack-aih-zhihu-hackathon-s3-2026-window@hackathons-ics
+DESCRIPTION:Prize: $17\\\,989 — CNY 120\\\,000 total cash prize pool (ab
+ out $17\\\,989 at 6.6707 CNY/USD): Ultimate Hack awards (1st ¥30\\\,000\
+ \\, 2×¥10\\\,000\\\, 3×¥5\\\,000\\\, 9×¥1\\\,000 = ¥74\\\,000)\\\, 
+ Theme & Popularity awards (5×¥2\\\,000 = ¥10\\\,000)\\\, and stackable 
+ Campus Partner awards (¥2\\\,000 / ¥1\\\,000 / 2×¥500 / 2×¥300 for c
+ ampuses with ≥25 valid submissions)\\\, plus Zhihu internship fast-track
+  passes. · Tags: agents\\\, rag-search\\\, modelscope · Source: aihackat
+ hon
+LOCATION:Online
+URL:https://www.modelscope.cn/events/421/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB
+ %8D
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Zhihu Hackathon S3: Greater Bay Area Co-Creation S
+ eason registration
+DTSTART:20261204T155900Z
+DTEND:20261204T165900Z
+UID:hack-aih-zhihu-hackathon-s3-2026-reg@hackathons-ics
+DESCRIPTION:Prize: $17\\\,989 — CNY 120\\\,000 total cash prize pool (ab
+ out $17\\\,989 at 6.6707 CNY/USD): Ultimate Hack awards (1st ¥30\\\,000\
+ \\, 2×¥10\\\,000\\\, 3×¥5\\\,000\\\, 9×¥1\\\,000 = ¥74\\\,000)\\\, 
+ Theme & Popularity awards (5×¥2\\\,000 = ¥10\\\,000)\\\, and stackable 
+ Campus Partner awards (¥2\\\,000 / ¥1\\\,000 / 2×¥500 / 2×¥300 for c
+ ampuses with ≥25 valid submissions)\\\, plus Zhihu internship fast-track
+  passes. · Tags: agents\\\, rag-search\\\, modelscope · Source: aihackat
+ hon
+LOCATION:Online
+URL:https://www.modelscope.cn/events/421/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB
+ %8D
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Zhihu Hackathon S3: Greater Bay Area Co-Creation S
+ eason submissions
+DTSTART:20261207T020000Z
+DTEND:20261207T030000Z
+UID:hack-aih-zhihu-hackathon-s3-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $17\\\,989 — CNY 120\\\,000 total cash prize pool (ab
+ out $17\\\,989 at 6.6707 CNY/USD): Ultimate Hack awards (1st ¥30\\\,000\
+ \\, 2×¥10\\\,000\\\, 3×¥5\\\,000\\\, 9×¥1\\\,000 = ¥74\\\,000)\\\, 
+ Theme & Popularity awards (5×¥2\\\,000 = ¥10\\\,000)\\\, and stackable 
+ Campus Partner awards (¥2\\\,000 / ¥1\\\,000 / 2×¥500 / 2×¥300 for c
+ ampuses with ≥25 valid submissions)\\\, plus Zhihu internship fast-track
+  passes. · Tags: agents\\\, rag-search\\\, modelscope · Source: aihackat
+ hon
+LOCATION:Online
+URL:https://www.modelscope.cn/events/421/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB
+ %8D
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] ContextCon: Remember Everything — build window
+DTSTART:20261107T133000Z
+DTEND:20261107T143000Z
+UID:hack-aih-contextcon-remember-everything-2027-window@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 — Total cash prizes: USD 10\\\,000 · Tags
+ : agents\\\, rag-search\\\, hackerearth · Source: aihackathon
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/contextcon-remember-e
+ verything/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: ContextCon: Remember Everything registration
+DTSTART:20270117T173000Z
+DTEND:20270117T183000Z
+UID:hack-aih-contextcon-remember-everything-2027-reg@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 — Total cash prizes: USD 10\\\,000 · Tags
+ : agents\\\, rag-search\\\, hackerearth · Source: aihackathon
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/contextcon-remember-e
+ verything/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Google - Agent Harness on Physical-Engineering's Last Exam 
+ — build window
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20270106
+UID:hack-aih-physical-engineerings-last-exam-2027-window@hackathons-ics
+DESCRIPTION:Prize: $400\\\,000 — Total cash prizes: USD 400\\\,000 ($400
+ \\\,000 total cash prizes: $250\\\,000 for 1st place\\\, $100\\\,000 for 2
+ nd place\\\, and $50\\\,000 for 3rd place.)\\\; Credits (unknown): amount 
+ not stated (Not stated on the event page.) · Tags: agents\\\, kaggle · S
+ ource: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/physical-engineerings-last-exam
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Google - Agent Harness on Physical-Engineering's L
+ ast Exam submissions
+DTSTART:20270105T235900Z
+DTEND:20270106T005900Z
+UID:hack-aih-physical-engineerings-last-exam-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $400\\\,000 — Total cash prizes: USD 400\\\,000 ($400
+ \\\,000 total cash prizes: $250\\\,000 for 1st place\\\, $100\\\,000 for 2
+ nd place\\\, and $50\\\,000 for 3rd place.)\\\; Credits (unknown): amount 
+ not stated (Not stated on the event page.) · Tags: agents\\\, kaggle · S
+ ource: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/physical-engineerings-last-exam
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] #BuildHybridAI 2026 — build window
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261201
+UID:hack-aih-firebase-buildhybridai-window@hackathons-ics
+DESCRIPTION:Prize: $30\\\,000 in cash\\\, including a $10\\\,000 Grand Pri
+ ze and $3\\\,000 for the best app on each platform. The rest of the split 
+ is in the full rules\\\, which are not published yet. · Tags: robotics-ed
+ ge\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://firebasehybridaihackathon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: #BuildHybridAI 2026 submissions
+DTSTART:20261130T220000Z
+DTEND:20261130T230000Z
+UID:hack-aih-firebase-buildhybridai-sub@hackathons-ics
+DESCRIPTION:Prize: $30\\\,000 in cash\\\, including a $10\\\,000 Grand Pri
+ ze and $3\\\,000 for the best app on each platform. The rest of the split 
+ is in the full rules\\\, which are not published yet. · Tags: robotics-ed
+ ge\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://firebasehybridaihackathon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Open Agentic Web Challenge — build window
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20270112
+UID:hack-aih-open-agentic-web-challenge-32026-window@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 — Total cash prizes: USD 10\\\,000 (3 cash
+ \\\, 1 other) · Tags: agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://cognizant-agenticweb.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Open Agentic Web Challenge submissions
+DTSTART:20270111T160000Z
+DTEND:20270111T170000Z
+UID:hack-aih-open-agentic-web-challenge-32026-sub@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 — Total cash prizes: USD 10\\\,000 (3 cash
+ \\\, 1 other) · Tags: agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://cognizant-agenticweb.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] OBSCURA: Satellite AI Research Challenge — build window
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261125
+UID:hack-aih-obscura-satellite-ai-research-challenge-31775-2026-window@hac
+ kathons-ics
+DESCRIPTION:Prize: $50 — Total cash prizes: USD 50 (3 cash\\\, 1 other) 
+ · Tags: video-image\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://obscura.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: OBSCURA: Satellite AI Research Challenge submissio
+ ns
+DTSTART:20261124T150000Z
+DTEND:20261124T160000Z
+UID:hack-aih-obscura-satellite-ai-research-challenge-31775-2026-sub@hackat
+ hons-ics
+DESCRIPTION:Prize: $50 — Total cash prizes: USD 50 (3 cash\\\, 1 other) 
+ · Tags: video-image\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://obscura.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Heads Up: Even Realities Hackathon — build window
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261130
+UID:hack-aih-even-realities-heads-up-2026-window@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 total cash paid in USDT within 7 days of Dem
+ o Day across 10 winners: Grand Prize $2\\\,000\\\, four track 1st and 2nd 
+ prizes ($1\\\,250 and $500 each across Messaging & News\\\, Crypto & DeFi
+ \\\, Exchanges & Stocks\\\, and AI Assistants & Work)\\\, and Best Telegra
+ m integration $1\\\,000. Up to 10 pairs of refurbished Even Realities G2 g
+ lasses are also awarded. · Tags: agents\\\, industry\\\, dorahacks · Sou
+ rce: aihackathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/even-realities
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Heads Up: Even Realities Hackathon submissions
+DTSTART:20261129T195900Z
+DTEND:20261129T205900Z
+UID:hack-aih-even-realities-heads-up-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 total cash paid in USDT within 7 days of Dem
+ o Day across 10 winners: Grand Prize $2\\\,000\\\, four track 1st and 2nd 
+ prizes ($1\\\,250 and $500 each across Messaging & News\\\, Crypto & DeFi
+ \\\, Exchanges & Stocks\\\, and AI Assistants & Work)\\\, and Best Telegra
+ m integration $1\\\,000. Up to 10 pairs of refurbished Even Realities G2 g
+ lasses are also awarded. · Tags: agents\\\, industry\\\, dorahacks · Sou
+ rce: aihackathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/even-realities
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Agent Arena Competition: Evidence Mining — build window
+DTSTART:20261123T170000Z
+DTEND:20261211T170000Z
+UID:hack-aih-agent-arena-competition-evidence-mining-hon-17581-detail-2026
+ -window@hackathons-ics
+DESCRIPTION:Prize: $7\\\,250 — Total cash prizes: USD 7\\\,250 (paid in 
+ USDC\\\; 1st $3\\\,000\\\, 2nd $2\\\,000\\\, 3rd $1\\\,000\\\, 5x $250 fee
+ dback bounties) · Tags: agents\\\, industry\\\, dorahacks · Source: aiha
+ ckathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/delphi-agent-competition2/detail
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Agent Arena Competition: Evidence Mining registrat
+ ion
+DTSTART:20261211T170000Z
+DTEND:20261211T180000Z
+UID:hack-aih-agent-arena-competition-evidence-mining-hon-17581-detail-2026
+ -reg@hackathons-ics
+DESCRIPTION:Prize: $7\\\,250 — Total cash prizes: USD 7\\\,250 (paid in 
+ USDC\\\; 1st $3\\\,000\\\, 2nd $2\\\,000\\\, 3rd $1\\\,000\\\, 5x $250 fee
+ dback bounties) · Tags: agents\\\, industry\\\, dorahacks · Source: aiha
+ ckathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/delphi-agent-competition2/detail
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Agent Arena Competition: Evidence Mining submissio
+ ns
+DTSTART:20261211T170000Z
+DTEND:20261211T180000Z
+UID:hack-aih-agent-arena-competition-evidence-mining-hon-17581-detail-2026
+ -sub@hackathons-ics
+DESCRIPTION:Prize: $7\\\,250 — Total cash prizes: USD 7\\\,250 (paid in 
+ USDC\\\; 1st $3\\\,000\\\, 2nd $2\\\,000\\\, 3rd $1\\\,000\\\, 5x $250 fee
+ dback bounties) · Tags: agents\\\, industry\\\, dorahacks · Source: aiha
+ ckathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/delphi-agent-competition2/detail
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Threat Intelligence & Threat Modelling Hackathon — build w
+ indow
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261208
+UID:hack-aih-apart-threat-modelling-2026-window@hackathons-ics
+DESCRIPTION:Prize: $5\\\,000 total cash prizes across all tracks: $2\\\,50
+ 0 / $1\\\,250 / $750 / $250 / $250 for 1st to 5th place (split equally amo
+ ng teammates)\\\, plus invitation to apply to the Apart Fellowship. · Tag
+ s: safety\\\, apart · Source: aihackathon
+LOCATION:Online
+URL:https://apartresearch.com/sprints/threat-intelligence-threat-modelling
+ -2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Threat Intelligence & Threat Modelling Hackathon s
+ ubmissions
+DTSTART:20261207T115900Z
+DTEND:20261207T125900Z
+UID:hack-aih-apart-threat-modelling-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $5\\\,000 total cash prizes across all tracks: $2\\\,50
+ 0 / $1\\\,250 / $750 / $250 / $250 for 1st to 5th place (split equally amo
+ ng teammates)\\\, plus invitation to apply to the Apart Fellowship. · Tag
+ s: safety\\\, apart · Source: aihackathon
+LOCATION:Online
+URL:https://apartresearch.com/sprints/threat-intelligence-threat-modelling
+ -2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Agent Attribution Hackathon — build window
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261215
+UID:hack-aih-apart-agent-attribution-window@hackathons-ics
+DESCRIPTION:Prize: $2\\\,000 total: $1\\\,000 / $500 / $300 / $100 / $100 
+ for places 1 to 5. · Tags: safety\\\, agents\\\, apart · Source: aihacka
+ thon
+LOCATION:Online
+URL:https://apartresearch.com/sprints/agent-attribution-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Agent Attribution Hackathon submissions
+DTSTART:20261214T115900Z
+DTEND:20261214T125900Z
+UID:hack-aih-apart-agent-attribution-sub@hackathons-ics
+DESCRIPTION:Prize: $2\\\,000 total: $1\\\,000 / $500 / $300 / $100 / $100 
+ for places 1 to 5. · Tags: safety\\\, agents\\\, apart · Source: aihacka
+ thon
+LOCATION:Online
+URL:https://apartresearch.com/sprints/agent-attribution-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] AI BuildFest 2026 — build window
+DTSTART:20261212T063000Z
+DTEND:20261212T073000Z
+UID:hack-aih-ai-buildfest-2026-1774417-window@hackathons-ics
+DESCRIPTION:Prize: $301 — Winner: amount not stated (Overall Winner of A
+ I BuildFest 2026. Recognition for the team presenting the strongest overal
+ l solution\\\, based on the hackathon’s judging criteria. Any platform c
+ redits or additional benefits are subj)\\\; 1st Runner-up: amount not stat
+ ed (First Runner-up of AI BuildFest 2026. Recognition for the team achievi
+ ng the second-highest overall evaluation score. Any platform credits or ad
+ ditional benefits are subject to the final sponsor prize)\\\; 2nd Runner-u
+ p: amount not stated (Second Runner-up of AI BuildFest 2026. Recognition f
+ or the team achieving the third-highest overall evaluation score. Any plat
+ form credits or additional benefits are subject to the final sponsor prize
+ )\\\; Adaption Leaderboard Prize: INR 19\\\,000 (Approximate INR equivalen
+ t of the USD 200 cash prize sponsored by Adaption. Awarded to the particip
+ ant who reaches #1 on any Adaption domain leaderboard at any point during 
+ the 48-hour hackathon\\\, even)\\\; Best Use of Adaption: INR 9\\\,500 (Ca
+ sh prize equivalent to USD 100\\\, sponsored by Adaption. Awarded to the t
+ eam demonstrating the most effective and meaningful use of Adaption’s pl
+ atform during AI BuildFest 2026. Prize amount is an app) · Tags: open\\\,
+  unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/ai-buildfest-2026-frontend-arena-1774417
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: AI BuildFest 2026 registration
+DTSTART:20261208T182900Z
+DTEND:20261208T192900Z
+UID:hack-aih-ai-buildfest-2026-1774417-reg@hackathons-ics
+DESCRIPTION:Prize: $301 — Winner: amount not stated (Overall Winner of A
+ I BuildFest 2026. Recognition for the team presenting the strongest overal
+ l solution\\\, based on the hackathon’s judging criteria. Any platform c
+ redits or additional benefits are subj)\\\; 1st Runner-up: amount not stat
+ ed (First Runner-up of AI BuildFest 2026. Recognition for the team achievi
+ ng the second-highest overall evaluation score. Any platform credits or ad
+ ditional benefits are subject to the final sponsor prize)\\\; 2nd Runner-u
+ p: amount not stated (Second Runner-up of AI BuildFest 2026. Recognition f
+ or the team achieving the third-highest overall evaluation score. Any plat
+ form credits or additional benefits are subject to the final sponsor prize
+ )\\\; Adaption Leaderboard Prize: INR 19\\\,000 (Approximate INR equivalen
+ t of the USD 200 cash prize sponsored by Adaption. Awarded to the particip
+ ant who reaches #1 on any Adaption domain leaderboard at any point during 
+ the 48-hour hackathon\\\, even)\\\; Best Use of Adaption: INR 9\\\,500 (Ca
+ sh prize equivalent to USD 100\\\, sponsored by Adaption. Awarded to the t
+ eam demonstrating the most effective and meaningful use of Adaption’s pl
+ atform during AI BuildFest 2026. Prize amount is an app) · Tags: open\\\,
+  unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/ai-buildfest-2026-frontend-arena-1774417
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: AI BuildFest 2026 submissions
+DTSTART:20261212T063000Z
+DTEND:20261212T073000Z
+UID:hack-aih-ai-buildfest-2026-1774417-sub@hackathons-ics
+DESCRIPTION:Prize: $301 — Winner: amount not stated (Overall Winner of A
+ I BuildFest 2026. Recognition for the team presenting the strongest overal
+ l solution\\\, based on the hackathon’s judging criteria. Any platform c
+ redits or additional benefits are subj)\\\; 1st Runner-up: amount not stat
+ ed (First Runner-up of AI BuildFest 2026. Recognition for the team achievi
+ ng the second-highest overall evaluation score. Any platform credits or ad
+ ditional benefits are subject to the final sponsor prize)\\\; 2nd Runner-u
+ p: amount not stated (Second Runner-up of AI BuildFest 2026. Recognition f
+ or the team achieving the third-highest overall evaluation score. Any plat
+ form credits or additional benefits are subject to the final sponsor prize
+ )\\\; Adaption Leaderboard Prize: INR 19\\\,000 (Approximate INR equivalen
+ t of the USD 200 cash prize sponsored by Adaption. Awarded to the particip
+ ant who reaches #1 on any Adaption domain leaderboard at any point during 
+ the 48-hour hackathon\\\, even)\\\; Best Use of Adaption: INR 9\\\,500 (Ca
+ sh prize equivalent to USD 100\\\, sponsored by Adaption. Awarded to the t
+ eam demonstrating the most effective and meaningful use of Adaption’s pl
+ atform during AI BuildFest 2026. Prize amount is an app) · Tags: open\\\,
+  unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/ai-buildfest-2026-frontend-arena-1774417
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Adaption Dataset Challenge — build window
+DTSTART:20261206T182900Z
+DTEND:20261206T192900Z
+UID:hack-aih-adaption-dataset-challenge-1799281-2026-window@hackathons-ics
+DESCRIPTION:Prize: First place: $100 cash according to the description\\\;
+  the prize field separately states INR 10\\\,000. Swag and Adaption credit
+ s also listed\\\; second and third: swag and credits. · Tags: open\\\, un
+ stop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-tech
+ nologies-pvt-limited-1799281
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Adaption Dataset Challenge registration
+DTSTART:20261206T182900Z
+DTEND:20261206T192900Z
+UID:hack-aih-adaption-dataset-challenge-1799281-2026-reg@hackathons-ics
+DESCRIPTION:Prize: First place: $100 cash according to the description\\\;
+  the prize field separately states INR 10\\\,000. Swag and Adaption credit
+ s also listed\\\; second and third: swag and credits. · Tags: open\\\, un
+ stop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-tech
+ nologies-pvt-limited-1799281
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Adaption Dataset Challenge submissions
+DTSTART:20261206T182900Z
+DTEND:20261206T192900Z
+UID:hack-aih-adaption-dataset-challenge-1799281-2026-sub@hackathons-ics
+DESCRIPTION:Prize: First place: $100 cash according to the description\\\;
+  the prize field separately states INR 10\\\,000. Swag and Adaption credit
+ s also listed\\\; second and third: swag and credits. · Tags: open\\\, un
+ stop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-tech
+ nologies-pvt-limited-1799281
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Agentware | 72-Hour Hackathon — build window
+DTSTART:20261130T180000Z
+DTEND:20261130T190000Z
+UID:hack-aih-agentware-72-hour-hackathon-1800324-2026-window@hackathons-ic
+ s
+DESCRIPTION:Prize: $1\\\,800 — Grand Prize: USD 800 (The agent we would 
+ actually leave running. Most autonomy\\\, cleanest failures\\\, real job d
+ one.)\\\; Runner Up: USD 400 (Exceptional autonomy and reliability across 
+ the board.)\\\; Third Place: USD 200 (A standout\\\, for how much it ran o
+ n its own or for one decision nobody else made.)\\\; Best Kill Switch: USD
+  100 (For the team whose agent was the safest to hand the keys to. Guardra
+ ils\\\, monitoring\\\, kill switch and audit trail\\\, all four\\\, done p
+ roperly.)\\\; Side Quest: 3 × USD 100 (Three write-ups win $100 each.) ·
+  Tags: agents\\\, open\\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/agentware-72-hour-hackathon-hackathon-ra
+ ptors-1800324
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Agentware | 72-Hour Hackathon registration
+DTSTART:20261127T173000Z
+DTEND:20261127T183000Z
+UID:hack-aih-agentware-72-hour-hackathon-1800324-2026-reg@hackathons-ics
+DESCRIPTION:Prize: $1\\\,800 — Grand Prize: USD 800 (The agent we would 
+ actually leave running. Most autonomy\\\, cleanest failures\\\, real job d
+ one.)\\\; Runner Up: USD 400 (Exceptional autonomy and reliability across 
+ the board.)\\\; Third Place: USD 200 (A standout\\\, for how much it ran o
+ n its own or for one decision nobody else made.)\\\; Best Kill Switch: USD
+  100 (For the team whose agent was the safest to hand the keys to. Guardra
+ ils\\\, monitoring\\\, kill switch and audit trail\\\, all four\\\, done p
+ roperly.)\\\; Side Quest: 3 × USD 100 (Three write-ups win $100 each.) ·
+  Tags: agents\\\, open\\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/agentware-72-hour-hackathon-hackathon-ra
+ ptors-1800324
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Agentware | 72-Hour Hackathon submissions
+DTSTART:20261130T180000Z
+DTEND:20261130T190000Z
+UID:hack-aih-agentware-72-hour-hackathon-1800324-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $1\\\,800 — Grand Prize: USD 800 (The agent we would 
+ actually leave running. Most autonomy\\\, cleanest failures\\\, real job d
+ one.)\\\; Runner Up: USD 400 (Exceptional autonomy and reliability across 
+ the board.)\\\; Third Place: USD 200 (A standout\\\, for how much it ran o
+ n its own or for one decision nobody else made.)\\\; Best Kill Switch: USD
+  100 (For the team whose agent was the safest to hand the keys to. Guardra
+ ils\\\, monitoring\\\, kill switch and audit trail\\\, all four\\\, done p
+ roperly.)\\\; Side Quest: 3 × USD 100 (Three write-ups win $100 each.) ·
+  Tags: agents\\\, open\\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/agentware-72-hour-hackathon-hackathon-ra
+ ptors-1800324
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Build 2 Rise 2026 — build window
+DTSTART:20261118T182900Z
+DTEND:20261118T192900Z
+UID:hack-aih-build-2-rise-2026-1775217-window@hackathons-ics
+DESCRIPTION:Prize: Rank 1: amount not stated (Internship opportunities\\\,
+  Consideration for professional recommendations\\\, Winner recognition Opp
+ ortunity to showcase projects and solutions)\\\; Rank 2: amount not stated
+  (Internship opportunities\\\, Consideration for professional recommendati
+ ons\\\, Winner recognition\\\, Opportunity to showcase projects and soluti
+ ons)\\\; Rank 3: amount not stated (Consideration for professional recomme
+ ndations\\\, Recognition among the top-performing teams\\\, Opportunity to
+  showcase projects and solutions)\\\; Rank 4: amount not stated (Considera
+ tion for professional recommendations\\\, Recognition among the top-perfor
+ ming teams\\\, Opportunity to showcase projects and solutions)\\\; Rank 5:
+  amount not stated (Consideration for professional recommendations\\\, Rec
+ ognition among the top-performing teams\\\, Opportunity to showcase projec
+ ts and solutions) · Tags: open\\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/build-2-rise-2026-krixov-1775217
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Build 2 Rise 2026 registration
+DTSTART:20261115T182900Z
+DTEND:20261115T192900Z
+UID:hack-aih-build-2-rise-2026-1775217-reg@hackathons-ics
+DESCRIPTION:Prize: Rank 1: amount not stated (Internship opportunities\\\,
+  Consideration for professional recommendations\\\, Winner recognition Opp
+ ortunity to showcase projects and solutions)\\\; Rank 2: amount not stated
+  (Internship opportunities\\\, Consideration for professional recommendati
+ ons\\\, Winner recognition\\\, Opportunity to showcase projects and soluti
+ ons)\\\; Rank 3: amount not stated (Consideration for professional recomme
+ ndations\\\, Recognition among the top-performing teams\\\, Opportunity to
+  showcase projects and solutions)\\\; Rank 4: amount not stated (Considera
+ tion for professional recommendations\\\, Recognition among the top-perfor
+ ming teams\\\, Opportunity to showcase projects and solutions)\\\; Rank 5:
+  amount not stated (Consideration for professional recommendations\\\, Rec
+ ognition among the top-performing teams\\\, Opportunity to showcase projec
+ ts and solutions) · Tags: open\\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/build-2-rise-2026-krixov-1775217
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Build 2 Rise 2026 submissions
+DTSTART:20261118T182900Z
+DTEND:20261118T192900Z
+UID:hack-aih-build-2-rise-2026-1775217-sub@hackathons-ics
+DESCRIPTION:Prize: Rank 1: amount not stated (Internship opportunities\\\,
+  Consideration for professional recommendations\\\, Winner recognition Opp
+ ortunity to showcase projects and solutions)\\\; Rank 2: amount not stated
+  (Internship opportunities\\\, Consideration for professional recommendati
+ ons\\\, Winner recognition\\\, Opportunity to showcase projects and soluti
+ ons)\\\; Rank 3: amount not stated (Consideration for professional recomme
+ ndations\\\, Recognition among the top-performing teams\\\, Opportunity to
+  showcase projects and solutions)\\\; Rank 4: amount not stated (Considera
+ tion for professional recommendations\\\, Recognition among the top-perfor
+ ming teams\\\, Opportunity to showcase projects and solutions)\\\; Rank 5:
+  amount not stated (Consideration for professional recommendations\\\, Rec
+ ognition among the top-performing teams\\\, Opportunity to showcase projec
+ ts and solutions) · Tags: open\\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/build-2-rise-2026-krixov-1775217
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Code to Cart: AI x E-commerce Hackathon | KartAI X CodeXcele
+ rate — build window
+DTSTART:20261125T182900Z
+DTEND:20261125T192900Z
+UID:hack-aih-code-to-cart-ai-x-e-commerce-hackathon-kartai-x-co-1803912-20
+ 26-window@hackathons-ics
+DESCRIPTION:Prize: $85 — 1: INR 5\\\,000 (Winner certificate + chance of
+  an internship at KartAI)\\\; 2: INR 2\\\,000 (Rank certificate + chance o
+ f an internship at KartAI)\\\; 3: INR 1\\\,000 (Rank certificate + chance 
+ of an internship at KartAI) · Tags: open\\\, unstop · Source: aihackatho
+ n
+LOCATION:Online
+URL:https://unstop.com/hackathons/code-to-cart-ai-x-e-commerce-hackathon-k
+ artai-x-codexcelerate-kartai-1803912
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Code to Cart: AI x E-commerce Hackathon | KartAI X
+  CodeXcelerate registration
+DTSTART:20261123T182900Z
+DTEND:20261123T192900Z
+UID:hack-aih-code-to-cart-ai-x-e-commerce-hackathon-kartai-x-co-1803912-20
+ 26-reg@hackathons-ics
+DESCRIPTION:Prize: $85 — 1: INR 5\\\,000 (Winner certificate + chance of
+  an internship at KartAI)\\\; 2: INR 2\\\,000 (Rank certificate + chance o
+ f an internship at KartAI)\\\; 3: INR 1\\\,000 (Rank certificate + chance 
+ of an internship at KartAI) · Tags: open\\\, unstop · Source: aihackatho
+ n
+LOCATION:Online
+URL:https://unstop.com/hackathons/code-to-cart-ai-x-e-commerce-hackathon-k
+ artai-x-codexcelerate-kartai-1803912
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Code to Cart: AI x E-commerce Hackathon | KartAI X
+  CodeXcelerate submissions
+DTSTART:20261125T182900Z
+DTEND:20261125T192900Z
+UID:hack-aih-code-to-cart-ai-x-e-commerce-hackathon-kartai-x-co-1803912-20
+ 26-sub@hackathons-ics
+DESCRIPTION:Prize: $85 — 1: INR 5\\\,000 (Winner certificate + chance of
+  an internship at KartAI)\\\; 2: INR 2\\\,000 (Rank certificate + chance o
+ f an internship at KartAI)\\\; 3: INR 1\\\,000 (Rank certificate + chance 
+ of an internship at KartAI) · Tags: open\\\, unstop · Source: aihackatho
+ n
+LOCATION:Online
+URL:https://unstop.com/hackathons/code-to-cart-ai-x-e-commerce-hackathon-k
+ artai-x-codexcelerate-kartai-1803912
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] CodeDia 2026 — build window
+DTSTART:20261130T182900Z
+DTEND:20261130T192900Z
+UID:hack-aih-codedia-2026-1798702-window@hackathons-ics
+DESCRIPTION:Prize: $106 — Winner: INR 10\\\,000 (Domain)\\\; 1st Runner 
+ Up: amount not stated (Exclusive Swag Kit + Custom Domain)\\\; 2nd Runner 
+ Up: amount not stated (Custom Domain)\\\; All Participants - Special Rewar
+ d: amount not stated (FREE 1-Year Adaption AI Subscription.) · Tags: open
+ \\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/code-dia-2026-lovely-professional-univer
+ sity-lpu-punjab-1798702
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: CodeDia 2026 registration
+DTSTART:20261127T183000Z
+DTEND:20261127T193000Z
+UID:hack-aih-codedia-2026-1798702-reg@hackathons-ics
+DESCRIPTION:Prize: $106 — Winner: INR 10\\\,000 (Domain)\\\; 1st Runner 
+ Up: amount not stated (Exclusive Swag Kit + Custom Domain)\\\; 2nd Runner 
+ Up: amount not stated (Custom Domain)\\\; All Participants - Special Rewar
+ d: amount not stated (FREE 1-Year Adaption AI Subscription.) · Tags: open
+ \\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/code-dia-2026-lovely-professional-univer
+ sity-lpu-punjab-1798702
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: CodeDia 2026 submissions
+DTSTART:20261130T182900Z
+DTEND:20261130T192900Z
+UID:hack-aih-codedia-2026-1798702-sub@hackathons-ics
+DESCRIPTION:Prize: $106 — Winner: INR 10\\\,000 (Domain)\\\; 1st Runner 
+ Up: amount not stated (Exclusive Swag Kit + Custom Domain)\\\; 2nd Runner 
+ Up: amount not stated (Custom Domain)\\\; All Participants - Special Rewar
+ d: amount not stated (FREE 1-Year Adaption AI Subscription.) · Tags: open
+ \\\, unstop · Source: aihackathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/code-dia-2026-lovely-professional-univer
+ sity-lpu-punjab-1798702
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Seed Hackathon 2026 — build window
+DTSTART:20261122T182900Z
+DTEND:20261122T192900Z
+UID:hack-aih-seed-hackathon-2026-1798287-window@hackathons-ics
+DESCRIPTION:Prize: $2\\\,129 — Winning Team: INR 50\\\,000 (The 1st plac
+ e winning team members will receive appreciation letters and exclusive ham
+ pers from participating international universities\\\, application fee wai
+ vers for these universities\\\, and participat)\\\; Runner Up Team: INR 35
+ \\\,000 (The runner-up team members will receive appreciation letters and 
+ exclusive hampers from participating international universities\\\, applic
+ ation fee waivers for these universities\\\, and participation cert)\\\; S
+ econd Runner Up Team: INR 15\\\,000 (The second runner-up team members wil
+ l receive recognition and opportunities\\\, along with appreciation letter
+ s and exclusive hampers from participating international universities\\\, 
+ application fee waive) · Tags: agents\\\, open\\\, unstop · Source: aiha
+ ckathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/crp-seed-hackathon-2026-seed-global-educ
+ ation-services-private-limited-1798287
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Seed Hackathon 2026 registration
+DTSTART:20261122T182900Z
+DTEND:20261122T192900Z
+UID:hack-aih-seed-hackathon-2026-1798287-reg@hackathons-ics
+DESCRIPTION:Prize: $2\\\,129 — Winning Team: INR 50\\\,000 (The 1st plac
+ e winning team members will receive appreciation letters and exclusive ham
+ pers from participating international universities\\\, application fee wai
+ vers for these universities\\\, and participat)\\\; Runner Up Team: INR 35
+ \\\,000 (The runner-up team members will receive appreciation letters and 
+ exclusive hampers from participating international universities\\\, applic
+ ation fee waivers for these universities\\\, and participation cert)\\\; S
+ econd Runner Up Team: INR 15\\\,000 (The second runner-up team members wil
+ l receive recognition and opportunities\\\, along with appreciation letter
+ s and exclusive hampers from participating international universities\\\, 
+ application fee waive) · Tags: agents\\\, open\\\, unstop · Source: aiha
+ ckathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/crp-seed-hackathon-2026-seed-global-educ
+ ation-services-private-limited-1798287
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Seed Hackathon 2026 submissions
+DTSTART:20261122T182900Z
+DTEND:20261122T192900Z
+UID:hack-aih-seed-hackathon-2026-1798287-sub@hackathons-ics
+DESCRIPTION:Prize: $2\\\,129 — Winning Team: INR 50\\\,000 (The 1st plac
+ e winning team members will receive appreciation letters and exclusive ham
+ pers from participating international universities\\\, application fee wai
+ vers for these universities\\\, and participat)\\\; Runner Up Team: INR 35
+ \\\,000 (The runner-up team members will receive appreciation letters and 
+ exclusive hampers from participating international universities\\\, applic
+ ation fee waivers for these universities\\\, and participation cert)\\\; S
+ econd Runner Up Team: INR 15\\\,000 (The second runner-up team members wil
+ l receive recognition and opportunities\\\, along with appreciation letter
+ s and exclusive hampers from participating international universities\\\, 
+ application fee waive) · Tags: agents\\\, open\\\, unstop · Source: aiha
+ ckathon
+LOCATION:Online
+URL:https://unstop.com/hackathons/crp-seed-hackathon-2026-seed-global-educ
+ ation-services-private-limited-1798287
+END:VEVENT
+END:VCALENDAR

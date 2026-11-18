@@ -99,6 +99,56 @@ DESCRIPTION:Prize: TBD · Tags: arbitrum\\\, ethereum\\\, l2 · Source: ma
 LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Meta Earth HARBOR Hackathon — build window
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20270106
+UID:hack-meta-earth-harbor-hackathon-window@hackathons-ics
+DESCRIPTION:Prize: $100\\\,000 USDT (1st $40k / 2nd $30k / 3rd 2x$10k + ou
+ tstanding awards) · Tags: web3\\\, usdt\\\, meta-earth · Source: manual
+LOCATION:Online
+URL:https://www.mec.me/en-US/hackathon/harbor
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Meta Earth HARBOR Hackathon registration
+DTSTART:20261127T155900Z
+DTEND:20261127T165900Z
+UID:hack-meta-earth-harbor-hackathon-reg@hackathons-ics
+DESCRIPTION:Prize: $100\\\,000 USDT (1st $40k / 2nd $30k / 3rd 2x$10k + ou
+ tstanding awards) · Tags: web3\\\, usdt\\\, meta-earth · Source: manual
+LOCATION:Online
+URL:https://www.mec.me/en-US/hackathon/harbor
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Meta Earth HARBOR Hackathon submissions
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+UID:hack-meta-earth-harbor-hackathon-sub@hackathons-ics
+DESCRIPTION:Prize: $100\\\,000 USDT (1st $40k / 2nd $30k / 3rd 2x$10k + ou
+ tstanding awards) · Tags: web3\\\, usdt\\\, meta-earth · Source: manual
+LOCATION:Online
+URL:https://www.mec.me/en-US/hackathon/harbor
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Build with CMC: API Hackathon — build window
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261210
+UID:hack-cmc-api-hackathon-round2-window@hackathons-ics
+DESCRIPTION:Prize: Non-cash: top 3 win 1yr CMC API access (Pro/Growth/Star
+ tup)\\\; swag top 30 · Tags: crypto\\\, api\\\, agents · Source: manual
+LOCATION:Online
+URL:https://coinmarketcap.com/api/resources/api-hackathon-2026-11/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Build with CMC: API Hackathon submissions
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+UID:hack-cmc-api-hackathon-round2-sub@hackathons-ics
+DESCRIPTION:Prize: Non-cash: top 3 win 1yr CMC API access (Pro/Growth/Star
+ tup)\\\; swag top 30 · Tags: crypto\\\, api\\\, agents · Source: manual
+LOCATION:Online
+URL:https://coinmarketcap.com/api/resources/api-hackathon-2026-11/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rivalz AI World Hackathon — build window
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261221
@@ -124,6 +174,27 @@ UID:hack-merge-agent-pay-hackathon-window@hackathons-ics
 DESCRIPTION:Prize: €25\\\,000+ · Tags: ai-agents\\\, agent-payments\\\,
   irl · Source: manual
 LOCATION:Madrid\\\, Spain
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HackerRank Orchestrate (Holiday Edition) — build window
+DTSTART:20261212T123000Z
+DTEND:20261213T133000Z
+UID:hack-hackerrank-orchestrate-dec2026-window@hackathons-ics
+DESCRIPTION:Prize: $1\\\,200 1st\\\; $300 for 2nd–5th · Tags: ai-agents
+ \\\, 24h\\\, sprint · Source: manual
+LOCATION:Online (+Bangalore in-person option)
+URL:https://www.hackerrank.com/hackerrank-orchestrate-december26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: HackerRank Orchestrate (Holiday Edition) submissio
+ ns
+DTSTART:20261213T123000Z
+DTEND:20261213T133000Z
+UID:hack-hackerrank-orchestrate-dec2026-sub@hackathons-ics
+DESCRIPTION:Prize: $1\\\,200 1st\\\; $300 for 2nd–5th · Tags: ai-agents
+ \\\, 24h\\\, sprint · Source: manual
+LOCATION:Online (+Bangalore in-person option)
+URL:https://www.hackerrank.com/hackerrank-orchestrate-december26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ETHChiangmai & Longevity Hackathon — build window

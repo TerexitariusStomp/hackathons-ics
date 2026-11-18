@@ -21,6 +21,7 @@ def all_sources():
     """Ordered source registry: (name, module)."""
     names = [
         "manual",
+        "aihackathon",
         "aggregator_api",
         "dorahacks",
         "encodeclub",

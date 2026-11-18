@@ -31,6 +31,7 @@ Events first seen within the last 7 days are prefixed `[NEW]`.
 | Source | Method |
 |---|---|
 | `manual` | `hackathons.json` — curated, authoritative |
+| `aihackathon` | aihackathon.app embedded JSON — curated AI hackathons with verified prizes + deadlines (covers Kaggle, Apart Research, Devpost deadlines) |
 | `aggregator_api` | [`0xarchit/hackathon-api`](https://github.com/0xarchit/hackathon-api) (MIT, Go) → Devfolio, Unstop, Devpost, MLH, HackerEarth, Hack2Skill, ReSkill, WhereUElevate, Devnovate |
 | `dorahacks` | index → per-event schema.org JSON-LD |
 | `encodeclub` | Supabase REST `Encode Programmes` (public anon key) |

@@ -34,9 +34,9 @@ PRODID = "-//hackathons-ics//hackathon-megaplan//EN"
 NEW_DAYS = 7
 PRUNE_DAYS = 30
 DEDUP_THRESHOLD = 85
-SOURCE_PRIORITY = ["manual", "aggregator_api", "devpost", "dorahacks",
-                   "encodeclub", "lablab", "ethglobal", "mlh", "devfolio",
-                   "colosseum", "ethstars"]
+SOURCE_PRIORITY = ["manual", "aihackathon", "aggregator_api", "devpost",
+                   "dorahacks", "encodeclub", "lablab", "ethglobal", "mlh",
+                   "devfolio", "colosseum", "ethstars"]
 
 
 def log(msg, quiet=False):

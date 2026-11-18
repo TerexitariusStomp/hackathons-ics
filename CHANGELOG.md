@@ -3520,6 +3520,144 @@
 
 ## 2026-11-18
 
+### Removed (1)
+- dorahacks-coinmarketcap-api-202611
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-11-18
+
+### Added (35)
+- aih-adaption-dataset-challenge-1799281-2026
+- aih-agent-arena-competition-evidence-mining-hon-17581-detail-2026
+- aih-agentware-72-hour-hackathon-1800324-2026
+- aih-aholo-global-3d-ai-2026
+- aih-ai-agents-for-founders-challenge-hetic-2026-31480
+- aih-ai-buildfest-2026-1774417
+- aih-ai-openbuild-31994
+- aih-alipay-agent-emergence-2026
+- aih-amd-ai-league
+- aih-apart-agent-attribution
+- aih-apart-threat-modelling-2026
+- aih-build-2-rise-2026-1775217
+- aih-code-to-cart-ai-x-e-commerce-hackathon-kartai-x-co-1803912-2026
+- aih-codedia-2026-1798702
+- aih-codegeist-2026
+- aih-contextcon-remember-everything-2027
+- aih-enveda-casmi-2026
+- aih-even-realities-heads-up-2026
+- aih-firebase-buildhybridai
+- aih-google-verifiable-quantum-circuit-compilation-2027
+- aih-kaggle-gemma4-agent
+- aih-kiroween-2026
+- aih-neurips-2026-smart-buildings
+- aih-obscura-satellite-ai-research-challenge-31775-2026
+- aih-open-agentic-web-challenge-32026
+- aih-physical-engineerings-last-exam-2027
+- aih-qoder-campus-creativity-2026
+- aih-seed-hackathon-2026-1798287
+- aih-zhihu-hackathon-s3-2026
+- cmc-api-hackathon-round2
+- hackerrank-orchestrate-dec2026
+- meta-earth-harbor-hackathon
+- unstop-unstop-1790680
+- unstop-unstop-1817696
+- unstop-unstop-1817749
+
+### Removed (30)
+- devnovate-devnovate-6a61093bf04edb6113ce8e7e
+- devnovate-devnovate-6ada4628e5f915e57849e221
+- devnovate-devnovate-6adb8408e5f915e578b0479b
+- devnovate-devnovate-6ae6d6d939e66556938c412a
+- devnovate-devnovate-6af538c8eba10569892694b7
+- devnovate-devnovate-6af961a4eba10569899b4318
+- devnovate-devnovate-6af9f527eba1056989ad01d9
+- devnovate-devnovate-6afc68b7eba1056989a3c20c
+- devnovate-devnovate-6afc6a1beba1056989a455f0
+- devpost-devpost-31572
+- devpost-devpost-31667
+- devpost-devpost-32026
+- dorahacks-delphi-agent-competition2
+- dorahacks-even-realities
+- hackerearth-he-contextcon-remember-everything
+- hackerearth-he-ibm-z-day
+- lablab-amd-lablab-ai-academy-challenge
+- unstop-unstop-1743206
+- unstop-unstop-1746846
+- unstop-unstop-1763060
+- unstop-unstop-1771785
+- unstop-unstop-1774417
+- unstop-unstop-1790097
+- unstop-unstop-1794480
+- unstop-unstop-1794890
+- unstop-unstop-1798287
+- unstop-unstop-1798702
+- unstop-unstop-1799281
+- unstop-unstop-1800324
+- unstop-unstop-1803912
+
+### Rescheduled (129)
+- unstop-unstop-1805946
+- unstop-unstop-1775207
+- unstop-unstop-1782514
+- unstop-unstop-1773675
+- unstop-unstop-1764474
+- unstop-unstop-1793030
+- unstop-unstop-1761846
+- unstop-unstop-1798677
+- unstop-unstop-1793392
+- unstop-unstop-1807080
+- unstop-unstop-1811016
+- unstop-unstop-1810554
+- unstop-unstop-1793796
+- unstop-unstop-1805107
+- unstop-unstop-1764470
+- unstop-unstop-1776729
+- unstop-unstop-1782949
+- unstop-unstop-1764454
+- unstop-unstop-1765597
+- unstop-unstop-1782685
+- unstop-unstop-1799179
+- unstop-unstop-1781454
+- unstop-unstop-1799143
+- unstop-unstop-1806122
+- unstop-unstop-1771992
+- unstop-unstop-1791574
+- unstop-unstop-1801378
+- unstop-unstop-1745778
+- unstop-unstop-1790028
+- unstop-unstop-1746232
+- unstop-unstop-1794479
+- unstop-unstop-1799765
+- unstop-unstop-1801200
+- unstop-unstop-1811349
+- unstop-unstop-1764469
+- unstop-unstop-1800891
+- unstop-unstop-1792025
+- unstop-unstop-1799758
+- unstop-unstop-1800395
+- unstop-unstop-1760462
+- unstop-unstop-1764188
+- unstop-unstop-1742226
+- unstop-unstop-1775867
+- unstop-unstop-1817499
+- unstop-unstop-1799776
+- unstop-unstop-1799509
+- unstop-unstop-1746142
+- unstop-unstop-1799788
+- unstop-unstop-1812368
+- unstop-unstop-1794889
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-11-18
+
 ### Added (3)
 - unstop-unstop-1791410
 - unstop-unstop-1817389
