@@ -95,24 +95,6 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/innodata
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Virtual: PromptWars — build window
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261130
-UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/pwvirtual1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Virtual: PromptWars registration
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/pwvirtual1
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HACKNOVATE 8.0 — build window
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270121

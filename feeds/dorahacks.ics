@@ -69,7 +69,7 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/even-realities
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Gnome Tavern Hackathon | Gno.land — build window
+SUMMARY:Gnome Tavern Hackathon | Gno.land — build window
 DTSTART:20261123T010000Z
 DTEND:20261218T010000Z
 UID:hack-dorahacks-gnome-tavern-window@hackathons-ics
