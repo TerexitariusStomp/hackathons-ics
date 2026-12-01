@@ -5,16 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:Founders' House Kolkata — build window
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261201
-UID:hack-devfolio-devfolio-founders-house-kolkata-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://founders-house-kolkata.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] UDAYA 2.O — build window
+SUMMARY:UDAYA 2.O — build window
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 UID:hack-devfolio-devfolio-udaya-2-o-window@hackathons-ics
@@ -23,7 +14,7 @@ LOCATION:TBA
 URL:https://udaya-2-o.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] ABHYUDAYA 2026 — build window
+SUMMARY:ABHYUDAYA 2026 — build window
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 UID:hack-devfolio-devfolio-abhyudaya-window@hackathons-ics
@@ -122,15 +113,6 @@ LOCATION:TBA
 URL:https://hack-with-gdg-s4.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Health Hackathon 3.0 — build window
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270130
-UID:hack-devfolio-devfolio-health-hackathon-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://health-hackathon.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Innerve 11.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
@@ -149,6 +131,15 @@ LOCATION:TBA
 URL:https://hack-nexus.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Makeathon 9.0 — build window
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+UID:hack-devfolio-devfolio-makeathon-9-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://makeathon-9.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Hacksprint 3.0 — build window
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
@@ -165,6 +156,15 @@ UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://texus27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HACK2027 — build window
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] doubleSlash 5.0 — build window

@@ -59,16 +59,6 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/hskchainseoul
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heads Up: Even Realities Hackathon by TVM Ventures & Daos Hub — 
- build window
-DTSTART:20261118T080000Z
-DTEND:20261129T195900Z
-UID:hack-dorahacks-even-realities-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/even-realities
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Gnome Tavern Hackathon | Gno.land — build window
 DTSTART:20261123T010000Z
 DTEND:20261218T010000Z

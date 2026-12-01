@@ -5,27 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devnovate
 BEGIN:VEVENT
-SUMMARY:Troogue Talent Hackathon — build window
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261201
-UID:hack-devnovate-devnovate-6ada4628e5f915e57849e221-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:VIRTUAL
-URL:https://devnovate.co/event/troogue-talent-hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Troogue Talent Hackathon registration
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-UID:hack-devnovate-devnovate-6ada4628e5f915e57849e221-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:VIRTUAL
-URL:https://devnovate.co/event/troogue-talent-hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] CODE RUSH – 24 Hours Hackathon  | IGNITRON 2K26 — build 
- window
+SUMMARY:CODE RUSH – 24 Hours Hackathon  | IGNITRON 2K26 — build window
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261206
 UID:hack-devnovate-devnovate-6af961a4eba10569899b4318-window@hackathons-ic
@@ -35,8 +15,8 @@ LOCATION:GM University\\\, Davangere\\\, Karnataka\\\, India
 URL:https://devnovate.co/event/code-rush-24-hours-hackathon-ignitron-2k26
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: CODE RUSH – 24 Hours Hackathon  | IGNITRON 2K26 
- registration
+SUMMARY:DEADLINE: CODE RUSH – 24 Hours Hackathon  | IGNITRON 2K26 regist
+ ration
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 UID:hack-devnovate-devnovate-6af961a4eba10569899b4318-reg@hackathons-ics
@@ -62,44 +42,6 @@ UID:hack-devnovate-devnovate-6afc68b7eba1056989a3c20c-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Remote
 URL:https://devnovate.co/event/hireveinai-ideathon-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DESIGNX 24 — build window
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261203
-UID:hack-devnovate-devnovate-6af538c8eba10569892694b7-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Remote
-URL:https://devnovate.co/event/designx-24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: DESIGNX 24 registration
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-UID:hack-devnovate-devnovate-6af538c8eba10569892694b7-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Remote
-URL:https://devnovate.co/event/designx-24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] prompt war X Syntax Squad — build window
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-UID:hack-devnovate-devnovate-6afdfa50eba1056989167e0a-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:online 
-URL:https://devnovate.co/event/prompt-war-x-syntax-squad
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: prompt war X Syntax Squad registration
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-UID:hack-devnovate-devnovate-6afdfa50eba1056989167e0a-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:online 
-URL:https://devnovate.co/event/prompt-war-x-syntax-squad
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BENGALURU BUILDER'S TABLE — build window
@@ -191,8 +133,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] DEADLINE: VGIS 2027 – 6-Hour Global Innovation Sprint regi
  stration
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 UID:hack-devnovate-devnovate-6b0a64d89aa56fddab808e1d-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Virtual 

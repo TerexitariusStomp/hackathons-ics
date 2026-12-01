@@ -1,3 +1,91 @@
+## 2026-12-01
+
+### Added (10)
+- devfolio-devfolio-hack2027
+- devfolio-devfolio-makeathon-9
+- devpost-devpost-32079
+- hack2skill-h2s-69cca4b245645a10e1172e76
+- unstop-unstop-1772235
+- unstop-unstop-1806122
+- unstop-unstop-1828118
+- unstop-unstop-1832179
+- unstop-unstop-1836017
+- unstop-unstop-1836060
+
+### Removed (14)
+- devfolio-devfolio-founders-house-kolkata
+- devfolio-devfolio-health-hackathon
+- devnovate-devnovate-6ada4628e5f915e57849e221
+- devnovate-devnovate-6af538c8eba10569892694b7
+- devnovate-devnovate-6afdfa50eba1056989167e0a
+- dorahacks-even-realities
+- unstop-unstop-1763561
+- unstop-unstop-1771785
+- unstop-unstop-1781454
+- unstop-unstop-1801378
+- unstop-unstop-1807297
+- unstop-unstop-1823841
+- unstop-unstop-1827287
+- unstop-unstop-1834785
+
+### Rescheduled (151)
+- unstop-unstop-1817240
+- unstop-unstop-1826867
+- unstop-unstop-1764465
+- unstop-unstop-1764461
+- unstop-unstop-1830923
+- unstop-unstop-1810370
+- unstop-unstop-1818820
+- unstop-unstop-1771992
+- unstop-unstop-1823779
+- unstop-unstop-1801200
+- unstop-unstop-1828890
+- unstop-unstop-1764470
+- unstop-unstop-1829321
+- unstop-unstop-1793796
+- unstop-unstop-1828645
+- unstop-unstop-1764471
+- unstop-unstop-1791574
+- unstop-unstop-1832178
+- unstop-unstop-1798676
+- unstop-unstop-1817737
+- unstop-unstop-1828382
+- unstop-unstop-1826157
+- unstop-unstop-1828678
+- unstop-unstop-1823604
+- unstop-unstop-1826567
+- unstop-unstop-1826211
+- unstop-unstop-1794479
+- unstop-unstop-1821912
+- unstop-unstop-1820870
+- unstop-unstop-1788753
+- unstop-unstop-1810554
+- unstop-unstop-1735451
+- unstop-unstop-1768100
+- unstop-unstop-1777639
+- unstop-unstop-1822588
+- unstop-unstop-1799765
+- unstop-unstop-1764446
+- unstop-unstop-1786992
+- unstop-unstop-1764167
+- unstop-unstop-1805946
+- unstop-unstop-1821473
+- unstop-unstop-1823739
+- unstop-unstop-1820425
+- unstop-unstop-1810268
+- unstop-unstop-1817499
+- unstop-unstop-1830705
+- unstop-unstop-1771949
+- unstop-unstop-1805107
+- unstop-unstop-1803074
+- unstop-unstop-1820715
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-11-30
 
 ### Added (3)

@@ -151,6 +151,24 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/futuready-vadodara-07122026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Virtual: PromptWars — build window
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261214
+UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/pwvirtual1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Virtual: PromptWars registration
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/pwvirtual1
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:PromptWars x Sphoorthy Engineering College — build window
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
@@ -169,7 +187,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/promptwars-x-sphoorthy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HACK CITY — build window
+SUMMARY:HACK CITY — build window
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 UID:hack-hack2skill-h2s-6b005935dffa09e082e06bb3-window@hackathons-ics
@@ -178,7 +196,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/hackcity
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HACK CITY registration
+SUMMARY:DEADLINE: HACK CITY registration
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 UID:hack-hack2skill-h2s-6b005935dffa09e082e06bb3-reg@hackathons-ics

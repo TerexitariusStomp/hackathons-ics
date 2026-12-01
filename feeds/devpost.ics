@@ -51,6 +51,15 @@ LOCATION:Online
 URL:https://deckthepixels.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Learn AR with SPECS — build window
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261208
+UID:hack-devpost-devpost-32079-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://learn-specs.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Open Agentic Web Challenge — build window
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270112
