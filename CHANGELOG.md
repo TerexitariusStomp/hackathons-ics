@@ -1,3 +1,88 @@
+## 2026-12-02
+
+### Added (15)
+- devnovate-devnovate-6b0ef900662a91d0091129dc
+- devpost-devpost-32024
+- dorahacks-mozilla-jam-sesh-1
+- unstop-unstop-1791410
+- unstop-unstop-1817243
+- unstop-unstop-1833609
+- unstop-unstop-1834806
+- unstop-unstop-1836653
+- unstop-unstop-1836681
+- unstop-unstop-1836830
+- unstop-unstop-1837448
+- unstop-unstop-1837449
+- unstop-unstop-1837898
+- unstop-unstop-1838869
+- unstop-unstop-1839104
+
+### Removed (6)
+- devnovate-devnovate-6af961a4eba10569899b4318
+- devpost-devpost-32079
+- unstop-unstop-1772235
+- unstop-unstop-1806122
+- unstop-unstop-1812323
+- unstop-unstop-1836060
+
+### Rescheduled (154)
+- unstop-unstop-1826401
+- unstop-unstop-1773120
+- unstop-unstop-1826157
+- unstop-unstop-1803074
+- unstop-unstop-1810554
+- unstop-unstop-1822587
+- unstop-unstop-1829921
+- unstop-unstop-1794889
+- unstop-unstop-1817499
+- unstop-unstop-1826269
+- unstop-unstop-1755564
+- unstop-unstop-1787722
+- unstop-unstop-1810370
+- unstop-unstop-1821473
+- unstop-unstop-1761846
+- unstop-unstop-1829674
+- unstop-unstop-1823604
+- unstop-unstop-1817749
+- unstop-unstop-1820870
+- unstop-unstop-1791574
+- unstop-unstop-1824377
+- unstop-unstop-1827472
+- unstop-unstop-1814002
+- unstop-unstop-1764460
+- unstop-unstop-1770707
+- unstop-unstop-1771949
+- unstop-unstop-1836017
+- unstop-unstop-1828382
+- unstop-unstop-1764465
+- unstop-unstop-1795775
+- unstop-unstop-1829467
+- unstop-unstop-1799179
+- unstop-unstop-1825506
+- unstop-unstop-1764452
+- unstop-unstop-1805107
+- unstop-unstop-1764188
+- unstop-unstop-1776729
+- unstop-unstop-1801200
+- unstop-unstop-1764474
+- unstop-unstop-1820854
+- unstop-unstop-1828678
+- unstop-unstop-1742226
+- unstop-unstop-1799762
+- unstop-unstop-1775207
+- unstop-unstop-1828497
+- unstop-unstop-1822884
+- unstop-unstop-1799281
+- unstop-unstop-1786652
+- unstop-unstop-1820425
+- unstop-unstop-1826250
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-12-01
 
 ### Added (10)

@@ -5,26 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devnovate
 BEGIN:VEVENT
-SUMMARY:CODE RUSH – 24 Hours Hackathon  | IGNITRON 2K26 — build window
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261206
-UID:hack-devnovate-devnovate-6af961a4eba10569899b4318-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:GM University\\\, Davangere\\\, Karnataka\\\, India
-URL:https://devnovate.co/event/code-rush-24-hours-hackathon-ignitron-2k26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: CODE RUSH – 24 Hours Hackathon  | IGNITRON 2K26 regist
- ration
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-UID:hack-devnovate-devnovate-6af961a4eba10569899b4318-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:GM University\\\, Davangere\\\, Karnataka\\\, India
-URL:https://devnovate.co/event/code-rush-24-hours-hackathon-ignitron-2k26
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HireveinAI Ideathon 2026 — build window
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261226
@@ -80,6 +60,25 @@ UID:hack-devnovate-devnovate-6af9f527eba1056989ad01d9-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Microsoft Office Hyderabad
 URL:https://devnovate.co/event/hack-with-hyderabad-40
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Sandeep Kumar Lankapure — build window
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Microsoft office\\\, Hyderabad
+URL:https://devnovate.co/event/sandeep-kumar-lankapure
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Sandeep Kumar Lankapure registration
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Microsoft office\\\, Hyderabad
+URL:https://devnovate.co/event/sandeep-kumar-lankapure
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] VISTA TechNova 2027 — build window
