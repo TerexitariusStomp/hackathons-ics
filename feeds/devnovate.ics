@@ -24,6 +24,25 @@ LOCATION:Remote
 URL:https://devnovate.co/event/hireveinai-ideathon-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] prompt war X Syntax Squad — build window
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+UID:hack-devnovate-devnovate-6afdfa50eba1056989167e0a-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:online 
+URL:https://devnovate.co/event/prompt-war-x-syntax-squad
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: prompt war X Syntax Squad registration
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+UID:hack-devnovate-devnovate-6afdfa50eba1056989167e0a-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:online 
+URL:https://devnovate.co/event/prompt-war-x-syntax-squad
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BENGALURU BUILDER'S TABLE — build window
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -79,25 +98,6 @@ UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Microsoft office\\\, Hyderabad
 URL:https://devnovate.co/event/sandeep-kumar-lankapure
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] VISTA TechNova 2027 — build window
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-UID:hack-devnovate-devnovate-6b0c1fd2662a91d009bbb6f1-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:NMAM Institute of Technology\\\, Nitte\\\, Karnataka\\\, India
-URL:https://devnovate.co/event/vista-technova-2027
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: VISTA TechNova 2027 registration
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-UID:hack-devnovate-devnovate-6b0c1fd2662a91d009bbb6f1-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:NMAM Institute of Technology\\\, Nitte\\\, Karnataka\\\, India
-URL:https://devnovate.co/event/vista-technova-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DotSlash 10.0 — build window

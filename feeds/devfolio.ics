@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:UDAYA 2.O — build window
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-UID:hack-devfolio-devfolio-udaya-2-o-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://udaya-2-o.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ABHYUDAYA 2026 — build window
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261208
@@ -30,6 +21,15 @@ UID:hack-devfolio-devfolio-promptwaves-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:Online
 URL:https://promptwaves.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] CTF CICADA 2026 — build window
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270111
+UID:hack-devfolio-devfolio-ctf-cicada26-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://ctf-cicada26.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:hackodisha-6.0 — build window
@@ -149,6 +149,15 @@ LOCATION:TBA
 URL:https://hacksprint-3.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Minefesto 2K27 — build window
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://minefesto2k27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Texus 2027 — build window
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
@@ -156,15 +165,6 @@ UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://texus27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] HACK2027 — build window
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] doubleSlash 5.0 — build window

@@ -113,24 +113,6 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/hacknovate8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HACKATHON '27 — build window
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261216
-UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/prpcemhackathon27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HACKATHON '27 registration
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/prpcemhackathon27
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Futuready by H2S · Parul University\\\, Vadodara — build 
  window
 DTSTART;VALUE=DATE:20261126
@@ -167,24 +149,6 @@ UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:Online
 URL:https://vision.hack2skill.com/event/pwvirtual1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PromptWars x Sphoorthy Engineering College — build window
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-UID:hack-hack2skill-h2s-6aac1c95842f7006f4dabe83-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/promptwars-x-sphoorthy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: PromptWars x Sphoorthy Engineering College registration
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-UID:hack-hack2skill-h2s-6aac1c95842f7006f4dabe83-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/promptwars-x-sphoorthy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window
