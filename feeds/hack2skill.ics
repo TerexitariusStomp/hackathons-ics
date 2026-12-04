@@ -59,24 +59,6 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/watchfacedesignchallenge2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Build with Google Gemini — build window
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261207
-UID:hack-hack2skill-h2s-6ae9a5dd31468ea831043e3e-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/buildwithgemini
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Build with Google Gemini registration
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-UID:hack-hack2skill-h2s-6ae9a5dd31468ea831043e3e-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/buildwithgemini
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Innodata AI Hackathon — build window
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261207
