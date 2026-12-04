@@ -1,3 +1,90 @@
+## 2026-12-04
+
+### Added (11)
+- devfolio-devfolio-hack2027
+- devnovate-devnovate-6b112c2e662a91d009d7ba65
+- hack2skill-h2s-6afc3513dffa09e082d53006
+- unstop-unstop-1745778
+- unstop-unstop-1798284
+- unstop-unstop-1814983
+- unstop-unstop-1832285
+- unstop-unstop-1841591
+- unstop-unstop-1842005
+- unstop-unstop-1842145
+- unstop-unstop-1842146
+
+### Removed (12)
+- devfolio-devfolio-abhyudaya
+- dorahacks-hskchainseoul
+- dorahacks-mozilla-jam-sesh-1
+- unstop-unstop-1760462
+- unstop-unstop-1772235
+- unstop-unstop-1775207
+- unstop-unstop-1781449
+- unstop-unstop-1791410
+- unstop-unstop-1794889
+- unstop-unstop-1806122
+- unstop-unstop-1817389
+- unstop-unstop-1829639
+
+### Rescheduled (58)
+- unstop-unstop-1794479
+- unstop-unstop-1831784
+- unstop-unstop-1759192
+- unstop-unstop-1837449
+- unstop-unstop-1828497
+- unstop-unstop-1817243
+- unstop-unstop-1828678
+- unstop-unstop-1827808
+- unstop-unstop-1838869
+- unstop-unstop-1836830
+- unstop-unstop-1839104
+- unstop-unstop-1812368
+- unstop-unstop-1839499
+- unstop-unstop-1836017
+- unstop-unstop-1832178
+- unstop-unstop-1830705
+- unstop-unstop-1836910
+- unstop-unstop-1829674
+- unstop-unstop-1839990
+- unstop-unstop-1826269
+- unstop-unstop-1839159
+- unstop-unstop-1831381
+- unstop-unstop-1834806
+- unstop-unstop-1828890
+- unstop-unstop-1841367
+- unstop-unstop-1817824
+- unstop-unstop-1817736
+- unstop-unstop-1810554
+- unstop-unstop-1830923
+- unstop-unstop-1829921
+- unstop-unstop-1828118
+- unstop-unstop-1829321
+- unstop-unstop-1800622
+- unstop-unstop-1836681
+- unstop-unstop-1828382
+- unstop-unstop-1831390
+- unstop-unstop-1831393
+- unstop-unstop-1837898
+- unstop-unstop-1826867
+- unstop-unstop-1829467
+- unstop-unstop-1841253
+- unstop-unstop-1827866
+- unstop-unstop-1839918
+- unstop-unstop-1825414
+- unstop-unstop-1837310
+- unstop-unstop-1827472
+- unstop-unstop-1837448
+- unstop-unstop-1836876
+- unstop-unstop-1831394
+- unstop-unstop-1828645
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-12-03
 
 ### Added (22)

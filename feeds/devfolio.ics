@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:ABHYUDAYA 2026 — build window
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261208
-UID:hack-devfolio-devfolio-abhyudaya-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://abhyudaya.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:promptwaves — build window
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261211
@@ -41,7 +32,7 @@ LOCATION:Online
 URL:https://hackodisha-6a.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hackfinity27 — build window
+SUMMARY:Hackfinity27 — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261219
 UID:hack-devfolio-devfolio-hackfinity27-window@hackathons-ics
@@ -165,6 +156,15 @@ UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://texus27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HACK2027 — build window
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] doubleSlash 5.0 — build window

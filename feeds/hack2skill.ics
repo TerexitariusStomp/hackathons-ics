@@ -61,7 +61,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Build with Google Gemini — build window
 DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
 UID:hack-hack2skill-h2s-6ae9a5dd31468ea831043e3e-window@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:Online
@@ -111,6 +111,24 @@ UID:hack-hack2skill-h2s-6afbdfdcdffa09e082d44636-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
 URL:https://vision.hack2skill.com/event/hacknovate8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HACKATHON '27 — build window
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261216
+UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/prpcemhackathon27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: HACKATHON '27 registration
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/prpcemhackathon27
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Futuready by H2S · Parul University\\\, Vadodara — build 

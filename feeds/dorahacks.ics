@@ -50,15 +50,6 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/delphi-agent-competition2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HSK Chain Horizon Hackathon · Seoul — build window
-DTSTART:20261117T030000Z
-DTEND:20261203T040000Z
-UID:hack-dorahacks-hskchainseoul-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/hskchainseoul
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Gnome Tavern Hackathon | Gno.land — build window
 DTSTART:20261123T010000Z
 DTEND:20261218T010000Z
@@ -66,15 +57,5 @@ UID:hack-dorahacks-gnome-tavern-window@hackathons-ics
 DESCRIPTION:Tags: web3 · Source: dorahacks
 LOCATION:Online
 URL:https://dorahacks.io/hackathon/gnome-tavern
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Mozilla Otari Hackathon - Developers Wilding Jam Sesh #1! 
- — build window
-DTSTART:20261125T160000Z
-DTEND:20261203T045900Z
-UID:hack-dorahacks-mozilla-jam-sesh-1-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/mozilla-jam-sesh-1
 END:VEVENT
 END:VCALENDAR
