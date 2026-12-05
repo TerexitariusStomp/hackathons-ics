@@ -41,15 +41,6 @@ LOCATION:Online
 URL:https://hackfinity27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hack For Tomorrow 2026 — build window
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270104
-UID:hack-devfolio-devfolio-hft2026-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hft2026.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:haxfinity — build window
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270105
@@ -174,5 +165,14 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Diversion 2k27 — build window
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+UID:hack-devfolio-devfolio-diversion2k27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://diversion2k27.devfolio.co
 END:VEVENT
 END:VCALENDAR

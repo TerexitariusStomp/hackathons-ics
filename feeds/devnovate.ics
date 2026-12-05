@@ -24,6 +24,25 @@ LOCATION:Remote
 URL:https://devnovate.co/event/hireveinai-ideathon-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] EXECEPTIONS-2026 — build window
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261217
+UID:hack-devnovate-devnovate-6b145cf3662a91d009dc3ffe-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:RV college of engineering
+URL:https://devnovate.co/event/execeptions-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: EXECEPTIONS-2026 registration
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+UID:hack-devnovate-devnovate-6b145cf3662a91d009dc3ffe-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:RV college of engineering
+URL:https://devnovate.co/event/execeptions-2026
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] prompt war X Syntax Squad — build window
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
