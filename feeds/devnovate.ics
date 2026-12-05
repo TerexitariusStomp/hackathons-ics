@@ -138,8 +138,7 @@ LOCATION:Chennai
 URL:https://devnovate.co/event/neuramorphix-hackforge-20
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] VGIS 2027 – 6-Hour Global Innovation Sprint — build wind
- ow
+SUMMARY:VGIS 2027 – 6-Hour Global Innovation Sprint — build window
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
 UID:hack-devnovate-devnovate-6b0a64d89aa56fddab808e1d-window@hackathons-ic
@@ -149,8 +148,8 @@ LOCATION:Virtual
 URL:https://devnovate.co/event/vgis-2027-6-hour-global-innovation-sprint
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: VGIS 2027 – 6-Hour Global Innovation Sprint regi
- stration
+SUMMARY:DEADLINE: VGIS 2027 – 6-Hour Global Innovation Sprint registrati
+ on
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 UID:hack-devnovate-devnovate-6b0a64d89aa56fddab808e1d-reg@hackathons-ics

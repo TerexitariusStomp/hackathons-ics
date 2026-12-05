@@ -113,8 +113,7 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/prpcemhackathon27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Futuready by H2S · Parul University\\\, Vadodara — build 
- window
+SUMMARY:Futuready by H2S · Parul University\\\, Vadodara — build window
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261218
 UID:hack-hack2skill-h2s-6b03913231468ea8314ee247-window@hackathons-ics
@@ -123,8 +122,8 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/futuready-vadodara-07122026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Futuready by H2S · Parul University\\\, Vadodara 
- registration
+SUMMARY:DEADLINE: Futuready by H2S · Parul University\\\, Vadodara regist
+ ration
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 UID:hack-hack2skill-h2s-6b03913231468ea8314ee247-reg@hackathons-ics

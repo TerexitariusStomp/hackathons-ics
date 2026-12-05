@@ -24,15 +24,6 @@ LOCATION:Online
 URL:https://codegeist2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Kiroween 2026 — build window
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261205
-UID:hack-devpost-devpost-31667-window@hackathons-ics
-DESCRIPTION:Source: devpost
-LOCATION:Online
-URL:https://kiroween.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:QNX Global Hackathon — build window
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261216
@@ -86,5 +77,14 @@ UID:hack-devpost-devpost-31571-window@hackathons-ics
 DESCRIPTION:Source: devpost
 LOCATION:Online
 URL:https://cloud9.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Twilio Voice AI Hackathon — build window
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270126
+UID:hack-devpost-devpost-31893-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://twilio.devpost.com/
 END:VEVENT
 END:VCALENDAR
