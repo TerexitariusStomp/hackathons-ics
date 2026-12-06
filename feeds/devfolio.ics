@@ -68,7 +68,7 @@ LOCATION:TBA
 URL:https://techacks05.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] GOA BUILDATHON 27 — build window
+SUMMARY:GOA BUILDATHON 27 — build window
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 UID:hack-devfolio-devfolio-goa-buildathon-window@hackathons-ics
@@ -122,7 +122,7 @@ LOCATION:TBA
 URL:https://makeathon-9.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hacksprint 3.0 — build window
+SUMMARY:Hacksprint 3.0 — build window
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
@@ -140,7 +140,7 @@ LOCATION:TBA
 URL:https://minefesto2k27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Texus 2027 — build window
+SUMMARY:Texus 2027 — build window
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
