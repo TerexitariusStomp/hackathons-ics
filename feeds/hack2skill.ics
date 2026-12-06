@@ -41,42 +41,6 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/promptwarsdelhincr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Watch Face Design Challenge 2026 — build window
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261207
-UID:hack-hack2skill-h2s-6accc56533dcbd6a9ae74556-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/watchfacedesignchallenge2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Watch Face Design Challenge 2026 registration
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-UID:hack-hack2skill-h2s-6accc56533dcbd6a9ae74556-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/watchfacedesignchallenge2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Innodata AI Hackathon — build window
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261207
-UID:hack-hack2skill-h2s-6aeb0aafdffa09e0829f7797-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/innodata
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Innodata AI Hackathon registration
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-UID:hack-hack2skill-h2s-6aeb0aafdffa09e0829f7797-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/innodata
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HACKNOVATE 8.0 — build window
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270121
