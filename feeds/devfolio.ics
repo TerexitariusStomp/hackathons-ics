@@ -158,7 +158,7 @@ LOCATION:TBA
 URL:https://hack2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] doubleSlash 5.0 — build window
+SUMMARY:doubleSlash 5.0 — build window
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics

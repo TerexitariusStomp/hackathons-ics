@@ -59,24 +59,6 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/hacknovate8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HACKATHON '27 — build window
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261216
-UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/prpcemhackathon27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HACKATHON '27 registration
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/prpcemhackathon27
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Futuready by H2S · Parul University\\\, Vadodara — build window
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261218
@@ -112,6 +94,24 @@ UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:Online
 URL:https://vision.hack2skill.com/event/pwvirtual1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] IRYS Presents Prove & Build. — build window
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261229
+UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/irys_hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: IRYS Presents Prove & Build. registration
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/irys_hackathon
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window
