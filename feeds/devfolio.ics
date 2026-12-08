@@ -59,15 +59,6 @@ LOCATION:TBA
 URL:https://hacknorth.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:haxfinity — build window
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270105
-UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://haxfinity.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Winter of Code 6.0 — build window
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270120
@@ -113,6 +104,15 @@ LOCATION:TBA
 URL:https://hack-with-gdg-s4.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hack Nexus 2027 — build window
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+UID:hack-devfolio-devfolio-hack-nexus-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack-nexus.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Innerve 11.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
@@ -122,15 +122,6 @@ LOCATION:TBA
 URL:https://innerve-11.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hack Nexus 2027 — build window
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270201
-UID:hack-devfolio-devfolio-hack-nexus-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack-nexus.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Makeathon 9.0 — build window
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
@@ -138,6 +129,15 @@ UID:hack-devfolio-devfolio-makeathon-9-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://makeathon-9.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:haxfinity — build window
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://haxfinity.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hacksprint 3.0 — build window

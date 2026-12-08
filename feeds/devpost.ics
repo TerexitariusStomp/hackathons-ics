@@ -14,6 +14,15 @@ LOCATION:Online
 URL:https://arbiter-hacks-v1.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] UGREEN Hackathon 2026 on AI NAS — build window
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261217
+UID:hack-devpost-devpost-31552-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://ugreenhackathon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Codegeist 2026: Build with context. Ship with confidence. — buil
  d window
 DTSTART;VALUE=DATE:20261027
@@ -68,15 +77,6 @@ UID:hack-devpost-devpost-31571-window@hackathons-ics
 DESCRIPTION:Source: devpost
 LOCATION:Online
 URL:https://cloud9.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Build with AI - PICO Space Program — build window
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20270202
-UID:hack-devpost-devpost-31886-window@hackathons-ics
-DESCRIPTION:Source: devpost
-LOCATION:Online
-URL:https://pico-space-program.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Twilio Voice AI Hackathon — build window

@@ -77,25 +77,6 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/prpcemhackathon27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Futuready by H2S · Parul University\\\, Vadodara — build window
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261218
-UID:hack-hack2skill-h2s-6b03913231468ea8314ee247-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/futuready-vadodara-07122026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Futuready by H2S · Parul University\\\, Vadodara regist
- ration
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-UID:hack-hack2skill-h2s-6b03913231468ea8314ee247-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/futuready-vadodara-07122026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Virtual: PromptWars — build window
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261214
@@ -114,24 +95,6 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/pwvirtual1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] IRYS Presents Prove & Build. — build window
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261229
-UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/irys_hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: IRYS Presents Prove & Build. registration
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/irys_hackathon
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] A&T Ownlython 2027 — build window
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261226
@@ -148,6 +111,43 @@ UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:Online
 URL:https://vision.hack2skill.com/event/atownlython2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Agentic Architect Accelerator\\\, India — build window
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270201
+UID:hack-hack2skill-h2s-6b058af431468ea8315334fb-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/agentic-architect-accelerator-in
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Agentic Architect Accelerator\\\, India registrati
+ on
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+UID:hack-hack2skill-h2s-6b058af431468ea8315334fb-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/agentic-architect-accelerator-in
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] IRYS Presents Prove & Build — build window
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270105
+UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/irys_hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: IRYS Presents Prove & Build registration
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/irys_hackathon
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window

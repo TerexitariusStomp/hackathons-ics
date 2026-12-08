@@ -1,5 +1,96 @@
 ## 2026-12-08
 
+### Added (15)
+- devnovate-devnovate-6b1835f3662a91d0097f6030
+- devpost-devpost-31552
+- hack2skill-h2s-6b058af431468ea8315334fb
+- unstop-unstop-1794889
+- unstop-unstop-1799179
+- unstop-unstop-1801235
+- unstop-unstop-1831381
+- unstop-unstop-1831390
+- unstop-unstop-1831393
+- unstop-unstop-1844747
+- unstop-unstop-1848793
+- unstop-unstop-1849209
+- unstop-unstop-1849795
+- unstop-unstop-1849847
+- unstop-unstop-1850229
+
+### Removed (12)
+- devpost-devpost-31886
+- hack2skill-h2s-6b03913231468ea8314ee247
+- unstop-unstop-1652247
+- unstop-unstop-1746142
+- unstop-unstop-1772164
+- unstop-unstop-1773246
+- unstop-unstop-1776729
+- unstop-unstop-1811493
+- unstop-unstop-1831389
+- unstop-unstop-1837898
+- unstop-unstop-1842145
+- unstop-unstop-1848499
+
+### Rescheduled (61)
+- unstop-unstop-1844080
+- unstop-unstop-1829531
+- unstop-unstop-1747120
+- devfolio-devfolio-hack-nexus
+- unstop-unstop-1846518
+- unstop-unstop-1830666
+- unstop-unstop-1847086
+- unstop-unstop-1794479
+- unstop-unstop-1842146
+- unstop-unstop-1842576
+- unstop-unstop-1848744
+- unstop-unstop-1831394
+- unstop-unstop-1825823
+- unstop-unstop-1838869
+- unstop-unstop-1842626
+- unstop-unstop-1844833
+- unstop-unstop-1839978
+- unstop-unstop-1834806
+- unstop-unstop-1839990
+- unstop-unstop-1844897
+- unstop-unstop-1847928
+- unstop-unstop-1836910
+- devfolio-devfolio-haxfinity
+- unstop-unstop-1817243
+- unstop-unstop-1843390
+- unstop-unstop-1832285
+- unstop-unstop-1842005
+- unstop-unstop-1839159
+- unstop-unstop-1841591
+- unstop-unstop-1842625
+- unstop-unstop-1786652
+- unstop-unstop-1798284
+- unstop-unstop-1839918
+- unstop-unstop-1843777
+- unstop-unstop-1845342
+- unstop-unstop-1837310
+- unstop-unstop-1821495
+- unstop-unstop-1841253
+- unstop-unstop-1826269
+- unstop-unstop-1845013
+- hack2skill-h2s-6aed817f31468ea8310e45e5
+- unstop-unstop-1837449
+- unstop-unstop-1848111
+- unstop-unstop-1847820
+- unstop-unstop-1759192
+- unstop-unstop-1843198
+- unstop-unstop-1836876
+- unstop-unstop-1848639
+- unstop-unstop-1836653
+- unstop-unstop-1825414
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-08
+
 ### Added (21)
 - devfolio-devfolio-hacknorth
 - devfolio-devfolio-thunder-code-season
