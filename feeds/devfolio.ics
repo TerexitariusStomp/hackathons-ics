@@ -23,6 +23,15 @@ LOCATION:Online
 URL:https://ctf-cicada26.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Thunder Code Season 01 — build window
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261219
+UID:hack-devfolio-devfolio-thunder-code-season-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://thunder-code-season.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:hackodisha-6.0 — build window
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
@@ -39,6 +48,15 @@ UID:hack-devfolio-devfolio-hackfinity27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:Online
 URL:https://hackfinity27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HackNorth: Polar Edition — build window
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261219
+UID:hack-devfolio-devfolio-hacknorth-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hacknorth.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:haxfinity — build window
@@ -113,7 +131,7 @@ LOCATION:TBA
 URL:https://hack-nexus.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Makeathon 9.0 — build window
+SUMMARY:Makeathon 9.0 — build window
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 UID:hack-devfolio-devfolio-makeathon-9-window@hackathons-ics
@@ -149,15 +167,6 @@ LOCATION:TBA
 URL:https://texus27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HACK2027 — build window
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack2027.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:doubleSlash 5.0 — build window
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
@@ -165,14 +174,5 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Diversion 2k27 — build window
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-UID:hack-devfolio-devfolio-diversion2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://diversion2k27.devfolio.co
 END:VEVENT
 END:VCALENDAR

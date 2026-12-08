@@ -59,6 +59,24 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/hacknovate8
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] HACKATHON '27 — build window
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261216
+UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/prpcemhackathon27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: HACKATHON '27 registration
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/prpcemhackathon27
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Futuready by H2S · Parul University\\\, Vadodara — build window
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261218
@@ -78,7 +96,7 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/futuready-vadodara-07122026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Virtual: PromptWars — build window
+SUMMARY:Virtual: PromptWars — build window
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261214
 UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-window@hackathons-ics
@@ -87,7 +105,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/pwvirtual1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Virtual: PromptWars registration
+SUMMARY:DEADLINE: Virtual: PromptWars registration
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
@@ -112,6 +130,24 @@ UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] A&T Ownlython 2027 — build window
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261226
+UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/atownlython2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: A&T Ownlython 2027 registration
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/atownlython2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window
