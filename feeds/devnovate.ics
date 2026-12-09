@@ -100,7 +100,7 @@ LOCATION:Microsoft Office Hyderabad
 URL:https://devnovate.co/event/hack-with-hyderabad-40
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Sandeep Kumar Lankapure — build window
+SUMMARY:Sandeep Kumar Lankapure — build window
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-window@hackathons-ic
@@ -110,7 +110,7 @@ LOCATION:Microsoft office\\\, Hyderabad
 URL:https://devnovate.co/event/sandeep-kumar-lankapure
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Sandeep Kumar Lankapure registration
+SUMMARY:DEADLINE: Sandeep Kumar Lankapure registration
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-reg@hackathons-ics

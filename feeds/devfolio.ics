@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:promptwaves — build window
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261211
-UID:hack-devfolio-devfolio-promptwaves-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://promptwaves.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] CTF CICADA 2026 — build window
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270111
@@ -165,6 +156,15 @@ UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://texus27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HACK2027 — build window
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:doubleSlash 5.0 — build window
