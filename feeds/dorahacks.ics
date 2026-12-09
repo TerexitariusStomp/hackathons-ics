@@ -23,15 +23,6 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/qday
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Reactive Omni Buildathon — build window
-DTSTART:20261104T120000Z
-DTEND:20261205T200000Z
-UID:hack-dorahacks-reactive-omni-buildathon-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/reactive-omni-buildathon
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Build with CMC: API Hackathon (Plushie) — build window
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261211

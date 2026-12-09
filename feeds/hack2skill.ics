@@ -69,8 +69,8 @@ URL:https://vision.hack2skill.com/event/prpcemhackathon27
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] DEADLINE: HACKATHON '27 registration
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
@@ -148,6 +148,26 @@ UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Futuready by H2S · Karnavati University\\\, Gandhinagar —
+  build window
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+UID:hack-hack2skill-h2s-6b191b85ada4ffd04a386083-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/futuready-gandhinagar-11122026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Futuready by H2S · Karnavati University\\\, Gandh
+ inagar registration
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+UID:hack-hack2skill-h2s-6b191b85ada4ffd04a386083-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:TBA
+URL:https://vision.hack2skill.com/event/futuready-gandhinagar-11122026
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window

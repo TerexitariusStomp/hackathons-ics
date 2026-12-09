@@ -14,15 +14,6 @@ LOCATION:Online
 URL:https://ctf-cicada26.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Thunder Code Season 01 — build window
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261219
-UID:hack-devfolio-devfolio-thunder-code-season-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://thunder-code-season.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:hackodisha-6.0 — build window
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
@@ -138,6 +129,15 @@ UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://hacksprint-3.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HackTU 8.0 — build window
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+UID:hack-devfolio-devfolio-hacktu-8-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hacktu-8.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Minefesto 2K27 — build window
