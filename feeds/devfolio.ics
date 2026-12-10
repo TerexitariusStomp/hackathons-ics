@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:[NEW] CTF CICADA 2026 — build window
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20270111
-UID:hack-devfolio-devfolio-ctf-cicada26-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://ctf-cicada26.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:hackodisha-6.0 — build window
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
@@ -140,7 +131,7 @@ LOCATION:TBA
 URL:https://hacktu-8.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Minefesto 2K27 — build window
+SUMMARY:Minefesto 2K27 — build window
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
@@ -174,5 +165,14 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Diversion 2k27 — build window
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+UID:hack-devfolio-devfolio-diversion2k27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://diversion2k27.devfolio.co
 END:VEVENT
 END:VCALENDAR

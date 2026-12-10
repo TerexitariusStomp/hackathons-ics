@@ -23,15 +23,6 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/qday
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Build with CMC: API Hackathon (Plushie) — build window
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261211
-UID:hack-dorahacks-coinmarketcap-api-202611-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/coinmarketcap-api-202611
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Agent Arena Competition: Evidence Mining — build window
 DTSTART:20261113T160000Z
 DTEND:20261211T170000Z
@@ -48,5 +39,14 @@ UID:hack-dorahacks-gnome-tavern-window@hackathons-ics
 DESCRIPTION:Tags: web3 · Source: dorahacks
 LOCATION:Online
 URL:https://dorahacks.io/hackathon/gnome-tavern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Stellar Hacks: Full Orbit — build window
+DTSTART:20261210T160000Z
+DTEND:20261229T200000Z
+UID:hack-dorahacks-stellar-hacks-full-orbit-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/stellar-hacks-full-orbit
 END:VEVENT
 END:VCALENDAR
