@@ -104,6 +104,15 @@ LOCATION:TBA
 URL:https://makeathon-9.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Texus 2027 — build window
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://texus27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:haxfinity — build window
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
@@ -138,15 +147,6 @@ UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://minefesto2k27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Texus 2027 — build window
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
-UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://texus27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] HACK2027 — build window

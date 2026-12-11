@@ -138,7 +138,7 @@ LOCATION:SVNIT Campus\\\, SVNIT Surat
 URL:https://devnovate.co/event/dotslash-100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] NeuraMorphix HackForge 2.0 — build window
+SUMMARY:NeuraMorphix HackForge 2.0 — build window
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270215
 UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-window@hackathons-ic
@@ -148,7 +148,7 @@ LOCATION:Chennai
 URL:https://devnovate.co/event/neuramorphix-hackforge-20
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: NeuraMorphix HackForge 2.0 registration
+SUMMARY:DEADLINE: NeuraMorphix HackForge 2.0 registration
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-reg@hackathons-ics

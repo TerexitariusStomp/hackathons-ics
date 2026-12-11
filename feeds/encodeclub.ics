@@ -62,39 +62,6 @@ URL:https://www.encodeclub.com/programmes/concordium-trusted-agents-hackat
  hon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Encode: Build your content-led GTM motion: Hackathon — build win
- dow
-DTSTART:20261110T180000Z
-DTEND:20261110T213000Z
-UID:hack-encode-flywheel-content-led-gtm-hackathon-window@hackathons-ics
-DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
-LOCATION:In-Person
-URL:https://www.encodeclub.com/programmes/flywheel-content-led-gtm-hackath
- on
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Encode: Build your content-led GTM motion: Hackathon reg
- istration
-DTSTART:20261110T213000Z
-DTEND:20261110T223000Z
-UID:hack-encode-flywheel-content-led-gtm-hackathon-reg@hackathons-ics
-DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
-LOCATION:In-Person
-URL:https://www.encodeclub.com/programmes/flywheel-content-led-gtm-hackath
- on
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Encode: Build your content-led GTM motion: Hackathon sub
- missions
-DTSTART:20261110T213000Z
-DTEND:20261110T223000Z
-UID:hack-encode-flywheel-content-led-gtm-hackathon-sub@hackathons-ics
-DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
-LOCATION:In-Person
-URL:https://www.encodeclub.com/programmes/flywheel-content-led-gtm-hackath
- on
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Encode: Computer Use Agents Hackathon: London Edition — build wi
  ndow
 DTSTART:20261128T090000Z

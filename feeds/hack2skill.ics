@@ -113,7 +113,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/atownlython2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Agentic Architect Accelerator\\\, India — build window
+SUMMARY:[NEW] Agentic Architect Accelerator India — build window
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270201
 UID:hack-hack2skill-h2s-6b058af431468ea8315334fb-window@hackathons-ics
@@ -122,8 +122,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/agentic-architect-accelerator-in
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Agentic Architect Accelerator\\\, India registrati
- on
+SUMMARY:[NEW] DEADLINE: Agentic Architect Accelerator India registration
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 UID:hack-hack2skill-h2s-6b058af431468ea8315334fb-reg@hackathons-ics
@@ -133,8 +132,8 @@ URL:https://vision.hack2skill.com/event/agentic-architect-accelerator-in
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] IRYS Presents Prove & Build — build window
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20270105
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270102
 UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-window@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
@@ -150,24 +149,22 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Futuready by H2S · Karnavati University\\\, Gandhinagar —
-  build window
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261212
-UID:hack-hack2skill-h2s-6b191b85ada4ffd04a386083-window@hackathons-ics
+SUMMARY:[NEW] Buildathon 1.0 — build window
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261218
+UID:hack-hack2skill-h2s-6b1963abada4ffd04a398402-window@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
-URL:https://vision.hack2skill.com/event/futuready-gandhinagar-11122026
+URL:https://vision.hack2skill.com/event/buildathon2187
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Futuready by H2S · Karnavati University\\\, Gandh
- inagar registration
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-UID:hack-hack2skill-h2s-6b191b85ada4ffd04a386083-reg@hackathons-ics
+SUMMARY:[NEW] DEADLINE: Buildathon 1.0 registration
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+UID:hack-hack2skill-h2s-6b1963abada4ffd04a398402-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
-URL:https://vision.hack2skill.com/event/futuready-gandhinagar-11122026
+URL:https://vision.hack2skill.com/event/buildathon2187
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window
