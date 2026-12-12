@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:hackodisha-6.0 — build window
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-UID:hack-devfolio-devfolio-hackodisha-6a-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://hackodisha-6a.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hackfinity27 — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261219
@@ -57,6 +48,15 @@ UID:hack-devfolio-devfolio-goa-buildathon-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://goa-buildathon.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] PeakHacks 2027 — build window
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+UID:hack-devfolio-devfolio-peakhacks-2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://peakhacks-2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK 6.0 — build window

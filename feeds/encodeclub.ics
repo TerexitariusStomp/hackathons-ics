@@ -34,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Encode: Concordium Trusted Agents Hackathon — build window
 DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261219
 UID:hack-encode-concordium-trusted-agents-hackathon-window@hackathons-ics
 DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
 LOCATION:Online

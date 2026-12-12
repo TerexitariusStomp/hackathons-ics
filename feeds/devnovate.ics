@@ -24,25 +24,6 @@ LOCATION:Remote
 URL:https://devnovate.co/event/hireveinai-ideathon-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BENGALURU BUILDER'S TABLE — build window
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-UID:hack-devnovate-devnovate-6b0181f7eba10569898337ac-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Microsoft Office\\\, Bangalore
-URL:https://devnovate.co/event/bengaluru-builders-table
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: BENGALURU BUILDER'S TABLE registration
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-UID:hack-devnovate-devnovate-6b0181f7eba10569898337ac-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Microsoft Office\\\, Bangalore
-URL:https://devnovate.co/event/bengaluru-builders-table
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] EXCEPTIONS 2026 — build window
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
@@ -155,6 +136,29 @@ UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Chennai
 URL:https://devnovate.co/event/neuramorphix-hackforge-20
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] XPLOITX 2.0 International Cybersecurity CTF 2027 — build w
+ indow
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+UID:hack-devnovate-devnovate-6b1cde31662a91d009d60722-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:https://maps.app.goo.gl/uZEeWjGSbm2ydXfKA
+URL:https://devnovate.co/event/xploitx-20-international-cybersecurity-ctf-
+ 2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: XPLOITX 2.0 International Cybersecurity CTF 2027 r
+ egistration
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+UID:hack-devnovate-devnovate-6b1cde31662a91d009d60722-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:https://maps.app.goo.gl/uZEeWjGSbm2ydXfKA
+URL:https://devnovate.co/event/xploitx-20-international-cybersecurity-ctf-
+ 2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VGIS 2027 – 6-Hour Global Innovation Sprint — build window

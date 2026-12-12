@@ -149,24 +149,6 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Buildathon 1.0 — build window
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261218
-UID:hack-hack2skill-h2s-6b1963abada4ffd04a398402-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/buildathon2187
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Buildathon 1.0 registration
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-UID:hack-hack2skill-h2s-6b1963abada4ffd04a398402-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/buildathon2187
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HACK CITY — build window
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118

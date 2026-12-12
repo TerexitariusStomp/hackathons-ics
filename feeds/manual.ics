@@ -25,28 +25,6 @@ LOCATION:Online
 URL:https://near.ai/hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hermes Agent Plugin Hackathon — build window
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261112
-UID:hack-hermes-agent-plugin-hackathon-window@hackathons-ics
-DESCRIPTION:Prize: $20\\\,000 · Tags: ai-agents\\\, plugins · Source: ma
- nual
-LOCATION:Online
-URL:https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugi
- n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Hermes Agent Plugin Hackathon submissions
-DTSTART:20261111T220000Z
-DTEND:20261111T230000Z
-UID:hack-hermes-agent-plugin-hackathon-sub@hackathons-ics
-DESCRIPTION:Prize: $20\\\,000 · Tags: ai-agents\\\, plugins · Source: ma
- nual
-LOCATION:Online
-URL:https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugi
- n
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:PayPal AI Hackathon — build window
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261113

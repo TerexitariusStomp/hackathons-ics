@@ -1,3 +1,108 @@
+## 2026-12-12
+
+### Added (18)
+- devfolio-devfolio-peakhacks-2027
+- devnovate-devnovate-6b1cde31662a91d009d60722
+- devpost-devpost-31787
+- lablab-techex-global-london-hackathon
+- unstop-unstop-1764452
+- unstop-unstop-1764454
+- unstop-unstop-1764460
+- unstop-unstop-1771992
+- unstop-unstop-1799092
+- unstop-unstop-1817240
+- unstop-unstop-1820868
+- unstop-unstop-1841253
+- unstop-unstop-1847407
+- unstop-unstop-1849632
+- unstop-unstop-1854332
+- unstop-unstop-1856637
+- unstop-unstop-1856934
+- unstop-unstop-1856976
+
+### Removed (22)
+- devfolio-devfolio-hackodisha-6a
+- devnovate-devnovate-6b0181f7eba10569898337ac
+- devpost-devpost-32024
+- dorahacks-2418
+- dorahacks-delphi-agent-competition2
+- dorahacks-gnome-tavern
+- dorahacks-qday
+- dorahacks-stellar-hacks-full-orbit
+- hack2skill-h2s-6b1963abada4ffd04a398402
+- hermes-agent-plugin-hackathon
+- unstop-unstop-1773120
+- unstop-unstop-1820028
+- unstop-unstop-1820502
+- unstop-unstop-1820851
+- unstop-unstop-1822546
+- unstop-unstop-1823779
+- unstop-unstop-1828678
+- unstop-unstop-1844651
+- unstop-unstop-1844747
+- unstop-unstop-1848111
+- unstop-unstop-1851976
+- unstop-unstop-1852026
+
+### Rescheduled (53)
+- unstop-unstop-1853976
+- unstop-unstop-1849847
+- unstop-unstop-1821495
+- unstop-unstop-1786652
+- unstop-unstop-1854634
+- unstop-unstop-1833928
+- unstop-unstop-1854313
+- unstop-unstop-1853619
+- unstop-unstop-1844897
+- unstop-unstop-1826269
+- unstop-unstop-1837449
+- unstop-unstop-1845013
+- unstop-unstop-1843390
+- unstop-unstop-1840666
+- unstop-unstop-1850696
+- unstop-unstop-1843777
+- unstop-unstop-1847820
+- unstop-unstop-1845342
+- unstop-unstop-1842576
+- unstop-unstop-1847928
+- unstop-unstop-1849206
+- unstop-unstop-1844080
+- unstop-unstop-1852166
+- unstop-unstop-1849209
+- unstop-unstop-1852167
+- lablab-agent-stack-48-ai-agents-hackathon
+- unstop-unstop-1854919
+- unstop-unstop-1855031
+- unstop-unstop-1844916
+- unstop-unstop-1823424
+- unstop-unstop-1850229
+- unstop-unstop-1844967
+- unstop-unstop-1848793
+- unstop-unstop-1853268
+- unstop-unstop-1801235
+- unstop-unstop-1844833
+- unstop-unstop-1747120
+- unstop-unstop-1839978
+- unstop-unstop-1846518
+- encode-concordium-trusted-agents-hackathon
+- unstop-unstop-1850966
+- unstop-unstop-1829531
+- unstop-unstop-1852528
+- unstop-unstop-1849795
+- unstop-unstop-1847292
+- unstop-unstop-1847086
+- unstop-unstop-1848744
+- unstop-unstop-1850647
+- unstop-unstop-1851398
+- unstop-unstop-1852523
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+- EMPTY dorahacks (0 events)
+
+
 ## 2026-12-11
 
 ### Added (11)

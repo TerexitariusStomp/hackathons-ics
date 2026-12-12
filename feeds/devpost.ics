@@ -33,6 +33,15 @@ LOCATION:Online
 URL:https://codegeist2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] GenHacks — build window
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261227
+UID:hack-devpost-devpost-31787-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://genhacks-open.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:QNX Global Hackathon — build window
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261216
@@ -49,15 +58,6 @@ UID:hack-devpost-devpost-32026-window@hackathons-ics
 DESCRIPTION:Source: devpost
 LOCATION:Online
 URL:https://cognizant-agenticweb.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Relate by Neo4j Hackathon — build window
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261212
-UID:hack-devpost-devpost-32024-window@hackathons-ics
-DESCRIPTION:Source: devpost
-LOCATION:Online
-URL:https://relate.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — build windo
@@ -79,7 +79,7 @@ LOCATION:Online
 URL:https://pico-space-program.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Twilio Voice AI Hackathon — build window
+SUMMARY:Twilio Voice AI Hackathon — build window
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270126
 UID:hack-devpost-devpost-31893-window@hackathons-ics
