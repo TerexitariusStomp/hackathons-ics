@@ -25,24 +25,6 @@ LOCATION:Online
 URL:https://near.ai/hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PayPal AI Hackathon — build window
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261113
-UID:hack-paypal-ai-hackathon-window@hackathons-ics
-DESCRIPTION:Prize: $67\\\,500 · Tags: ai\\\, payments · Source: manual
-LOCATION:Online
-URL:https://paypalaihackathon.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: PayPal AI Hackathon submissions
-DTSTART:20261112T200000Z
-DTEND:20261112T210000Z
-UID:hack-paypal-ai-hackathon-sub@hackathons-ics
-DESCRIPTION:Prize: $67\\\,500 · Tags: ai\\\, payments · Source: manual
-LOCATION:Online
-URL:https://paypalaihackathon.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Airwallex Agentic Banking Hackathon — build window
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hackathons-ics//hackathon-megaplan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon Megaplan — dorahacks
+BEGIN:VEVENT
+SUMMARY:[NEW] Cortensor Hackathon #5 — build window
+DTSTART:20261016T070000Z
+DTEND:20261219T075900Z
+UID:hack-dorahacks-2418-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/2418
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Gnome Tavern Hackathon | Gno.land — build window
+DTSTART:20261123T010000Z
+DTEND:20261218T010000Z
+UID:hack-dorahacks-gnome-tavern-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/gnome-tavern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Stellar Hacks: Full Orbit — build window
+DTSTART:20261210T160000Z
+DTEND:20261229T200000Z
+UID:hack-dorahacks-stellar-hacks-full-orbit-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/stellar-hacks-full-orbit
+END:VEVENT
+END:VCALENDAR

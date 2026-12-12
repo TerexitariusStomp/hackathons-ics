@@ -5,6 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
+SUMMARY:[NEW] Hackerz-Ember — build window
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+UID:hack-devfolio-devfolio-hackerzember-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://hackerzember.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hackfinity27 — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261219
@@ -165,14 +174,5 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Diversion 2k27 — build window
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-UID:hack-devfolio-devfolio-diversion2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://diversion2k27.devfolio.co
 END:VEVENT
 END:VCALENDAR
