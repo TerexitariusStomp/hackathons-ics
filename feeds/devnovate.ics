@@ -24,7 +24,7 @@ LOCATION:Remote
 URL:https://devnovate.co/event/hireveinai-ideathon-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] EXCEPTIONS 2026 — build window
+SUMMARY:EXCEPTIONS 2026 — build window
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
 UID:hack-devnovate-devnovate-6b151345662a91d009f821e0-window@hackathons-ic
@@ -34,7 +34,7 @@ LOCATION:RV college of engineering
 URL:https://devnovate.co/event/exceptions-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: EXCEPTIONS 2026 registration
+SUMMARY:DEADLINE: EXCEPTIONS 2026 registration
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 UID:hack-devnovate-devnovate-6b151345662a91d009f821e0-reg@hackathons-ics
@@ -54,8 +54,8 @@ URL:https://devnovate.co/event/hack-with-hyderabad-40
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DEADLINE: Hack With Hyderabad 4.0 registration
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
 UID:hack-devnovate-devnovate-6af9f527eba1056989ad01d9-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Microsoft Office Hyderabad
@@ -181,7 +181,7 @@ LOCATION:Virtual
 URL:https://devnovate.co/event/vgis-2027-6-hour-global-innovation-sprint
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HackVerse 1.0 2027 — build window
+SUMMARY:HackVerse 1.0 2027 — build window
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
 UID:hack-devnovate-devnovate-6b1552c4662a91d0090fba58-window@hackathons-ic
@@ -192,7 +192,7 @@ LOCATION:Bapuji Institute of Engineering and Technology (BIET)\\\, Davange
 URL:https://devnovate.co/event/hackverse-10-2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HackVerse 1.0 2027 registration
+SUMMARY:DEADLINE: HackVerse 1.0 2027 registration
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 UID:hack-devnovate-devnovate-6b1552c4662a91d0090fba58-reg@hackathons-ics

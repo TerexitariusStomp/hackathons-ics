@@ -1,3 +1,81 @@
+## 2026-12-13
+
+### Added (7)
+- devpost-devpost-31972
+- unstop-unstop-1786997
+- unstop-unstop-1855031
+- unstop-unstop-1856898
+- unstop-unstop-1859609
+- unstop-unstop-1859645
+- unstop-unstop-1859718
+
+### Removed (7)
+- airwallex-agentic-banking-hackathon
+- devpost-devpost-31552
+- unstop-unstop-1755564
+- unstop-unstop-1763620
+- unstop-unstop-1829921
+- unstop-unstop-1840666
+- unstop-unstop-1845342
+
+### Rescheduled (53)
+- unstop-unstop-1854919
+- unstop-unstop-1856976
+- unstop-unstop-1850696
+- unstop-unstop-1801235
+- unstop-unstop-1853268
+- unstop-unstop-1852166
+- unstop-unstop-1747120
+- unstop-unstop-1847086
+- unstop-unstop-1856934
+- unstop-unstop-1852528
+- unstop-unstop-1847820
+- unstop-unstop-1831393
+- unstop-unstop-1853976
+- unstop-unstop-1849847
+- unstop-unstop-1786652
+- unstop-unstop-1844833
+- unstop-unstop-1842576
+- unstop-unstop-1854332
+- unstop-unstop-1821495
+- unstop-unstop-1847928
+- unstop-unstop-1849632
+- unstop-unstop-1850693
+- unstop-unstop-1833928
+- unstop-unstop-1842626
+- unstop-unstop-1846518
+- unstop-unstop-1849209
+- unstop-unstop-1856637
+- unstop-unstop-1854634
+- unstop-unstop-1853619
+- unstop-unstop-1858368
+- unstop-unstop-1831394
+- unstop-unstop-1839159
+- unstop-unstop-1848744
+- unstop-unstop-1850966
+- unstop-unstop-1844967
+- unstop-unstop-1854313
+- unstop-unstop-1848793
+- unstop-unstop-1859127
+- unstop-unstop-1831381
+- unstop-unstop-1832324
+- unstop-unstop-1840412
+- unstop-unstop-1847407
+- unstop-unstop-1850647
+- unstop-unstop-1852523
+- unstop-unstop-1787722
+- unstop-unstop-1839978
+- unstop-unstop-1851398
+- unstop-unstop-1823424
+- unstop-unstop-1847292
+- unstop-unstop-1849206
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-12-12
 
 ### Added (13)

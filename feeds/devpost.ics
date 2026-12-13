@@ -14,15 +14,6 @@ LOCATION:Online
 URL:https://arbiter-hacks-v1.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] UGREEN Hackathon 2026 on AI NAS — build window
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261214
-UID:hack-devpost-devpost-31552-window@hackathons-ics
-DESCRIPTION:Source: devpost
-LOCATION:Online
-URL:https://ugreenhackathon.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Codegeist 2026: Build with context. Ship with confidence. — buil
  d window
 DTSTART;VALUE=DATE:20261027
@@ -49,6 +40,15 @@ UID:hack-devpost-devpost-31083-window@hackathons-ics
 DESCRIPTION:Source: devpost
 LOCATION:Online
 URL:https://qnx.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] SLAY HACKS — build window
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261226
+UID:hack-devpost-devpost-31972-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://slayy-hacks.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Open Agentic Web Challenge — build window

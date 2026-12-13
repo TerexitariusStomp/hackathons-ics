@@ -87,8 +87,8 @@ URL:https://vision.hack2skill.com/event/pwvirtual1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DEADLINE: Virtual: PromptWars registration
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:Online
