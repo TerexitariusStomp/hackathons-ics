@@ -1102,6 +1102,16 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Hacknexus — build window
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:hack-unstop-unstop-1746846-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/hacknexus-mastermind-research-technologi
+ es-1746846
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hacksmart 2.0 Hackathon — build window
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -1711,6 +1721,16 @@ DESCRIPTION:Source: unstop
 LOCATION:TBA
 URL:https://unstop.com/hackathons/winter-data-science-hackathon-gradient-l
  earnings-1839499
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Winter of Code Social 2026 — build window
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+UID:hack-unstop-unstop-1841253-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1
+ 841253
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon —

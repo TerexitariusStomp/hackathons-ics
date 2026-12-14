@@ -1,5 +1,40 @@
 ## 2026-12-14
 
+### Added (4)
+- devnovate-devnovate-6b0807469aa56fddab5721d1
+- spar-spring-2027
+- unstop-unstop-1746846
+- unstop-unstop-1841253
+
+### Removed (19)
+- devfolio-devfolio-diversion2k27
+- devfolio-devfolio-doubleslash5
+- devfolio-devfolio-goa-buildathon
+- devfolio-devfolio-hack-1736
+- devfolio-devfolio-hack-nexus
+- devfolio-devfolio-hack-with-gdg-s4
+- devfolio-devfolio-hack2027
+- devfolio-devfolio-hackerzember
+- devfolio-devfolio-hackfinity27
+- devfolio-devfolio-hacksprint-3
+- devfolio-devfolio-hacktu-8
+- devfolio-devfolio-haxfinity
+- devfolio-devfolio-innerve-11
+- devfolio-devfolio-makeathon-9
+- devfolio-devfolio-minefesto2k27
+- devfolio-devfolio-peakhacks-2027
+- devfolio-devfolio-techacks05
+- devfolio-devfolio-texus27
+- devfolio-devfolio-woc6
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-14
+
 ### Added (33)
 - aih-ai-agents-for-founders-challenge-hetic-2026-31480
 - aih-apart-agent-attribution

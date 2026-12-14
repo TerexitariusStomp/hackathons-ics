@@ -216,158 +216,6 @@
    "start": "2026-12-01",
    "title": "Decentralize AI Hackathon \u2014 Round 2"
   },
-  "devfolio-devfolio-diversion2k27": {
-   "end": "2027-03-07",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-03-06",
-   "title": "Diversion 2k27"
-  },
-  "devfolio-devfolio-doubleslash5": {
-   "end": "2027-02-28",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-02-27",
-   "title": "doubleSlash 5.0"
-  },
-  "devfolio-devfolio-goa-buildathon": {
-   "end": "2027-01-17",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-16",
-   "title": "GOA BUILDATHON 27"
-  },
-  "devfolio-devfolio-hack-1736": {
-   "end": "2027-01-24",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-22",
-   "title": "HACK 6.0"
-  },
-  "devfolio-devfolio-hack-nexus": {
-   "end": "2027-01-24",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-24",
-   "title": "Hack Nexus 2027"
-  },
-  "devfolio-devfolio-hack-with-gdg-s4": {
-   "end": "2027-01-24",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-22",
-   "title": "HACK WITH GDG S4"
-  },
-  "devfolio-devfolio-hack2027": {
-   "end": "2027-02-19",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-02-18",
-   "title": "HACK2027"
-  },
-  "devfolio-devfolio-hackerzember": {
-   "end": "2026-12-16",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2026-12-14",
-   "title": "Hackerz-Ember"
-  },
-  "devfolio-devfolio-hackfinity27": {
-   "end": "2026-12-18",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2026-12-15",
-   "title": "Hackfinity27"
-  },
-  "devfolio-devfolio-hacksprint-3": {
-   "end": "2027-02-06",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-02-05",
-   "title": "Hacksprint 3.0"
-  },
-  "devfolio-devfolio-hacktu-8": {
-   "end": "2027-02-07",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-02-06",
-   "title": "HackTU 8.0"
-  },
-  "devfolio-devfolio-haxfinity": {
-   "end": "2027-02-05",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-02-04",
-   "title": "haxfinity"
-  },
-  "devfolio-devfolio-innerve-11": {
-   "end": "2027-01-30",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-29",
-   "title": "Innerve 11.0"
-  },
-  "devfolio-devfolio-makeathon-9": {
-   "end": "2027-01-31",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-30",
-   "title": "Makeathon 9.0"
-  },
-  "devfolio-devfolio-minefesto2k27": {
-   "end": "2027-02-14",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-02-13",
-   "title": "Minefesto 2K27"
-  },
-  "devfolio-devfolio-peakhacks-2027": {
-   "end": "2027-01-17",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-16",
-   "title": "PeakHacks 2027"
-  },
-  "devfolio-devfolio-techacks05": {
-   "end": "2027-01-16",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-15",
-   "title": "Techacks 5.0"
-  },
-  "devfolio-devfolio-texus27": {
-   "end": "2027-01-31",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-31",
-   "title": "Texus 2027"
-  },
-  "devfolio-devfolio-woc6": {
-   "end": "2027-01-19",
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-14",
-   "source": "devfolio",
-   "start": "2027-01-09",
-   "title": "Winter of Code 6.0"
-  },
   "devnovate-devnovate-6a61093bf04edb6113ce8e7e": {
    "end": "2027-01-31",
    "first_seen": "2026-11-11",
@@ -391,6 +239,14 @@
    "source": "devnovate",
    "start": "2026-11-17",
    "title": "HireveinAI Ideathon 2026"
+  },
+  "devnovate-devnovate-6b0807469aa56fddab5721d1": {
+   "end": "2027-02-06",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "source": "devnovate",
+   "start": "2027-02-05",
+   "title": "Hacksprint 3.O"
   },
   "devnovate-devnovate-6b0a64d89aa56fddab808e1d": {
    "end": "2027-02-19",
@@ -712,6 +568,14 @@
    "start": "2026-11-20",
    "title": "Rivalz AI World Hackathon"
   },
+  "spar-spring-2027": {
+   "end": "2027-01-13",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "source": "manual",
+   "start": "2026-12-13",
+   "title": "SPAR Spring 2027 (AI safety research projects)"
+  },
   "terminal3-build-scale-grant": {
    "end": "2026-12-24",
    "first_seen": "2026-11-11",
@@ -783,6 +647,14 @@
    "source": "unstop",
    "start": null,
    "title": "Craft N Code (Delhi)"
+  },
+  "unstop-unstop-1746846": {
+   "end": "2026-12-31",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "source": "unstop",
+   "start": null,
+   "title": "Hacknexus"
   },
   "unstop-unstop-1747120": {
    "end": "2026-12-27",
@@ -1648,6 +1520,14 @@
    "start": null,
    "title": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation \u2013 Build and Measure AI Agents"
   },
+  "unstop-unstop-1841253": {
+   "end": "2027-02-01",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "source": "unstop",
+   "start": null,
+   "title": "Winter of Code Social 2026"
+  },
   "unstop-unstop-1841367": {
    "end": "2027-01-02",
    "first_seen": "2026-12-03",
@@ -2091,7 +1971,7 @@
  },
  "health": {
   "aggregator_api": {
-   "count": 251,
+   "count": 232,
    "ok": true
   },
   "aihackathon": {

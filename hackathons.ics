@@ -1705,6 +1705,28 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/bytex-trading-engine
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] SPAR Spring 2027 (AI safety research projects) — build win
+ dow
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270114
+UID:hack-spar-spring-2027-window@hackathons-ics
+DESCRIPTION:Prize: Part-time remote research projects with AI safety/polic
+ y mentors · Tags: ai-safety\\\, research\\\, fellowship · Source: manual
+LOCATION:Remote
+URL:https://sparai.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: SPAR Spring 2027 (AI safety research projects) sub
+ missions
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+UID:hack-spar-spring-2027-sub@hackathons-ics
+DESCRIPTION:Prize: Part-time remote research projects with AI safety/polic
+ y mentors · Tags: ai-safety\\\, research\\\, fellowship · Source: manual
+LOCATION:Remote
+URL:https://sparai.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Dark Factory Hackathon — build window
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
@@ -1739,24 +1761,6 @@ DESCRIPTION:Prize: $3\\\,500 total cash prizes across two prize categories
  ts\\\, vibe-coding\\\, starfield · Source: aihackathon
 LOCATION:Online
 URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Hackerz-Ember — build window
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261217
-UID:hack-devfolio-devfolio-hackerzember-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://hackerzember.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hackfinity27 — build window
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261219
-UID:hack-devfolio-devfolio-hackfinity27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://hackfinity27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EXCEPTIONS 2026 — build window
@@ -1862,15 +1866,6 @@ LOCATION:Microsoft Office Bangalore
 URL:https://devnovate.co/event/hack-with-bangalore-50
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Winter of Code 6.0 — build window
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270120
-UID:hack-devfolio-devfolio-woc6-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://woc6.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Build on SGLang Online Hackathon — build window
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270118
@@ -1889,15 +1884,6 @@ DESCRIPTION:Prize: AMD GPU access for teams · Tags: ai\\\, inference\\\,
  sglang\\\, amd · Source: manual
 LOCATION:Online
 URL:https://zero-to-sglang.datawhale.cc/eng/hackathon/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Techacks 5.0 — build window
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270117
-UID:hack-devfolio-devfolio-techacks05-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://techacks05.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Frontier Security Hackathon 2027 — build window
@@ -1920,15 +1906,6 @@ LOCATION:Online
 URL:https://luma.com/jdrcdows
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GOA BUILDATHON 27 — build window
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270118
-UID:hack-devfolio-devfolio-goa-buildathon-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://goa-buildathon.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HACK CITY — build window
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
@@ -1947,33 +1924,6 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/hackcity
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] PeakHacks 2027 — build window
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270118
-UID:hack-devfolio-devfolio-peakhacks-2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://peakhacks-2027.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HACK 6.0 — build window
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270125
-UID:hack-devfolio-devfolio-hack-1736-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack-1736.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HACK WITH GDG S4 — build window
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270125
-UID:hack-devfolio-devfolio-hack-with-gdg-s4-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack-with-gdg-s4.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Beyond the Prompt 2027 — build window
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270126
@@ -1981,15 +1931,6 @@ UID:hack-beyond-the-prompt-2027-window@hackathons-ics
 DESCRIPTION:Prize: TBA · Tags: ai\\\, automation · Source: manual
 LOCATION:Online
 URL:https://www.fundexglobal.vc/hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hack Nexus 2027 — build window
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-UID:hack-devfolio-devfolio-hack-nexus-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack-nexus.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] TechEx Global London Hackathon 2027 — build window
@@ -2020,58 +1961,23 @@ LOCATION:SVNIT Campus\\\, SVNIT Surat
 URL:https://devnovate.co/event/dotslash-100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Innerve 11.0 — build window
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270131
-UID:hack-devfolio-devfolio-innerve-11-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://innerve-11.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Makeathon 9.0 — build window
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270201
-UID:hack-devfolio-devfolio-makeathon-9-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://makeathon-9.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Texus 2027 — build window
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://texus27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:haxfinity — build window
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://haxfinity.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hacksprint 3.0 — build window
+SUMMARY:[NEW] Hacksprint 3.O — build window
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
-UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hacksprint-3.devfolio.co
+UID:hack-devnovate-devnovate-6b0807469aa56fddab5721d1-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Karpagam Academy of Higher Education\\\,Coimbatore
+URL:https://devnovate.co/event/hacksprint-3o
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HackTU 8.0 — build window
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
-UID:hack-devfolio-devfolio-hacktu-8-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hacktu-8.devfolio.co
+SUMMARY:[NEW] DEADLINE: Hacksprint 3.O registration
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+UID:hack-devnovate-devnovate-6b0807469aa56fddab5721d1-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Karpagam Academy of Higher Education\\\,Coimbatore
+URL:https://devnovate.co/event/hacksprint-3o
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NeuraMorphix HackForge 2.0 — build window
@@ -2116,15 +2022,6 @@ URL:https://devnovate.co/event/xploitx-20-international-cybersecurity-ctf-
  2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Minefesto 2K27 — build window
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
-UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://minefesto2k27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:VGIS 2027 – 6-Hour Global Innovation Sprint — build window
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
@@ -2143,33 +2040,6 @@ UID:hack-devnovate-devnovate-6b0a64d89aa56fddab808e1d-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:Virtual 
 URL:https://devnovate.co/event/vgis-2027-6-hour-global-innovation-sprint
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] HACK2027 — build window
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack2027.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:doubleSlash 5.0 — build window
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270301
-UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://doubleslash5.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Diversion 2k27 — build window
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-UID:hack-devfolio-devfolio-diversion2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://diversion2k27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HackVerse 1.0 2027 — build window
@@ -2758,6 +2628,16 @@ UID:hack-unstop-unstop-1839918-window@hackathons-ics
 DESCRIPTION:Source: unstop
 LOCATION:TBA
 URL:https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Hacknexus — build window
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:hack-unstop-unstop-1746846-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/hacknexus-mastermind-research-technologi
+ es-1746846
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hacksmart 2.0 Hackathon — build window
@@ -3369,6 +3249,16 @@ DESCRIPTION:Source: unstop
 LOCATION:TBA
 URL:https://unstop.com/hackathons/winter-data-science-hackathon-gradient-l
  earnings-1839499
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Winter of Code Social 2026 — build window
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+UID:hack-unstop-unstop-1841253-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1
+ 841253
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon —

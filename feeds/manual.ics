@@ -230,6 +230,28 @@ LOCATION:Online (+Bangalore in-person option)
 URL:https://www.hackerrank.com/hackerrank-orchestrate-december26
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] SPAR Spring 2027 (AI safety research projects) — build win
+ dow
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270114
+UID:hack-spar-spring-2027-window@hackathons-ics
+DESCRIPTION:Prize: Part-time remote research projects with AI safety/polic
+ y mentors · Tags: ai-safety\\\, research\\\, fellowship · Source: manual
+LOCATION:Remote
+URL:https://sparai.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: SPAR Spring 2027 (AI safety research projects) sub
+ missions
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+UID:hack-spar-spring-2027-sub@hackathons-ics
+DESCRIPTION:Prize: Part-time remote research projects with AI safety/polic
+ y mentors · Tags: ai-safety\\\, research\\\, fellowship · Source: manual
+LOCATION:Remote
+URL:https://sparai.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ETHChiangmai & Longevity Hackathon — build window
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
