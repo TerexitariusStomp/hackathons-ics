@@ -1,3 +1,109 @@
+## 2026-12-14
+
+### Added (33)
+- aih-ai-agents-for-founders-challenge-hetic-2026-31480
+- aih-apart-agent-attribution
+- aih-build-with-ai-pico-space-program-31886-2027
+- aih-climx-main-track-2026
+- aih-codegeist-2026
+- aih-contextcon-remember-everything-2027
+- aih-cosmothon-1843777-2026
+- aih-dark-factory-hackathon-2026
+- aih-enveda-casmi-2026
+- aih-generalist-gaming-agent-2027
+- aih-google-verifiable-quantum-circuit-compilation-2027
+- aih-low-cost-motor-imagery-decoding-for-rehab-2026
+- aih-meddroid-v9-hackathon-2026
+- aih-mesogeos-plus-one-2026
+- aih-name-that-llm-kaggle-competition-ns-name-that-llm-2027
+- aih-neurips-2026-smart-buildings
+- aih-open-agentic-web-challenge-32026
+- aih-physical-engineerings-last-exam-2027
+- aih-rogii-2-wellbore-curve-tracing-2026
+- aih-siclink-mouse-visual-reconstruction-bci-challenge-2026
+- amd-physical-ai-behavioral-safety
+- beyond-the-prompt-2027
+- build-on-sglang-hackathon
+- cmc-api-hackathon-round2
+- decentralize-ai-hackathon-round2
+- devfolio-devfolio-diversion2k27
+- dorahacks-bytex-trading-engine
+- frontier-security-hackathon-2027
+- hackerrank-orchestrate-dec2026
+- meta-earth-harbor-hackathon
+- twilio-voice-ai-hackathon
+- unstop-unstop-1830666
+- unstop-unstop-1860794
+
+### Removed (9)
+- devfolio-devfolio-hacknorth
+- devpost-devpost-31572
+- devpost-devpost-31886
+- devpost-devpost-31893
+- devpost-devpost-32026
+- hackerearth-he-contextcon-remember-everything
+- near-hackathon-2026
+- unstop-unstop-1793796
+- unstop-unstop-1836017
+
+### Rescheduled (55)
+- unstop-unstop-1786997
+- unstop-unstop-1849632
+- unstop-unstop-1853619
+- unstop-unstop-1855031
+- unstop-unstop-1851398
+- unstop-unstop-1786652
+- unstop-unstop-1859609
+- unstop-unstop-1823424
+- unstop-unstop-1849209
+- unstop-unstop-1856934
+- unstop-unstop-1859645
+- unstop-unstop-1852167
+- unstop-unstop-1847820
+- unstop-unstop-1747120
+- unstop-unstop-1847086
+- unstop-unstop-1850452
+- unstop-unstop-1832324
+- unstop-unstop-1852523
+- unstop-unstop-1850696
+- unstop-unstop-1801235
+- unstop-unstop-1854919
+- unstop-unstop-1849206
+- unstop-unstop-1847407
+- unstop-unstop-1854634
+- unstop-unstop-1831393
+- unstop-unstop-1844833
+- unstop-unstop-1849847
+- unstop-unstop-1847928
+- unstop-unstop-1858368
+- unstop-unstop-1848744
+- unstop-unstop-1856637
+- unstop-unstop-1859127
+- unstop-unstop-1847292
+- unstop-unstop-1850229
+- unstop-unstop-1839978
+- unstop-unstop-1853976
+- unstop-unstop-1831394
+- unstop-unstop-1856976
+- unstop-unstop-1852528
+- unstop-unstop-1854313
+- unstop-unstop-1859718
+- unstop-unstop-1833928
+- unstop-unstop-1850647
+- unstop-unstop-1853268
+- unstop-unstop-1821495
+- unstop-unstop-1852166
+- unstop-unstop-1848793
+- unstop-unstop-1850966
+- unstop-unstop-1856898
+- unstop-unstop-1842626
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethglobal (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-12-13
 
 ### Added (7)

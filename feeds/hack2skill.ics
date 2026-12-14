@@ -131,7 +131,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/agentic-architect-accelerator-in
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] IRYS Presents Prove & Build — build window
+SUMMARY:IRYS Presents Prove & Build — build window
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270102
 UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-window@hackathons-ics
@@ -140,7 +140,7 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: IRYS Presents Prove & Build registration
+SUMMARY:DEADLINE: IRYS Presents Prove & Build registration
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics

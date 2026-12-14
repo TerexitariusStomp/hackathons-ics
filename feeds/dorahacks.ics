@@ -31,4 +31,13 @@ DESCRIPTION:Tags: web3 · Source: dorahacks
 LOCATION:Online
 URL:https://dorahacks.io/hackathon/stellar-hacks-full-orbit
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Bytex Open-Source Trading Engine Hackathon — build window
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270107
+UID:hack-dorahacks-bytex-trading-engine-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/bytex-trading-engine
+END:VEVENT
 END:VCALENDAR
