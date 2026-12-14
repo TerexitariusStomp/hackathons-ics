@@ -312,7 +312,9 @@
         "research",
         "fellowship"
       ],
-      "note": "Not a hackathon — research program application deadline."
+      "note": "Not a hackathon — research program. Dates shown are the application window (open now, deadline Jan 13), not the program runtime.",
+      "start": "2026-12-13",
+      "end": "2027-01-13"
     }
   ]
 }
