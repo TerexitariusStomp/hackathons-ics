@@ -9,7 +9,10 @@
       "sub_deadline": "2026-11-11T22:00:00Z",
       "location": "Online",
       "prize": "$20,000",
-      "tags": ["ai-agents", "plugins"],
+      "tags": [
+        "ai-agents",
+        "plugins"
+      ],
       "note": "NousResearch; submit plugin catalog PR + <90s demo video + Typeform"
     },
     {
@@ -21,7 +24,11 @@
       "sub_deadline": "2026-11-14",
       "location": "Online",
       "prize": "$250,000",
-      "tags": ["crypto", "ai-agents", "near"]
+      "tags": [
+        "crypto",
+        "ai-agents",
+        "near"
+      ]
     },
     {
       "slug": "paypal-ai-hackathon",
@@ -32,7 +39,10 @@
       "sub_deadline": "2026-11-12T20:00:00Z",
       "location": "Online",
       "prize": "$67,500",
-      "tags": ["ai", "payments"]
+      "tags": [
+        "ai",
+        "payments"
+      ]
     },
     {
       "slug": "airwallex-agentic-banking-hackathon",
@@ -43,7 +53,11 @@
       "sub_deadline": "2026-11-13",
       "location": "Online",
       "prize": "$100,000",
-      "tags": ["ai-agents", "fintech", "banking"]
+      "tags": [
+        "ai-agents",
+        "fintech",
+        "banking"
+      ]
     },
     {
       "slug": "bewater-rebuild-ownership-2",
@@ -54,7 +68,11 @@
       "sub_deadline": "2026-12-10",
       "location": "Online",
       "prize": "~$13-18K awards",
-      "tags": ["privacy", "web3", "filecoin"]
+      "tags": [
+        "privacy",
+        "web3",
+        "filecoin"
+      ]
     },
     {
       "slug": "rivalz-ai-world-hackathon",
@@ -65,7 +83,10 @@
       "sub_deadline": "2026-12-16",
       "location": "Online",
       "prize": "~$85,000",
-      "tags": ["ai-agents", "crypto"]
+      "tags": [
+        "ai-agents",
+        "crypto"
+      ]
     },
     {
       "slug": "parastate-hackathon",
@@ -76,7 +97,11 @@
       "sub_deadline": "2026-12-15",
       "location": "Online",
       "prize": "$100,000",
-      "tags": ["rust", "evm", "smart-contracts"]
+      "tags": [
+        "rust",
+        "evm",
+        "smart-contracts"
+      ]
     },
     {
       "slug": "merge-agent-pay-hackathon",
@@ -86,7 +111,11 @@
       "end": "2026-11-29",
       "location": "Madrid, Spain",
       "prize": "€25,000+",
-      "tags": ["ai-agents", "agent-payments", "irl"]
+      "tags": [
+        "ai-agents",
+        "agent-payments",
+        "irl"
+      ]
     },
     {
       "slug": "arbitrum-open-house-buildathon",
@@ -97,7 +126,11 @@
       "sub_deadline": "2026-12-05",
       "location": "Online",
       "prize": "TBD",
-      "tags": ["arbitrum", "ethereum", "l2"]
+      "tags": [
+        "arbitrum",
+        "ethereum",
+        "l2"
+      ]
     },
     {
       "slug": "ethchiangmai-longevity-hackathon",
@@ -107,7 +140,11 @@
       "end": "2026-12-27",
       "location": "Chiang Mai, Thailand",
       "prize": "$10,000+",
-      "tags": ["ethereum", "longevity", "irl"]
+      "tags": [
+        "ethereum",
+        "longevity",
+        "irl"
+      ]
     },
     {
       "slug": "meta-earth-harbor-hackathon",
@@ -119,7 +156,11 @@
       "sub_deadline": "2027-01-05",
       "location": "Online",
       "prize": "$100,000 USDT (1st $40k / 2nd $30k / 3rd 2x$10k + outstanding awards)",
-      "tags": ["web3", "usdt", "meta-earth"]
+      "tags": [
+        "web3",
+        "usdt",
+        "meta-earth"
+      ]
     },
     {
       "slug": "hackerrank-orchestrate-dec2026",
@@ -130,7 +171,11 @@
       "sub_deadline": "2026-12-13T12:30:00Z",
       "location": "Online (+Bangalore in-person option)",
       "prize": "$1,200 1st; $300 for 2nd–5th",
-      "tags": ["ai-agents", "24h", "sprint"]
+      "tags": [
+        "ai-agents",
+        "24h",
+        "sprint"
+      ]
     },
     {
       "slug": "cmc-api-hackathon-round2",
@@ -141,7 +186,11 @@
       "sub_deadline": "2026-12-09",
       "location": "Online",
       "prize": "Non-cash: top 3 win 1yr CMC API access (Pro/Growth/Startup); swag top 30",
-      "tags": ["crypto", "api", "agents"]
+      "tags": [
+        "crypto",
+        "api",
+        "agents"
+      ]
     },
     {
       "slug": "terminal3-build-scale-grant",
@@ -152,7 +201,118 @@
       "sub_deadline": "2026-12-24",
       "location": "Online",
       "prize": "$1,800 pool + Google Cloud credits referral",
-      "tags": ["grant", "ai-agents", "soc2"]
+      "tags": [
+        "grant",
+        "ai-agents",
+        "soc2"
+      ]
+    },
+    {
+      "slug": "decentralize-ai-hackathon-round2",
+      "title": "Decentralize AI Hackathon — Round 2",
+      "url": "https://decentralizeai.tech/",
+      "start": "2026-12-01",
+      "end": "2027-03-31",
+      "location": "Online",
+      "prize": "$51,750+ pool (half per round) + $35,000 participant compute credits",
+      "tags": [
+        "ai",
+        "decentralized",
+        "compute"
+      ],
+      "note": "ENTERED — article in HackerNoon editorial review. Official end is 'March 2027', no exact day published; treat end of Feb as safe deadline."
+    },
+    {
+      "slug": "build-on-sglang-hackathon",
+      "title": "Build on SGLang Online Hackathon",
+      "url": "https://zero-to-sglang.datawhale.cc/eng/hackathon/",
+      "start": "2027-01-11",
+      "end": "2027-01-17",
+      "reg_deadline": "2027-01-04",
+      "location": "Online",
+      "prize": "AMD GPU access for teams",
+      "tags": [
+        "ai",
+        "inference",
+        "sglang",
+        "amd"
+      ],
+      "note": "Requires 3-5 person team, ADP + ModelScope accounts, WeCom coordination."
+    },
+    {
+      "slug": "amd-physical-ai-behavioral-safety",
+      "title": "AMD Global Physical AI Behavioral Safety Challenge",
+      "url": "https://zindi.africa/competitions",
+      "start": "2026-11-09",
+      "end": "2027-02-14",
+      "sub_deadline": "2027-02-14",
+      "location": "Online",
+      "prize": "$10,000 ($5k/$3k/$2k) + ROCm certification + possible AMD Developer Cloud credits",
+      "tags": [
+        "ai-safety",
+        "amd",
+        "zindi",
+        "data-science"
+      ]
+    },
+    {
+      "slug": "frontier-security-hackathon-2027",
+      "title": "Frontier Security Hackathon 2027",
+      "url": "https://luma.com/jdrcdows",
+      "start": "2027-01-15T17:00:00Z",
+      "end": "2027-01-17T17:00:00Z",
+      "sub_deadline": "2027-01-17T11:00:00Z",
+      "location": "Online",
+      "prize": "$3,000+ (growing)",
+      "tags": [
+        "ai-security",
+        "agents",
+        "red-team",
+        "provenance"
+      ],
+      "note": "48h, teams 1-4. Agent supply-chain track: skill/MCP scanners, signing, provenance."
+    },
+    {
+      "slug": "twilio-voice-ai-hackathon",
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio-voice-ai.devpost.com/",
+      "start": "2026-12-01",
+      "end": "2027-01-25",
+      "sub_deadline": "2027-01-25",
+      "location": "Online",
+      "prize": "$30,000",
+      "tags": [
+        "ai",
+        "voice"
+      ]
+    },
+    {
+      "slug": "beyond-the-prompt-2027",
+      "title": "Beyond the Prompt 2027",
+      "url": "https://www.fundexglobal.vc/hackathon",
+      "start": "2027-01-23",
+      "end": "2027-01-25",
+      "location": "Online",
+      "prize": "TBA",
+      "tags": [
+        "ai",
+        "automation"
+      ],
+      "note": "Free, 48h. Prize teams need at least one Australia-based member (matching available); otherwise Showcase entry."
+    },
+    {
+      "slug": "spar-spring-2027",
+      "title": "SPAR Spring 2027 (AI safety research projects)",
+      "url": "https://sparai.org/",
+      "sub_deadline": "2027-01-13",
+      "location": "Remote",
+      "prize": "Part-time remote research projects with AI safety/policy mentors",
+      "tags": [
+        "ai-safety",
+        "research",
+        "fellowship"
+      ],
+      "note": "Not a hackathon — research program application deadline."
     }
   ]
 }
