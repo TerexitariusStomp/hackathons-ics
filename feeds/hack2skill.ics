@@ -59,7 +59,7 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/hacknovate8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HACKATHON '27 — build window
+SUMMARY:HACKATHON '27 — build window
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261216
 UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-window@hackathons-ics
@@ -68,34 +68,16 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/prpcemhackathon27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HACKATHON '27 registration
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+SUMMARY:DEADLINE: HACKATHON '27 registration
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 UID:hack-hack2skill-h2s-6afc3513dffa09e082d53006-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
 URL:https://vision.hack2skill.com/event/prpcemhackathon27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Virtual: PromptWars — build window
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261214
-UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/pwvirtual1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Virtual: PromptWars registration
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-UID:hack-hack2skill-h2s-69cca4b245645a10e1172e76-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:Online
-URL:https://vision.hack2skill.com/event/pwvirtual1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] A&T Ownlython 2027 — build window
+SUMMARY:A&T Ownlython 2027 — build window
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261226
 UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-window@hackathons-ics
@@ -104,7 +86,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/atownlython2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: A&T Ownlython 2027 registration
+SUMMARY:DEADLINE: A&T Ownlython 2027 registration
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-reg@hackathons-ics
@@ -113,7 +95,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/atownlython2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Agentic Architect Accelerator India — build window
+SUMMARY:Agentic Architect Accelerator India — build window
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270201
 UID:hack-hack2skill-h2s-6b058af431468ea8315334fb-window@hackathons-ics
@@ -122,7 +104,7 @@ LOCATION:Online
 URL:https://vision.hack2skill.com/event/agentic-architect-accelerator-in
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Agentic Architect Accelerator India registration
+SUMMARY:DEADLINE: Agentic Architect Accelerator India registration
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 UID:hack-hack2skill-h2s-6b058af431468ea8315334fb-reg@hackathons-ics
@@ -147,24 +129,6 @@ UID:hack-hack2skill-h2s-6aed817f31468ea8310e45e5-reg@hackathons-ics
 DESCRIPTION:Source: hack2skill
 LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Buildathon 1.0 — build window
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:hack-hack2skill-h2s-6b1963abada4ffd04a398402-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/buildathon2187
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Buildathon 1.0 registration
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-UID:hack-hack2skill-h2s-6b1963abada4ffd04a398402-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/buildathon2187
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HACK CITY — build window

@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:[NEW] Hackfinity27 — build window
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261219
-UID:hack-devfolio-devfolio-hackfinity27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://hackfinity27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Winter of Code 6.0 — build window
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270120
@@ -68,6 +59,15 @@ LOCATION:TBA
 URL:https://hack-with-gdg-s4.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] DevNexus Vidisha — build window
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+UID:hack-devfolio-devfolio-devnexus-3-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://devnexus-3.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Hack Nexus 2027 — build window
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -75,6 +75,15 @@ UID:hack-devfolio-devfolio-hack-nexus-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://hack-nexus.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HackCelerate'27 — build window
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+UID:hack-devfolio-devfolio-hackcelerate27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hackcelerate27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Innerve 11.0 — build window
@@ -111,6 +120,15 @@ UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://haxfinity.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Convergence-1.0 — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devfolio-devfolio-convergence2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://convergence2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Hacksprint 3.0 — build window
@@ -156,23 +174,5 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Diversion 2k27 — build window
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-UID:hack-devfolio-devfolio-diversion2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://diversion2k27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Touch Some Grass — build window
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270331
-UID:hack-devfolio-devfolio-touch-some-grass-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://touch-some-grass.devfolio.co
 END:VEVENT
 END:VCALENDAR

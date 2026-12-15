@@ -515,28 +515,6 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Agent Attribution Hackathon — build window
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261215
-UID:hack-aih-apart-agent-attribution-window@hackathons-ics
-DESCRIPTION:Prize: $2\\\,000 total: $1\\\,000 / $500 / $300 / $100 / $100 
- for places 1 to 5. · Tags: safety\\\, agents\\\, apart · Source: aihacka
- thon
-LOCATION:Online
-URL:https://apartresearch.com/sprints/agent-attribution-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Agent Attribution Hackathon submissions
-DTSTART:20261214T115900Z
-DTEND:20261214T125900Z
-UID:hack-aih-apart-agent-attribution-sub@hackathons-ics
-DESCRIPTION:Prize: $2\\\,000 total: $1\\\,000 / $500 / $300 / $100 / $100 
- for places 1 to 5. · Tags: safety\\\, agents\\\, apart · Source: aihacka
- thon
-LOCATION:Online
-URL:https://apartresearch.com/sprints/agent-attribution-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Dark Factory Hackathon — build window
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
@@ -571,35 +549,5 @@ DESCRIPTION:Prize: $3\\\,500 total cash prizes across two prize categories
  ts\\\, vibe-coding\\\, starfield · Source: aihackathon
 LOCATION:Online
 URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Cosmothon — build window
-DTSTART:20261213T182900Z
-DTEND:20261213T192900Z
-UID:hack-aih-cosmothon-1843777-2026-window@hackathons-ics
-DESCRIPTION:Prize: $323 — Total cash prizes: INR 30\\\,000 · Tags: open
- \\\, video-image\\\, unstop · Source: aihackathon
-LOCATION:Online
-URL:https://unstop.com/hackathons/cosmothon-cosmino-1843777
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Cosmothon registration
-DTSTART:20261212T182900Z
-DTEND:20261212T192900Z
-UID:hack-aih-cosmothon-1843777-2026-reg@hackathons-ics
-DESCRIPTION:Prize: $323 — Total cash prizes: INR 30\\\,000 · Tags: open
- \\\, video-image\\\, unstop · Source: aihackathon
-LOCATION:Online
-URL:https://unstop.com/hackathons/cosmothon-cosmino-1843777
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Cosmothon submissions
-DTSTART:20261213T182900Z
-DTEND:20261213T192900Z
-UID:hack-aih-cosmothon-1843777-2026-sub@hackathons-ics
-DESCRIPTION:Prize: $323 — Total cash prizes: INR 30\\\,000 · Tags: open
- \\\, video-image\\\, unstop · Source: aihackathon
-LOCATION:Online
-URL:https://unstop.com/hackathons/cosmothon-cosmino-1843777
 END:VEVENT
 END:VCALENDAR
