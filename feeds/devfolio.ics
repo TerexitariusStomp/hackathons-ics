@@ -86,6 +86,15 @@ LOCATION:TBA
 URL:https://hack-nexus.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Hackpulse : The heist — build window
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+UID:hack-devfolio-devfolio-hackpulse-the-heist-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hackpulse-the-heist.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Innerve 11.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
@@ -147,15 +156,6 @@ UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://minefesto2k27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] HACK2027 — build window
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] doubleSlash 5.0 — build window
