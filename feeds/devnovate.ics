@@ -5,25 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devnovate
 BEGIN:VEVENT
-SUMMARY:HireveinAI Ideathon 2026 — build window
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261226
-UID:hack-devnovate-devnovate-6afc68b7eba1056989a3c20c-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Remote
-URL:https://devnovate.co/event/hireveinai-ideathon-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: HireveinAI Ideathon 2026 registration
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-UID:hack-devnovate-devnovate-6afc68b7eba1056989a3c20c-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Remote
-URL:https://devnovate.co/event/hireveinai-ideathon-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EXCEPTIONS 2026 — build window
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
@@ -136,6 +117,25 @@ UID:hack-devnovate-devnovate-6b216cacb5b7166357531137-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:NMAMIT\\\, Nitte\\\, Karkala\\\, Karnataka\\\, India – 574110.
 URL:https://devnovate.co/event/astronova
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] VISTA TechNova 2027 — build window
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+UID:hack-devnovate-devnovate-6b0c1fd2662a91d009bbb6f1-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:NMAM Institute of Technology\\\, Nitte\\\, Karnataka\\\, India
+URL:https://devnovate.co/event/vista-technova-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: VISTA TechNova 2027 registration
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+UID:hack-devnovate-devnovate-6b0c1fd2662a91d009bbb6f1-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:NMAM Institute of Technology\\\, Nitte\\\, Karnataka\\\, India
+URL:https://devnovate.co/event/vista-technova-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DotSlash 10.0 — build window

@@ -1,5 +1,88 @@
 ## 2026-12-16
 
+### Added (9)
+- devnovate-devnovate-6b0c1fd2662a91d009bbb6f1
+- hack2skill-h2s-6b1963abada4ffd04a398402
+- hackerearth-he-forge-2027-2
+- unstop-unstop-1800622
+- unstop-unstop-1826401
+- unstop-unstop-1863289
+- unstop-unstop-1867890
+- unstop-unstop-1868499
+- unstop-unstop-1868952
+
+### Removed (11)
+- devnovate-devnovate-6afc68b7eba1056989a3c20c
+- unstop-unstop-1786992
+- unstop-unstop-1788753
+- unstop-unstop-1794889
+- unstop-unstop-1799092
+- unstop-unstop-1811016
+- unstop-unstop-1817240
+- unstop-unstop-1842146
+- unstop-unstop-1845342
+- unstop-unstop-1854921
+- unstop-unstop-1858130
+
+### Rescheduled (57)
+- unstop-unstop-1847407
+- unstop-unstop-1866812
+- unstop-unstop-1867330
+- unstop-unstop-1845849
+- unstop-unstop-1854332
+- unstop-unstop-1859127
+- unstop-unstop-1864049
+- unstop-unstop-1856637
+- unstop-unstop-1845850
+- unstop-unstop-1786997
+- unstop-unstop-1866404
+- unstop-unstop-1851287
+- unstop-unstop-1835583
+- unstop-unstop-1863062
+- unstop-unstop-1845918
+- unstop-unstop-1865172
+- unstop-unstop-1865177
+- unstop-unstop-1862838
+- unstop-unstop-1845922
+- unstop-unstop-1867646
+- unstop-unstop-1867659
+- unstop-unstop-1856859
+- unstop-unstop-1859645
+- unstop-unstop-1856934
+- unstop-unstop-1845920
+- unstop-unstop-1867476
+- unstop-unstop-1865683
+- unstop-unstop-1856976
+- unstop-unstop-1859718
+- unstop-unstop-1859609
+- unstop-unstop-1864011
+- unstop-unstop-1861730
+- unstop-unstop-1865347
+- unstop-unstop-1858769
+- unstop-unstop-1857389
+- unstop-unstop-1866438
+- unstop-unstop-1862855
+- unstop-unstop-1867333
+- unstop-unstop-1867112
+- unstop-unstop-1856898
+- unstop-unstop-1860418
+- unstop-unstop-1863433
+- unstop-unstop-1866058
+- unstop-unstop-1867451
+- unstop-unstop-1829233
+- unstop-unstop-1867352
+- unstop-unstop-1847824
+- unstop-unstop-1845929
+- unstop-unstop-1860307
+- unstop-unstop-1863695
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-16
+
 ### Added (18)
 - devfolio-devfolio-hackpulse-the-heist
 - devnovate-devnovate-6b223347b5b7166357829d73
