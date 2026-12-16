@@ -5,6 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
+SUMMARY:[NEW] SKYVEX'27 — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261229
+UID:hack-devfolio-devfolio-skyvex-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://skyvex.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Winter of Code 6.0 — build window
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270120
@@ -77,15 +86,6 @@ LOCATION:TBA
 URL:https://hack-nexus.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HackCelerate'27 — build window
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270131
-UID:hack-devfolio-devfolio-hackcelerate27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hackcelerate27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Innerve 11.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
@@ -102,15 +102,6 @@ UID:hack-devfolio-devfolio-makeathon-9-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://makeathon-9.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Texus 2027 — build window
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://texus27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] haxfinity — build window
@@ -174,5 +165,14 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Electrothon 9.0 — build window
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+UID:hack-devfolio-devfolio-electrothon-9-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://electrothon-9.devfolio.co
 END:VEVENT
 END:VCALENDAR

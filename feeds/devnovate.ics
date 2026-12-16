@@ -100,6 +100,25 @@ LOCATION:Microsoft Office Bangalore
 URL:https://devnovate.co/event/hack-with-bangalore-50
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Astronova — build window
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+UID:hack-devnovate-devnovate-6b216cacb5b7166357531137-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:NMAMIT\\\, Nitte\\\, Karkala\\\, Karnataka\\\, India – 574110.
+URL:https://devnovate.co/event/astronova
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Astronova registration
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+UID:hack-devnovate-devnovate-6b216cacb5b7166357531137-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:NMAMIT\\\, Nitte\\\, Karkala\\\, Karnataka\\\, India – 574110.
+URL:https://devnovate.co/event/astronova
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DotSlash 10.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201

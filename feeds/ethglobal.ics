@@ -34,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] ETHGlobal: ETHGlobal Lisbon 2027 — build window
 DTSTART;VALUE=DATE:20271014
-DTEND;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20271017
 UID:hack-ethglobal-lisbon2027-window@hackathons-ics
 DESCRIPTION:Tags: web3 · Source: ethglobal
 LOCATION:Lisbon\\\, Portugal

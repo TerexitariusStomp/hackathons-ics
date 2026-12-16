@@ -1,3 +1,136 @@
+## 2026-12-16
+
+### Added (33)
+- devfolio-devfolio-electrothon-9
+- devfolio-devfolio-skyvex
+- devnovate-devnovate-6b216cacb5b7166357531137
+- devpost-devpost-30740
+- hack2skill-h2s-6acdd86333dcbd6a9ae92b88
+- unstop-unstop-1772235
+- unstop-unstop-1798677
+- unstop-unstop-1806122
+- unstop-unstop-1825823
+- unstop-unstop-1832285
+- unstop-unstop-1835583
+- unstop-unstop-1842625
+- unstop-unstop-1845849
+- unstop-unstop-1845850
+- unstop-unstop-1845918
+- unstop-unstop-1845920
+- unstop-unstop-1845922
+- unstop-unstop-1845929
+- unstop-unstop-1847824
+- unstop-unstop-1847928
+- unstop-unstop-1848793
+- unstop-unstop-1849884
+- unstop-unstop-1854921
+- unstop-unstop-1860418
+- unstop-unstop-1861730
+- unstop-unstop-1863289
+- unstop-unstop-1865177
+- unstop-unstop-1865347
+- unstop-unstop-1865683
+- unstop-unstop-1866367
+- unstop-unstop-1866404
+- unstop-unstop-1866812
+- unstop-unstop-1867112
+
+### Removed (37)
+- aih-climx-main-track-2026
+- aih-enveda-casmi-2026
+- devfolio-devfolio-hackcelerate27
+- devfolio-devfolio-texus27
+- devpost-devpost-31083
+- hack2skill-h2s-6991f48ef55c0f157228b7f5
+- hack2skill-h2s-6afc3513dffa09e082d53006
+- unstop-unstop-1735451
+- unstop-unstop-1742226
+- unstop-unstop-1745935
+- unstop-unstop-1746142
+- unstop-unstop-1746232
+- unstop-unstop-1746233
+- unstop-unstop-1747120
+- unstop-unstop-1764167
+- unstop-unstop-1764445
+- unstop-unstop-1764446
+- unstop-unstop-1764450
+- unstop-unstop-1764463
+- unstop-unstop-1764465
+- unstop-unstop-1764469
+- unstop-unstop-1764470
+- unstop-unstop-1764471
+- unstop-unstop-1764472
+- unstop-unstop-1764474
+- unstop-unstop-1773246
+- unstop-unstop-1799281
+- unstop-unstop-1803074
+- unstop-unstop-1823424
+- unstop-unstop-1826401
+- unstop-unstop-1830666
+- unstop-unstop-1831389
+- unstop-unstop-1831394
+- unstop-unstop-1836681
+- unstop-unstop-1836876
+- unstop-unstop-1839159
+- unstop-unstop-1865328
+
+### Rescheduled (61)
+- unstop-unstop-1854332
+- unstop-unstop-1865172
+- unstop-unstop-1847407
+- unstop-unstop-1854634
+- unstop-unstop-1852167
+- unstop-unstop-1850229
+- unstop-unstop-1850696
+- unstop-unstop-1863695
+- unstop-unstop-1786997
+- unstop-unstop-1857389
+- unstop-unstop-1849206
+- unstop-unstop-1849632
+- unstop-unstop-1859645
+- unstop-unstop-1851287
+- unstop-unstop-1786652
+- unstop-unstop-1856898
+- unstop-unstop-1850693
+- unstop-unstop-1855031
+- unstop-unstop-1761846
+- unstop-unstop-1849847
+- unstop-unstop-1860794
+- unstop-unstop-1850452
+- unstop-unstop-1860594
+- unstop-unstop-1856637
+- unstop-unstop-1852523
+- unstop-unstop-1863433
+- unstop-unstop-1854919
+- unstop-unstop-1862838
+- unstop-unstop-1864049
+- unstop-unstop-1849209
+- unstop-unstop-1853268
+- unstop-unstop-1852166
+- unstop-unstop-1861419
+- unstop-unstop-1856934
+- unstop-unstop-1858368
+- unstop-unstop-1799762
+- unstop-unstop-1851398
+- unstop-unstop-1809486
+- ethglobal-lisbon2027
+- unstop-unstop-1848744
+- unstop-unstop-1840412
+- unstop-unstop-1850647
+- unstop-unstop-1859609
+- unstop-unstop-1820715
+- unstop-unstop-1853619
+- unstop-unstop-1859718
+- unstop-unstop-1862855
+- unstop-unstop-1832324
+- unstop-unstop-1850966
+- unstop-unstop-1854313
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-12-15
 
 ### Added (30)
