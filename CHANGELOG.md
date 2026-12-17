@@ -1,5 +1,90 @@
 ## 2026-12-17
 
+### Added (10)
+- aih-petfinder-ai-fur-good-2027
+- unstop-unstop-1811016
+- unstop-unstop-1817240
+- unstop-unstop-1836681
+- unstop-unstop-1845342
+- unstop-unstop-1854921
+- unstop-unstop-1858130
+- unstop-unstop-1861107
+- unstop-unstop-1869009
+- unstop-unstop-1870113
+
+### Removed (12)
+- hack2skill-h2s-6b1963abada4ffd04a398402
+- unstop-unstop-1787722
+- unstop-unstop-1799761
+- unstop-unstop-1799762
+- unstop-unstop-1799765
+- unstop-unstop-1799800
+- unstop-unstop-1800622
+- unstop-unstop-1826401
+- unstop-unstop-1839159
+- unstop-unstop-1845918
+- unstop-unstop-1858769
+- unstop-unstop-1864049
+
+### Rescheduled (56)
+- unstop-unstop-1860418
+- unstop-unstop-1856859
+- unstop-unstop-1853486
+- unstop-unstop-1862855
+- unstop-unstop-1856934
+- unstop-unstop-1868505
+- unstop-unstop-1851287
+- unstop-unstop-1867333
+- unstop-unstop-1866438
+- unstop-unstop-1867659
+- unstop-unstop-1845920
+- unstop-unstop-1829233
+- unstop-unstop-1863433
+- unstop-unstop-1864183
+- unstop-unstop-1864011
+- unstop-unstop-1854332
+- unstop-unstop-1859609
+- unstop-unstop-1845849
+- unstop-unstop-1835583
+- unstop-unstop-1857389
+- unstop-unstop-1845929
+- unstop-unstop-1865177
+- unstop-unstop-1865172
+- unstop-unstop-1847824
+- unstop-unstop-1867112
+- unstop-unstop-1867890
+- unstop-unstop-1863062
+- unstop-unstop-1868053
+- unstop-unstop-1860594
+- unstop-unstop-1865683
+- unstop-unstop-1867476
+- unstop-unstop-1845850
+- unstop-unstop-1860307
+- unstop-unstop-1866367
+- unstop-unstop-1859127
+- unstop-unstop-1867451
+- unstop-unstop-1861730
+- devnovate-devnovate-6af9f527eba1056989ad01d9
+- unstop-unstop-1845922
+- unstop-unstop-1861419
+- unstop-unstop-1866812
+- unstop-unstop-1868952
+- unstop-unstop-1865347
+- unstop-unstop-1859718
+- unstop-unstop-1850966
+- unstop-unstop-1867352
+- unstop-unstop-1866058
+- unstop-unstop-1868499
+- unstop-unstop-1868991
+- unstop-unstop-1827866
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-17
+
 ### Added (14)
 - devnovate-devnovate-6b0807469aa56fddab5721d1
 - unstop-unstop-1746142

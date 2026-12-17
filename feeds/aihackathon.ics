@@ -481,4 +481,32 @@ DESCRIPTION:Prize: $3\\\,500 total cash prizes across two prize categories
 LOCATION:Online
 URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] PetFinder.my - AI Fur Good — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270301
+UID:hack-aih-petfinder-ai-fur-good-2027-window@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 USD total cash prizes split across a $35\\\,
+ 000 Main Track and $15\\\,000 in Category Awards. Main Track pays $20\\\,0
+ 00 (1st)\\\, $10\\\,000 (2nd)\\\, and $5\\\,000 (3rd)\\\, plus three $5\\
+ \,000 awards (Budget Deployment\\\, Community Engagement\\\, and Premium F
+ eature)\\\; teams can win in both. · Tags: industry\\\, kaggle · Source:
+  aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/petfinder-ai-fur-good
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: PetFinder.my - AI Fur Good submissions
+DTSTART:20270228T235959Z
+DTEND:20270301T005959Z
+UID:hack-aih-petfinder-ai-fur-good-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 USD total cash prizes split across a $35\\\,
+ 000 Main Track and $15\\\,000 in Category Awards. Main Track pays $20\\\,0
+ 00 (1st)\\\, $10\\\,000 (2nd)\\\, and $5\\\,000 (3rd)\\\, plus three $5\\
+ \,000 awards (Budget Deployment\\\, Community Engagement\\\, and Premium F
+ eature)\\\; teams can win in both. · Tags: industry\\\, kaggle · Source:
+  aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/petfinder-ai-fur-good
+END:VEVENT
 END:VCALENDAR
