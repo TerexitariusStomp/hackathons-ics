@@ -5,25 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devnovate
 BEGIN:VEVENT
-SUMMARY:EXCEPTIONS 2026 — build window
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261219
-UID:hack-devnovate-devnovate-6b151345662a91d009f821e0-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:RV college of engineering
-URL:https://devnovate.co/event/exceptions-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: EXCEPTIONS 2026 registration
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-UID:hack-devnovate-devnovate-6b151345662a91d009f821e0-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:RV college of engineering
-URL:https://devnovate.co/event/exceptions-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hack With Hyderabad 4.0 — build window
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -155,6 +136,25 @@ UID:hack-devnovate-devnovate-6a61093bf04edb6113ce8e7e-reg@hackathons-ics
 DESCRIPTION:Source: devnovate
 LOCATION:SVNIT Campus\\\, SVNIT Surat
 URL:https://devnovate.co/event/dotslash-100
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Hacksprint 3.O — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devnovate-devnovate-6b0807469aa56fddab5721d1-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Karpagam Academy of Higher Education\\\,Coimbatore
+URL:https://devnovate.co/event/hacksprint-3o
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Hacksprint 3.O registration
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+UID:hack-devnovate-devnovate-6b0807469aa56fddab5721d1-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Karpagam Academy of Higher Education\\\,Coimbatore
+URL:https://devnovate.co/event/hacksprint-3o
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NeuraMorphix HackForge 2.0 — build window
