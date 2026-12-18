@@ -1,5 +1,108 @@
 ## 2026-12-18
 
+### Added (11)
+- devnovate-devnovate-6b0807469aa56fddab5721d1
+- unstop-unstop-1826401
+- unstop-unstop-1831389
+- unstop-unstop-1836830
+- unstop-unstop-1841253
+- unstop-unstop-1843390
+- unstop-unstop-1846518
+- unstop-unstop-1862660
+- unstop-unstop-1867890
+- unstop-unstop-1872132
+- unstop-unstop-1872189
+
+### Removed (29)
+- devfolio-devfolio-convergence2027
+- devfolio-devfolio-devnexus-3
+- devfolio-devfolio-doubleslash5
+- devfolio-devfolio-electrothon-9
+- devfolio-devfolio-goa-buildathon
+- devfolio-devfolio-hack-1736
+- devfolio-devfolio-hack-nexus
+- devfolio-devfolio-hack-with-gdg-s4
+- devfolio-devfolio-hackpulse-the-heist
+- devfolio-devfolio-hacksprint-3
+- devfolio-devfolio-haxfinity
+- devfolio-devfolio-innerve-11
+- devfolio-devfolio-makeathon-9
+- devfolio-devfolio-minefesto2k27
+- devfolio-devfolio-peakhacks-2027
+- devfolio-devfolio-skyvex
+- devfolio-devfolio-startup-sengal-2026
+- devfolio-devfolio-techacks05
+- devfolio-devfolio-woc6
+- unstop-unstop-1800395
+- unstop-unstop-1801200
+- unstop-unstop-1802089
+- unstop-unstop-1831381
+- unstop-unstop-1844967
+- unstop-unstop-1848793
+- unstop-unstop-1851398
+- unstop-unstop-1852523
+- unstop-unstop-1854921
+- unstop-unstop-1870719
+
+### Rescheduled (104)
+- unstop-unstop-1845849
+- unstop-unstop-1860307
+- unstop-unstop-1847824
+- unstop-unstop-1856976
+- unstop-unstop-1845850
+- unstop-unstop-1799091
+- unstop-unstop-1850966
+- unstop-unstop-1852167
+- unstop-unstop-1786997
+- unstop-unstop-1844726
+- unstop-unstop-1829233
+- unstop-unstop-1862855
+- unstop-unstop-1859645
+- unstop-unstop-1866770
+- unstop-unstop-1853976
+- unstop-unstop-1847820
+- unstop-unstop-1854313
+- unstop-unstop-1861419
+- unstop-unstop-1851287
+- unstop-unstop-1859127
+- unstop-unstop-1863062
+- unstop-unstop-1867659
+- unstop-unstop-1847407
+- unstop-unstop-1856934
+- unstop-unstop-1866367
+- unstop-unstop-1833928
+- unstop-unstop-1832324
+- unstop-unstop-1860594
+- unstop-unstop-1868505
+- unstop-unstop-1865347
+- unstop-unstop-1861730
+- unstop-unstop-1854332
+- unstop-unstop-1856859
+- unstop-unstop-1801235
+- unstop-unstop-1849209
+- unstop-unstop-1849847
+- unstop-unstop-1835583
+- unstop-unstop-1867352
+- unstop-unstop-1852528
+- unstop-unstop-1854919
+- unstop-unstop-1821495
+- unstop-unstop-1867112
+- unstop-unstop-1867330
+- unstop-unstop-1850693
+- unstop-unstop-1848744
+- unstop-unstop-1853619
+- unstop-unstop-1850452
+- unstop-unstop-1867451
+- unstop-unstop-1867333
+- unstop-unstop-1854634
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-18
+
 ### Added (4)
 - unstop-unstop-1831381
 - unstop-unstop-1844967
