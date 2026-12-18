@@ -24,25 +24,6 @@ LOCATION:Microsoft office\\\, Hyderabad
 URL:https://devnovate.co/event/sandeep-kumar-lankapure
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hack With Hyderabad 4.0 — build window
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-UID:hack-devnovate-devnovate-6af9f527eba1056989ad01d9-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Microsoft Office Hyderabad
-URL:https://devnovate.co/event/hack-with-hyderabad-40
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Hack With Hyderabad 4.0 registration
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-UID:hack-devnovate-devnovate-6af9f527eba1056989ad01d9-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Microsoft Office Hyderabad
-URL:https://devnovate.co/event/hack-with-hyderabad-40
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hack With Bangalore 5.0 — build window
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
