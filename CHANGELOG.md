@@ -1,5 +1,95 @@
 ## 2026-12-18
 
+### Added (19)
+- hackerearth-he-bharatgen-hackathon-2026
+- hackerearth-he-forge-2027-2
+- hackerearth-he-google-operations-center-codequest-front-end-developer-specialist
+- hackerearth-he-google-operations-center-codequest-full-stack-developer-specialis
+- unstop-unstop-1760483
+- unstop-unstop-1806122
+- unstop-unstop-1825823
+- unstop-unstop-1832285
+- unstop-unstop-1839159
+- unstop-unstop-1842145
+- unstop-unstop-1844967
+- unstop-unstop-1847928
+- unstop-unstop-1848793
+- unstop-unstop-1852523
+- unstop-unstop-1854921
+- unstop-unstop-1870719
+- unstop-unstop-1870723
+- unstop-unstop-1871073
+- unstop-unstop-1872338
+
+### Removed (8)
+- hack2skill-h2s-6afc3513dffa09e082d53006
+- unstop-unstop-1787722
+- unstop-unstop-1799091
+- unstop-unstop-1820715
+- unstop-unstop-1826401
+- unstop-unstop-1829674
+- unstop-unstop-1846518
+- unstop-unstop-1847086
+
+### Rescheduled (58)
+- unstop-unstop-1861107
+- unstop-unstop-1866812
+- unstop-unstop-1866770
+- unstop-unstop-1872132
+- unstop-unstop-1845850
+- unstop-unstop-1865177
+- unstop-unstop-1870113
+- unstop-unstop-1865172
+- unstop-unstop-1847824
+- unstop-unstop-1856934
+- unstop-unstop-1856859
+- unstop-unstop-1869009
+- unstop-unstop-1870094
+- unstop-unstop-1863062
+- unstop-unstop-1867333
+- unstop-unstop-1845929
+- unstop-unstop-1845920
+- unstop-unstop-1868247
+- unstop-unstop-1863433
+- unstop-unstop-1865347
+- unstop-unstop-1855669
+- unstop-unstop-1829233
+- unstop-unstop-1868053
+- unstop-unstop-1867476
+- unstop-unstop-1866058
+- unstop-unstop-1845918
+- unstop-unstop-1863695
+- unstop-unstop-1786652
+- unstop-unstop-1867646
+- unstop-unstop-1835583
+- unstop-unstop-1860307
+- unstop-unstop-1867112
+- unstop-unstop-1868505
+- unstop-unstop-1845922
+- unstop-unstop-1863289
+- unstop-unstop-1872189
+- unstop-unstop-1860418
+- unstop-unstop-1868991
+- unstop-unstop-1868952
+- unstop-unstop-1869836
+- unstop-unstop-1866367
+- unstop-unstop-1864011
+- unstop-unstop-1867330
+- unstop-unstop-1864049
+- unstop-unstop-1870235
+- unstop-unstop-1851287
+- unstop-unstop-1861730
+- unstop-unstop-1867890
+- unstop-unstop-1858130
+- unstop-unstop-1867352
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-18
+
 ### Added (11)
 - devnovate-devnovate-6b0807469aa56fddab5721d1
 - unstop-unstop-1826401

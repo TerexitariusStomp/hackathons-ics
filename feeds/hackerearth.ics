@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hackathons-ics//hackathon-megaplan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon Megaplan — hackerearth
+BEGIN:VEVENT
+SUMMARY:[NEW] FORGE 2027 — build window
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270215
+UID:hack-hackerearth-he-forge-2027-2-window@hackathons-ics
+DESCRIPTION:Source: hackerearth
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/forge-2027-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Patram Innovision Hackathon by BharatGen — build window
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261229
+UID:hack-hackerearth-he-bharatgen-hackathon-2026-window@hackathons-ics
+DESCRIPTION:Source: hackerearth
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2
+ 026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Developer Specialist (Front-End) — build window
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270101
+UID:hack-hackerearth-he-google-operations-center-codequest-front-end-devel
+ oper-specialist-window@hackathons-ics
+DESCRIPTION:Source: hackerearth
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/google-operations-cen
+ ter-codequest-front-end-developer-specialist/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Full Stack Developer Specialist – Applied AI and Engineeri
+ ng — build window
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270101
+UID:hack-hackerearth-he-google-operations-center-codequest-full-stack-deve
+ loper-specialis-window@hackathons-ics
+DESCRIPTION:Source: hackerearth
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/google-operations-cen
+ ter-codequest-full-stack-developer-specialist-2/
+END:VEVENT
+END:VCALENDAR
