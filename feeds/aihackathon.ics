@@ -185,30 +185,6 @@ LOCATION:Online
 URL:https://codegeist2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] AI Agents for Founders Challenge — HETIC 2026 — build wi
- ndow
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261219
-UID:hack-aih-ai-agents-for-founders-challenge-hetic-2026-31480-window@hack
- athons-ics
-DESCRIPTION:Prize: $1\\\,108 — Total cash prizes: EUR 1\\\,000 (3 cash p
- rizes) · Tags: agents\\\, devpost · Source: aihackathon
-LOCATION:Online
-URL:https://ai-agents-founders-hetic-26.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: AI Agents for Founders Challenge — HETIC 2026 su
- bmissions
-DTSTART:20261218T220000Z
-DTEND:20261218T230000Z
-UID:hack-aih-ai-agents-for-founders-challenge-hetic-2026-31480-sub@hackath
- ons-ics
-DESCRIPTION:Prize: $1\\\,108 — Total cash prizes: EUR 1\\\,000 (3 cash p
- rizes) · Tags: agents\\\, devpost · Source: aihackathon
-LOCATION:Online
-URL:https://ai-agents-founders-hetic-26.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] ContextCon: Remember Everything — build window
 DTSTART:20261107T133000Z
 DTEND:20261107T143000Z

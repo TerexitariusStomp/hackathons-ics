@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hackathons-ics//hackathon-megaplan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon Megaplan — devfolio
+BEGIN:VEVENT
+SUMMARY:[NEW] SKYVEX'27 — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270110
+UID:hack-devfolio-devfolio-skyvex-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://skyvex.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Chain Forge — build window
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+UID:hack-devfolio-devfolio-chain-forge-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://chain-forge.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Startup Sengal 2027 — build window
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270108
+UID:hack-devfolio-devfolio-startup-sengal-2026-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://startup-sengal-2026.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Winter of Code 6.0 — build window
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270120
+UID:hack-devfolio-devfolio-woc6-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://woc6.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Techacks 5.0 — build window
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+UID:hack-devfolio-devfolio-techacks05-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://techacks05.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] GOA BUILDATHON 27 — build window
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+UID:hack-devfolio-devfolio-goa-buildathon-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://goa-buildathon.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] PeakHacks 2027 — build window
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+UID:hack-devfolio-devfolio-peakhacks-2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://peakhacks-2027.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HACK 6.0 — build window
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+UID:hack-devfolio-devfolio-hack-1736-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack-1736.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HACK WITH GDG S4 — build window
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+UID:hack-devfolio-devfolio-hack-with-gdg-s4-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack-with-gdg-s4.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DevNexus Vidisha — build window
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+UID:hack-devfolio-devfolio-devnexus-3-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://devnexus-3.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Hack Nexus 2027 — build window
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+UID:hack-devfolio-devfolio-hack-nexus-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack-nexus.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Hackpulse : The heist — build window
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+UID:hack-devfolio-devfolio-hackpulse-the-heist-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hackpulse-the-heist.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Innerve 11.0 — build window
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+UID:hack-devfolio-devfolio-innerve-11-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://innerve-11.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Makeathon 9.0 — build window
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+UID:hack-devfolio-devfolio-makeathon-9-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://makeathon-9.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] haxfinity — build window
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://haxfinity.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Convergence-1.0 — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devfolio-devfolio-convergence2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://convergence2027.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Hacksprint 3.0 — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hacksprint-3.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] doubleSlash 5.0 — build window
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://doubleslash5.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Electrothon 9.0 — build window
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+UID:hack-devfolio-devfolio-electrothon-9-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://electrothon-9.devfolio.co
+END:VEVENT
+END:VCALENDAR
