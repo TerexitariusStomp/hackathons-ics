@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devpost
 BEGIN:VEVENT
-SUMMARY:[NEW] Code for Humanity — build window
-DTSTART;VALUE=DATE:20260716
-DTEND;VALUE=DATE:20270116
-UID:hack-devpost-devpost-30740-window@hackathons-ics
-DESCRIPTION:Source: devpost
-LOCATION:Online
-URL:https://code-for-humanity.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Arbiter Hacks V1 — build window
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261222
@@ -49,5 +40,14 @@ UID:hack-devpost-devpost-31571-window@hackathons-ics
 DESCRIPTION:Source: devpost
 LOCATION:Online
 URL:https://cloud9.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Cosmo Hacks 2026 — build window
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270119
+UID:hack-devpost-devpost-30455-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://cosmohacks.devpost.com/
 END:VEVENT
 END:VCALENDAR
