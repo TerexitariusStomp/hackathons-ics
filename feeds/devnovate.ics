@@ -5,25 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devnovate
 BEGIN:VEVENT
-SUMMARY:Sandeep Kumar Lankapure — build window
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Microsoft office\\\, Hyderabad
-URL:https://devnovate.co/event/sandeep-kumar-lankapure
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Sandeep Kumar Lankapure registration
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:hack-devnovate-devnovate-6b0ef900662a91d0091129dc-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Microsoft office\\\, Hyderabad
-URL:https://devnovate.co/event/sandeep-kumar-lankapure
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hack With Bangalore 5.0 — build window
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -157,8 +138,7 @@ LOCATION:Chennai
 URL:https://devnovate.co/event/neuramorphix-hackforge-20
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] XPLOITX 2.0 International Cybersecurity CTF 2027 — build w
- indow
+SUMMARY:XPLOITX 2.0 International Cybersecurity CTF 2027 — build window
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
 UID:hack-devnovate-devnovate-6b1cde31662a91d009d60722-window@hackathons-ic
@@ -169,8 +149,8 @@ URL:https://devnovate.co/event/xploitx-20-international-cybersecurity-ctf-
  2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: XPLOITX 2.0 International Cybersecurity CTF 2027 r
- egistration
+SUMMARY:DEADLINE: XPLOITX 2.0 International Cybersecurity CTF 2027 registr
+ ation
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 UID:hack-devnovate-devnovate-6b1cde31662a91d009d60722-reg@hackathons-ics

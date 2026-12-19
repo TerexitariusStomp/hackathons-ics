@@ -23,7 +23,7 @@ LOCATION:Online
 URL:https://arbiter-hacks-v1.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] GenHacks — build window
+SUMMARY:GenHacks — build window
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261227
 UID:hack-devpost-devpost-31787-window@hackathons-ics

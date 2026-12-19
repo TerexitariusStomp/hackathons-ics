@@ -147,16 +147,6 @@ URL:https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderab
  ad-1845850
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Code Guerra 2026 — build window
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270104
-UID:hack-unstop-unstop-1863695-window@hackathons-ics
-DESCRIPTION:Source: unstop
-LOCATION:TBA
-URL:https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institu
- te-of-information-technology-iiit-allahabad-1863695
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] CodeDreamer Hackathon — build window
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270104
@@ -634,7 +624,7 @@ URL:https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-185
  3268
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] ABHINAVA - 2K26 — build window
+SUMMARY:ABHINAVA - 2K26 — build window
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 UID:hack-unstop-unstop-1832324-window@hackathons-ics
@@ -735,7 +725,7 @@ URL:https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec
  -surampalem-1850229
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Baloon National Hackathon 2.0 — build window
+SUMMARY:Baloon National Hackathon 2.0 — build window
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 UID:hack-unstop-unstop-1859127-window@hackathons-ics
@@ -914,6 +904,16 @@ URL:https://unstop.com/hackathons/codathon-1-global-coding-contest-iit-bom
  bay-1811016
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Code Guerra 2026 — build window
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+UID:hack-unstop-unstop-1863695-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institu
+ te-of-information-technology-iiit-allahabad-1863695
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Code Kombat — build window
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -965,8 +965,8 @@ URL:https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodeco
  ders-1827866
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] CodeSpark India 2027 –  3 Lakh Cash Awards + 3 Laptops  
- — build window
+SUMMARY:CodeSpark India 2027 –  3 Lakh Cash Awards + 3 Laptops  — buil
+ d window
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 UID:hack-unstop-unstop-1854332-window@hackathons-ics
@@ -1184,7 +1184,7 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] EnCode 2027: Code To Innovate — build window
+SUMMARY:EnCode 2027: Code To Innovate — build window
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 UID:hack-unstop-unstop-1858368-window@hackathons-ics
@@ -1204,7 +1204,7 @@ URL:https://unstop.com/hackathons/finance-next-hackathon-2026-proton-solut
  ions-1827472
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] First Orbit — Build using Kepler — build window
+SUMMARY:First Orbit — Build using Kepler — build window
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 UID:hack-unstop-unstop-1856637-window@hackathons-ics
@@ -1292,7 +1292,7 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/hackground-india-20-techhybr-1839990
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HackNITR 8.0 — build window
+SUMMARY:HackNITR 8.0 — build window
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 UID:hack-unstop-unstop-1856976-window@hackathons-ics
@@ -1655,7 +1655,7 @@ URL:https://unstop.com/hackathons/skyvex26-technocrats-institute-of-techno
  logy-1839159
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] SPICE 01 — build window
+SUMMARY:SPICE 01 — build window
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 UID:hack-unstop-unstop-1856934-window@hackathons-ics
@@ -1684,8 +1684,7 @@ URL:https://unstop.com/hackathons/script-wars-2026-opencode-indian-institu
  te-of-information-technology-iiit-allahabad-1862855
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Sherlock'D : A Detective-Themed CTF Challenge — build wind
- ow
+SUMMARY:Sherlock'D : A Detective-Themed CTF Challenge — build window
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 UID:hack-unstop-unstop-1847407-window@hackathons-ics
@@ -1825,7 +1824,7 @@ URL:https://unstop.com/hackathons/webathon-30-mh-saboo-siddik-college-of-e
  ngineering-1842576
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] We4Tech 6.5 — build window
+SUMMARY:We4Tech 6.5 — build window
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 UID:hack-unstop-unstop-1849632-window@hackathons-ics
