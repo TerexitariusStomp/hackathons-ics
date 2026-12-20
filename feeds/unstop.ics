@@ -359,6 +359,17 @@ URL:https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-
  2027-hirext-intelligence-private-limited-1874279
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] INCURSION 1.0 - One Reality. Infinite Possibilities. — bui
+ ld window
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270123
+UID:hack-unstop-unstop-1851287-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/incursion-10-one-reality-infinite-possib
+ ilities-innovation-diy-club-mits-du-gwalior-1851287
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] INVENTRA 2026 – National Innovation Hackathon — build wi
  ndow
 DTSTART;VALUE=DATE:20270219
@@ -521,16 +532,6 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] SuperKreatives Buildathon — build window
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270123
-UID:hack-unstop-unstop-1867890-window@hackathons-ics
-DESCRIPTION:Source: unstop
-LOCATION:TBA
-URL:https://unstop.com/hackathons/superkreatives-buildathon-superkreatives
- -1867890
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] The CodeSolstice  — build window
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270123
@@ -613,7 +614,7 @@ URL:https://unstop.com/hackathons/abhinava-2k26-vishnu-institute-of-techno
  logy-vit-kovvada-andhra-pradesh-1832324
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] ACM CodeNite 2027 — build window
+SUMMARY:ACM CodeNite 2027 — build window
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 UID:hack-unstop-unstop-1859645-window@hackathons-ics
@@ -643,7 +644,7 @@ URL:https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-18264
  01
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] ASIA Hackathon  — build window
+SUMMARY:ASIA Hackathon  — build window
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 UID:hack-unstop-unstop-1859609-window@hackathons-ics
@@ -660,16 +661,6 @@ DESCRIPTION:Source: unstop
 LOCATION:TBA
 URL:https://unstop.com/hackathons/aws-winter-league-2026-rajiv-gandhi-univ
  ersity-of-knowledge-technologies-rgukt-nuzvid-1820870
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Adaptics - Open Innovation Hackathon — build window
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-UID:hack-unstop-unstop-1823604-window@hackathons-ics
-DESCRIPTION:Source: unstop
-LOCATION:TBA
-URL:https://unstop.com/hackathons/adaptics-open-innovation-hackathon-maker
- s-need-more-mnm-1823604
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Agri-Tech Hackathon 2027: 24 Hours to Hack the Harvest — build w
@@ -912,6 +903,16 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhuba
  neswar-international-institute-of-information-technology-iiit-bhubane-1848
  744
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Code Red — build window
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+UID:hack-unstop-unstop-1801200-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/code-red-solutions-2k27-army-institute-o
+ f-technology-ait-pune-1801200
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Code Wars — build window
@@ -1204,6 +1205,17 @@ URL:https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the
  -tech-1842145
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Galuxium Nexus V3: The Global AI\\\, Autonomous Systems & Ve
+ nture SaaS Championship — build window
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+UID:hack-unstop-unstop-1800395-window@hackathons-ics
+DESCRIPTION:Source: unstop
+LOCATION:TBA
+URL:https://unstop.com/hackathons/galuxium-nexus-v3-the-global-ai-autonomo
+ us-systems-venture-saas-championship-galuxium-1800395
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HACKxCRAFT – A House-Based Coding Challenge — build window
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -1214,16 +1226,7 @@ URL:https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-ch
  allenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hack Devengers 3.0 — build window
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-UID:hack-unstop-unstop-1857389-window@hackathons-ics
-DESCRIPTION:Source: unstop
-LOCATION:TBA
-URL:https://unstop.com/hackathons/hack-devengers-30-devengers-1857389
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Hack On-Line — build window
+SUMMARY:Hack On-Line — build window
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 UID:hack-unstop-unstop-1859718-window@hackathons-ics
@@ -1242,7 +1245,7 @@ URL:https://unstop.com/hackathons/hack-uttar-pradesh-2026-riwa-creatives-1
  817499
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hack'A'Day — build window
+SUMMARY:Hack'A'Day — build window
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 UID:hack-unstop-unstop-1855031-window@hackathons-ics
@@ -1340,15 +1343,14 @@ URL:https://unstop.com/hackathons/hacknova-national-level-innovation-and-t
  echnology-hackathon-bharat-academix-1863062
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] INCURSION 1.0 - One Reality. Infinite Possibilities. — bui
- ld window
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-UID:hack-unstop-unstop-1851287-window@hackathons-ics
+SUMMARY:[NEW] Ideathon — build window
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+UID:hack-unstop-unstop-1853844-window@hackathons-ics
 DESCRIPTION:Source: unstop
 LOCATION:TBA
-URL:https://unstop.com/hackathons/incursion-10-one-reality-infinite-possib
- ilities-innovation-diy-club-mits-du-gwalior-1851287
+URL:https://unstop.com/hackathons/ideathon-prometeo-70-indian-institute-of
+ -technology-iit-jodhpur-1853844
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Inceptrix 3.0 — build window
@@ -1449,8 +1451,8 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Moss Inference Hackathon (Bengaluru Edition): Build Sub-200m
- s AI Agents. — build window
+SUMMARY:Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI A
+ gents. — build window
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 UID:hack-unstop-unstop-1856898-window@hackathons-ics
@@ -1706,7 +1708,7 @@ URL:https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the
  -flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Singularity — build window
+SUMMARY:Singularity — build window
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 UID:hack-unstop-unstop-1786997-window@hackathons-ics
@@ -1795,7 +1797,7 @@ LOCATION:TBA
 URL:https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] VishwaNova 2.0 — build window
+SUMMARY:[NEW] VishwaNova 2.0 Project Hackathon  — build window
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 UID:hack-unstop-unstop-1830666-window@hackathons-ics
@@ -1844,16 +1846,6 @@ DESCRIPTION:Source: unstop
 LOCATION:TBA
 URL:https://unstop.com/hackathons/winter-data-science-hackathon-gradient-l
  earnings-1839499
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Winter of Code Social 2026 — build window
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-UID:hack-unstop-unstop-1841253-window@hackathons-ics
-DESCRIPTION:Source: unstop
-LOCATION:TBA
-URL:https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1
- 841253
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] 𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓

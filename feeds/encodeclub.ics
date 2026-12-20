@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — encodeclub
 BEGIN:VEVENT
-SUMMARY:Encode: Solana Hackathon 2026 — build window
-DTSTART:20261011T230000Z
-DTEND:20261119T235900Z
-UID:hack-encode-solana-hackathon-2026-window@hackathons-ics
-DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
-LOCATION:Online
-URL:https://www.encodeclub.com/programmes/solana-hackathon-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Encode: Solana Hackathon 2026 registration
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-UID:hack-encode-solana-hackathon-2026-reg@hackathons-ics
-DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
-LOCATION:Online
-URL:https://www.encodeclub.com/programmes/solana-hackathon-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Encode: Solana Hackathon 2026 submissions
-DTSTART:20261109T115900Z
-DTEND:20261109T125900Z
-UID:hack-encode-solana-hackathon-2026-sub@hackathons-ics
-DESCRIPTION:Tags: web3\\\, education · Source: encodeclub
-LOCATION:Online
-URL:https://www.encodeclub.com/programmes/solana-hackathon-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Encode: Concordium Trusted Agents Hackathon — build window
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261219

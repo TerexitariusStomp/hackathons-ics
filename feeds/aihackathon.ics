@@ -458,6 +458,37 @@ LOCATION:Online
 URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Fortify.is AI Game Challenge — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270115
+UID:hack-aih-fortify-dojo-army-strategy-challenge-2027-window@hackathons-i
+ cs
+DESCRIPTION:Prize: $500 — Total cash prizes: USD 500 ($500 USD cash priz
+ e awarded to the eligible team with the highest Elo on the Fortify.is lead
+ erboard at the Kaggle submission deadline (teams tied for the highest Elo 
+ split the $500 equally).)\\\; Credits (unknown): amount not stated (Not st
+ ated on the Kaggle competition page.) · Tags: agents\\\, kaggle · Source
+ : aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/fortify-dojo-army-strategy-challen
+ ge
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Fortify.is AI Game Challenge submissions
+DTSTART:20270114T170000Z
+DTEND:20270114T180000Z
+UID:hack-aih-fortify-dojo-army-strategy-challenge-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $500 — Total cash prizes: USD 500 ($500 USD cash priz
+ e awarded to the eligible team with the highest Elo on the Fortify.is lead
+ erboard at the Kaggle submission deadline (teams tied for the highest Elo 
+ split the $500 equally).)\\\; Credits (unknown): amount not stated (Not st
+ ated on the Kaggle competition page.) · Tags: agents\\\, kaggle · Source
+ : aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/fortify-dojo-army-strategy-challen
+ ge
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] PetFinder.my - AI Fur Good — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270301
@@ -484,5 +515,64 @@ DESCRIPTION:Prize: $50\\\,000 USD total cash prizes split across a $35\\\,
   aihackathon
 LOCATION:Online
 URL:https://www.kaggle.com/competitions/petfinder-ai-fur-good
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Novartis - Breast Cancer Progression Prediction — build wi
+ ndow
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270319
+UID:hack-aih-novartis-breastcancer-2027-window@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 USD total cash prizes: $12\\\,000 for 1st pl
+ ace\\\, $10\\\,000 for 2nd\\\, $8\\\,000 for 3rd\\\, and $5\\\,000 each fo
+ r 4th through 7th place. · Tags: industry\\\, kaggle · Source: aihackath
+ on
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/novartis-breastcancer
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Novartis - Breast Cancer Progression Prediction re
+ gistration
+DTSTART:20270311T235900Z
+DTEND:20270312T005900Z
+UID:hack-aih-novartis-breastcancer-2027-reg@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 USD total cash prizes: $12\\\,000 for 1st pl
+ ace\\\, $10\\\,000 for 2nd\\\, $8\\\,000 for 3rd\\\, and $5\\\,000 each fo
+ r 4th through 7th place. · Tags: industry\\\, kaggle · Source: aihackath
+ on
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/novartis-breastcancer
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Novartis - Breast Cancer Progression Prediction su
+ bmissions
+DTSTART:20270318T235900Z
+DTEND:20270319T005900Z
+UID:hack-aih-novartis-breastcancer-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 USD total cash prizes: $12\\\,000 for 1st pl
+ ace\\\, $10\\\,000 for 2nd\\\, $8\\\,000 for 3rd\\\, and $5\\\,000 each fo
+ r 4th through 7th place. · Tags: industry\\\, kaggle · Source: aihackath
+ on
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/novartis-breastcancer
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Nebius AI Builder Hackathon — build window
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270312
+UID:hack-aih-nebius-ai-builder-hackathon-32197-2027-window@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 — Total cash prizes: USD 50\\\,000 (4 cash
+ \\\, 2 other) · Tags: open\\\, agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://nebiusaibuilderhackathon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Nebius AI Builder Hackathon submissions
+DTSTART:20270311T235959Z
+DTEND:20270312T005959Z
+UID:hack-aih-nebius-ai-builder-hackathon-32197-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $50\\\,000 — Total cash prizes: USD 50\\\,000 (4 cash
+ \\\, 2 other) · Tags: open\\\, agents\\\, devpost · Source: aihackathon
+LOCATION:Online
+URL:https://nebiusaibuilderhackathon.devpost.com/
 END:VEVENT
 END:VCALENDAR

@@ -1,3 +1,47 @@
+## 2026-12-20
+
+### Added (24)
+- aih-fortify-dojo-army-strategy-challenge-2027
+- aih-nebius-ai-builder-hackathon-32197-2027
+- aih-novartis-breastcancer-2027
+- devfolio-devfolio-convergence2027
+- devfolio-devfolio-devnexus-3
+- devfolio-devfolio-doubleslash5
+- devfolio-devfolio-electrothon-9
+- devfolio-devfolio-goa-buildathon
+- devfolio-devfolio-hack-1736
+- devfolio-devfolio-hack-nexus
+- devfolio-devfolio-hack-with-gdg-s4
+- devfolio-devfolio-hackpulse-the-heist
+- devfolio-devfolio-hacksprint-3
+- devfolio-devfolio-haxfinity
+- devfolio-devfolio-innerve-11
+- devfolio-devfolio-makeathon-9
+- devfolio-devfolio-minefesto2k27
+- devfolio-devfolio-peakhacks-2027
+- devfolio-devfolio-startup-sengal-2026
+- devfolio-devfolio-techacks05
+- devfolio-devfolio-woc6
+- unstop-unstop-1800395
+- unstop-unstop-1801200
+- unstop-unstop-1853844
+
+### Removed (6)
+- devnovate-devnovate-6b0807469aa56fddab5721d1
+- encode-solana-hackathon-2026
+- unstop-unstop-1823604
+- unstop-unstop-1841253
+- unstop-unstop-1857389
+- unstop-unstop-1867890
+
+### Rescheduled (1)
+- unstop-unstop-1851287
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2026-12-19
 
 ### Added (8)
