@@ -5,6 +5,24 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
+SUMMARY:[NEW] SKYVEX'27 — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270110
+UID:hack-devfolio-devfolio-skyvex-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://skyvex.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] hack-mas — build window
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+UID:hack-devfolio-devfolio-hack-mas-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://hack-mas.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Startup Sengal 2027 — build window
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270108
@@ -120,15 +138,6 @@ UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://haxfinity.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Convergence-1.0 — build window
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270207
-UID:hack-devfolio-devfolio-convergence2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://convergence2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Hacksprint 3.0 — build window

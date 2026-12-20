@@ -100,6 +100,29 @@ LOCATION:SVNIT Campus\\\, SVNIT Surat
 URL:https://devnovate.co/event/dotslash-100
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] HackDrive Chennai 1.0 — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devnovate-devnovate-6b276baeb5b716635760d27f-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Chennai Institute of Technology\\\, https://maps.app.goo.gl/d6rCg
+ 9uo63e3Ph1E8
+URL:https://devnovate.co/event/hackwithchennai-10-hackwithindia-x-microsof
+ t-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: HackDrive Chennai 1.0 registration
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+UID:hack-devnovate-devnovate-6b276baeb5b716635760d27f-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Chennai Institute of Technology\\\, https://maps.app.goo.gl/d6rCg
+ 9uo63e3Ph1E8
+URL:https://devnovate.co/event/hackwithchennai-10-hackwithindia-x-microsof
+ t-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:NeuraMorphix HackForge 2.0 — build window
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270215

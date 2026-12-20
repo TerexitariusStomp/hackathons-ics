@@ -14,15 +14,6 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/2418
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gnome Tavern Hackathon | Gno.land — build window
-DTSTART:20261123T010000Z
-DTEND:20261218T010000Z
-UID:hack-dorahacks-gnome-tavern-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/gnome-tavern
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Stellar Hacks: Full Orbit — build window
 DTSTART:20261210T160000Z
 DTEND:20261229T200000Z
@@ -39,5 +30,14 @@ UID:hack-dorahacks-bytex-trading-engine-window@hackathons-ics
 DESCRIPTION:Tags: web3 · Source: dorahacks
 LOCATION:Online
 URL:https://dorahacks.io/hackathon/bytex-trading-engine
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] VisionPsy Hackathon: Build Agents That See — build window
+DTSTART:20261218T095300Z
+DTEND:20270117T160000Z
+UID:hack-dorahacks-visionpsy-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/visionpsy
 END:VEVENT
 END:VCALENDAR
