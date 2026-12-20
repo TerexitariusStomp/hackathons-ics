@@ -23,15 +23,6 @@ LOCATION:Online
 URL:https://genhacks-open.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SLAY HACKS — build window
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261226
-UID:hack-devpost-devpost-31972-window@hackathons-ics
-DESCRIPTION:Source: devpost
-LOCATION:Online
-URL:https://slayy-hacks.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — build windo
  w
 DTSTART;VALUE=DATE:20261117
