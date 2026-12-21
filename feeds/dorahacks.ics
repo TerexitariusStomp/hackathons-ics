@@ -23,7 +23,7 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/stellar-hacks-full-orbit
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Bytex Open-Source Trading Engine Hackathon — build window
+SUMMARY:Bytex Open-Source Trading Engine Hackathon — build window
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270107
 UID:hack-dorahacks-bytex-trading-engine-window@hackathons-ics

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — aihackathon
 BEGIN:VEVENT
-SUMMARY:[NEW] Low Cost Motor Imagery Decoding for Rehab (Single Subject) 
- — build window
+SUMMARY:Low Cost Motor Imagery Decoding for Rehab (Single Subject) — bui
+ ld window
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20270220
 UID:hack-aih-low-cost-motor-imagery-decoding-for-rehab-2026-window@hackath
@@ -21,8 +21,8 @@ URL:https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-fo
  r-rehab
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Low Cost Motor Imagery Decoding for Rehab (Single 
- Subject) submissions
+SUMMARY:DEADLINE: Low Cost Motor Imagery Decoding for Rehab (Single Subjec
+ t) submissions
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 UID:hack-aih-low-cost-motor-imagery-decoding-for-rehab-2026-sub@hackathons
@@ -37,7 +37,7 @@ URL:https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-fo
  r-rehab
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Smart Buildings Competition — build window
+SUMMARY:Smart Buildings Competition — build window
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270116
 UID:hack-aih-neurips-2026-smart-buildings-window@hackathons-ics
@@ -50,7 +50,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/neurips-2026-smart-buildings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Smart Buildings Competition registration
+SUMMARY:DEADLINE: Smart Buildings Competition registration
 DTSTART:20270103T235900Z
 DTEND:20270104T005900Z
 UID:hack-aih-neurips-2026-smart-buildings-reg@hackathons-ics
@@ -63,7 +63,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/neurips-2026-smart-buildings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Smart Buildings Competition submissions
+SUMMARY:DEADLINE: Smart Buildings Competition submissions
 DTSTART:20270115T235900Z
 DTEND:20270116T005900Z
 UID:hack-aih-neurips-2026-smart-buildings-sub@hackathons-ics
@@ -76,7 +76,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/neurips-2026-smart-buildings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Name That LLM Kaggle Competition — build window
+SUMMARY:Name That LLM Kaggle Competition — build window
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20270114
 UID:hack-aih-name-that-llm-kaggle-competition-ns-name-that-llm-2027-window
@@ -87,7 +87,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/name-that-llm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Name That LLM Kaggle Competition registration
+SUMMARY:DEADLINE: Name That LLM Kaggle Competition registration
 DTSTART:20270106T235900Z
 DTEND:20270107T005900Z
 UID:hack-aih-name-that-llm-kaggle-competition-ns-name-that-llm-2027-reg@ha
@@ -98,7 +98,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/name-that-llm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Name That LLM Kaggle Competition submissions
+SUMMARY:DEADLINE: Name That LLM Kaggle Competition submissions
 DTSTART:20270113T235900Z
 DTEND:20270114T005900Z
 UID:hack-aih-name-that-llm-kaggle-competition-ns-name-that-llm-2027-sub@ha
@@ -109,8 +109,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/name-that-llm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Google Quantum AI - Verifiable Quantum Circuit Compilation 
- — build window
+SUMMARY:Google Quantum AI - Verifiable Quantum Circuit Compilation — bui
+ ld window
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20270121
 UID:hack-aih-google-verifiable-quantum-circuit-compilation-2027-window@hac
@@ -127,8 +127,8 @@ URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
  compilation
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Google Quantum AI - Verifiable Quantum Circuit Com
- pilation registration
+SUMMARY:DEADLINE: Google Quantum AI - Verifiable Quantum Circuit Compilati
+ on registration
 DTSTART:20270113T235900Z
 DTEND:20270114T005900Z
 UID:hack-aih-google-verifiable-quantum-circuit-compilation-2027-reg@hackat
@@ -145,8 +145,8 @@ URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
  compilation
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Google Quantum AI - Verifiable Quantum Circuit Com
- pilation submissions
+SUMMARY:DEADLINE: Google Quantum AI - Verifiable Quantum Circuit Compilati
+ on submissions
 DTSTART:20270120T235900Z
 DTEND:20270121T005900Z
 UID:hack-aih-google-verifiable-quantum-circuit-compilation-2027-sub@hackat
@@ -163,7 +163,7 @@ URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
  compilation
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Codegeist 2026 — build window
+SUMMARY:Codegeist 2026 — build window
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261223
 UID:hack-aih-codegeist-2026-window@hackathons-ics
@@ -174,7 +174,7 @@ LOCATION:Online
 URL:https://codegeist2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Codegeist 2026 submissions
+SUMMARY:DEADLINE: Codegeist 2026 submissions
 DTSTART:20261222T200000Z
 DTEND:20261222T210000Z
 UID:hack-aih-codegeist-2026-sub@hackathons-ics
@@ -185,7 +185,7 @@ LOCATION:Online
 URL:https://codegeist2026.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] ContextCon: Remember Everything — build window
+SUMMARY:ContextCon: Remember Everything — build window
 DTSTART:20261107T133000Z
 DTEND:20261107T143000Z
 UID:hack-aih-contextcon-remember-everything-2027-window@hackathons-ics
@@ -196,7 +196,7 @@ URL:https://www.hackerearth.com/challenges/hackathon/contextcon-remember-e
  verything/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: ContextCon: Remember Everything registration
+SUMMARY:DEADLINE: ContextCon: Remember Everything registration
 DTSTART:20270117T173000Z
 DTEND:20270117T183000Z
 UID:hack-aih-contextcon-remember-everything-2027-reg@hackathons-ics
@@ -207,8 +207,8 @@ URL:https://www.hackerearth.com/challenges/hackathon/contextcon-remember-e
  verything/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Google - Agent Harness on Physical-Engineering's Last Exam 
- — build window
+SUMMARY:Google - Agent Harness on Physical-Engineering's Last Exam — bui
+ ld window
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270106
 UID:hack-aih-physical-engineerings-last-exam-2027-window@hackathons-ics
@@ -221,8 +221,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/physical-engineerings-last-exam
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Google - Agent Harness on Physical-Engineering's L
- ast Exam submissions
+SUMMARY:DEADLINE: Google - Agent Harness on Physical-Engineering's Last Ex
+ am submissions
 DTSTART:20270105T235900Z
 DTEND:20270106T005900Z
 UID:hack-aih-physical-engineerings-last-exam-2027-sub@hackathons-ics
@@ -235,8 +235,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/physical-engineerings-last-exam
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] MedDroid-v9 Hackathon: Offline AI for Complex Cases — buil
- d window
+SUMMARY:MedDroid-v9 Hackathon: Offline AI for Complex Cases — build wind
+ ow
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270104
 UID:hack-aih-meddroid-v9-hackathon-2026-window@hackathons-ics
@@ -250,8 +250,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/meddroid-v9-hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: MedDroid-v9 Hackathon: Offline AI for Complex Case
- s submissions
+SUMMARY:DEADLINE: MedDroid-v9 Hackathon: Offline AI for Complex Cases subm
+ issions
 DTSTART:20270103T235900Z
 DTEND:20270104T005900Z
 UID:hack-aih-meddroid-v9-hackathon-2026-sub@hackathons-ics
@@ -265,7 +265,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/meddroid-v9-hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Open Agentic Web Challenge — build window
+SUMMARY:Open Agentic Web Challenge — build window
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270112
 UID:hack-aih-open-agentic-web-challenge-32026-window@hackathons-ics
@@ -275,7 +275,7 @@ LOCATION:Online
 URL:https://cognizant-agenticweb.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Open Agentic Web Challenge submissions
+SUMMARY:DEADLINE: Open Agentic Web Challenge submissions
 DTSTART:20270111T160000Z
 DTEND:20270111T170000Z
 UID:hack-aih-open-agentic-web-challenge-32026-sub@hackathons-ics
@@ -285,7 +285,7 @@ LOCATION:Online
 URL:https://cognizant-agenticweb.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] ROGII Wellbore curves recognition — build window
+SUMMARY:ROGII Wellbore curves recognition — build window
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261221
 UID:hack-aih-rogii-2-wellbore-curve-tracing-2026-window@hackathons-ics
@@ -296,7 +296,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: ROGII Wellbore curves recognition submissions
+SUMMARY:DEADLINE: ROGII Wellbore curves recognition submissions
 DTSTART:20261220T230000Z
 DTEND:20261221T000000Z
 UID:hack-aih-rogii-2-wellbore-curve-tracing-2026-sub@hackathons-ics
@@ -307,7 +307,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Build with AI - Pico Space Program — build window
+SUMMARY:Build with AI - Pico Space Program — build window
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270202
 UID:hack-aih-build-with-ai-pico-space-program-31886-2027-window@hackathons
@@ -319,7 +319,7 @@ LOCATION:Online
 URL:https://pico-space-program.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Build with AI - Pico Space Program submissions
+SUMMARY:DEADLINE: Build with AI - Pico Space Program submissions
 DTSTART:20270201T235959Z
 DTEND:20270202T005959Z
 UID:hack-aih-build-with-ai-pico-space-program-31886-2027-sub@hackathons-ic
@@ -331,8 +331,8 @@ LOCATION:Online
 URL:https://pico-space-program.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] MeDiTwin: Extending the modalities of the MESOGEOS model —
-  build window
+SUMMARY:MeDiTwin: Extending the modalities of the MESOGEOS model — build
+  window
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270124
 UID:hack-aih-mesogeos-plus-one-2026-window@hackathons-ics
@@ -345,8 +345,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/mesogeos-plus-one
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: MeDiTwin: Extending the modalities of the MESOGEOS
-  model submissions
+SUMMARY:DEADLINE: MeDiTwin: Extending the modalities of the MESOGEOS model
+  submissions
 DTSTART:20270123T215900Z
 DTEND:20270123T225900Z
 UID:hack-aih-mesogeos-plus-one-2026-sub@hackathons-ics
@@ -359,8 +359,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/mesogeos-plus-one
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] SiClink Mouse Visual Reconstruction BCI Competition — buil
- d window
+SUMMARY:SiClink Mouse Visual Reconstruction BCI Competition — build wind
+ ow
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270121
 UID:hack-aih-siclink-mouse-visual-reconstruction-bci-challenge-2026-window
@@ -374,8 +374,8 @@ URL:https://www.kaggle.com/competitions/siclink-mouse-visual-reconstructio
  n-bci-challenge
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: SiClink Mouse Visual Reconstruction BCI Competitio
- n submissions
+SUMMARY:DEADLINE: SiClink Mouse Visual Reconstruction BCI Competition subm
+ issions
 DTSTART:20270120T100000Z
 DTEND:20270120T110000Z
 UID:hack-aih-siclink-mouse-visual-reconstruction-bci-challenge-2026-sub@ha
@@ -389,7 +389,7 @@ URL:https://www.kaggle.com/competitions/siclink-mouse-visual-reconstructio
  n-bci-challenge
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Generalist Gaming Agent — build window
+SUMMARY:Generalist Gaming Agent — build window
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20270302
 UID:hack-aih-generalist-gaming-agent-2027-window@hackathons-ics
@@ -400,7 +400,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Generalist Gaming Agent registration
+SUMMARY:DEADLINE: Generalist Gaming Agent registration
 DTSTART:20270222T235900Z
 DTEND:20270223T005900Z
 UID:hack-aih-generalist-gaming-agent-2027-reg@hackathons-ics
@@ -411,7 +411,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Generalist Gaming Agent submissions
+SUMMARY:DEADLINE: Generalist Gaming Agent submissions
 DTSTART:20270301T235900Z
 DTEND:20270302T005900Z
 UID:hack-aih-generalist-gaming-agent-2027-sub@hackathons-ics
@@ -422,7 +422,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Dark Factory Hackathon — build window
+SUMMARY:Dark Factory Hackathon — build window
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
 UID:hack-aih-dark-factory-hackathon-2026-window@hackathons-ics
@@ -434,7 +434,7 @@ LOCATION:Online
 URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Dark Factory Hackathon registration
+SUMMARY:DEADLINE: Dark Factory Hackathon registration
 DTSTART:20261221T170000Z
 DTEND:20261221T180000Z
 UID:hack-aih-dark-factory-hackathon-2026-reg@hackathons-ics
@@ -446,7 +446,7 @@ LOCATION:Online
 URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Dark Factory Hackathon submissions
+SUMMARY:DEADLINE: Dark Factory Hackathon submissions
 DTSTART:20261221T170000Z
 DTEND:20261221T180000Z
 UID:hack-aih-dark-factory-hackathon-2026-sub@hackathons-ics

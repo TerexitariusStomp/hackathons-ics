@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — manual
 BEGIN:VEVENT
-SUMMARY:[NEW] AMD Global Physical AI Behavioral Safety Challenge — build
-  window
+SUMMARY:AMD Global Physical AI Behavioral Safety Challenge — build windo
+ w
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270215
 UID:hack-amd-physical-ai-behavioral-safety-window@hackathons-ics
@@ -17,8 +17,8 @@ LOCATION:Online
 URL:https://zindi.africa/competitions
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: AMD Global Physical AI Behavioral Safety Challenge
-  submissions
+SUMMARY:DEADLINE: AMD Global Physical AI Behavioral Safety Challenge submi
+ ssions
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 UID:hack-amd-physical-ai-behavioral-safety-sub@hackathons-ics
@@ -103,7 +103,7 @@ DESCRIPTION:Prize: TBD · Tags: arbitrum\\\, ethereum\\\, l2 · Source: ma
 LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Meta Earth HARBOR Hackathon — build window
+SUMMARY:Meta Earth HARBOR Hackathon — build window
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20270106
 UID:hack-meta-earth-harbor-hackathon-window@hackathons-ics
@@ -113,7 +113,7 @@ LOCATION:Online
 URL:https://www.mec.me/en-US/hackathon/harbor
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Meta Earth HARBOR Hackathon registration
+SUMMARY:DEADLINE: Meta Earth HARBOR Hackathon registration
 DTSTART:20261127T155900Z
 DTEND:20261127T165900Z
 UID:hack-meta-earth-harbor-hackathon-reg@hackathons-ics
@@ -123,7 +123,7 @@ LOCATION:Online
 URL:https://www.mec.me/en-US/hackathon/harbor
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Meta Earth HARBOR Hackathon submissions
+SUMMARY:DEADLINE: Meta Earth HARBOR Hackathon submissions
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 UID:hack-meta-earth-harbor-hackathon-sub@hackathons-ics
@@ -133,7 +133,7 @@ LOCATION:Online
 URL:https://www.mec.me/en-US/hackathon/harbor
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Build with CMC: API Hackathon — build window
+SUMMARY:Build with CMC: API Hackathon — build window
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261210
 UID:hack-cmc-api-hackathon-round2-window@hackathons-ics
@@ -143,7 +143,7 @@ LOCATION:Online
 URL:https://coinmarketcap.com/api/resources/api-hackathon-2026-11/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Build with CMC: API Hackathon submissions
+SUMMARY:DEADLINE: Build with CMC: API Hackathon submissions
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 UID:hack-cmc-api-hackathon-round2-sub@hackathons-ics
@@ -180,7 +180,7 @@ DESCRIPTION:Prize: €25\\\,000+ · Tags: ai-agents\\\, agent-payments\\\,
 LOCATION:Madrid\\\, Spain
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Decentralize AI Hackathon — Round 2 — build window
+SUMMARY:Decentralize AI Hackathon — Round 2 — build window
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270401
 UID:hack-decentralize-ai-hackathon-round2-window@hackathons-ics
@@ -191,7 +191,7 @@ LOCATION:Online
 URL:https://decentralizeai.tech/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Twilio Voice AI Hackathon — build window
+SUMMARY:Twilio Voice AI Hackathon — build window
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270126
 UID:hack-twilio-voice-ai-hackathon-window@hackathons-ics
@@ -200,7 +200,7 @@ LOCATION:Online
 URL:https://twilio-voice-ai.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Twilio Voice AI Hackathon submissions
+SUMMARY:DEADLINE: Twilio Voice AI Hackathon submissions
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 UID:hack-twilio-voice-ai-hackathon-sub@hackathons-ics
@@ -209,7 +209,7 @@ LOCATION:Online
 URL:https://twilio-voice-ai.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HackerRank Orchestrate (Holiday Edition) — build window
+SUMMARY:HackerRank Orchestrate (Holiday Edition) — build window
 DTSTART:20261212T123000Z
 DTEND:20261213T133000Z
 UID:hack-hackerrank-orchestrate-dec2026-window@hackathons-ics
@@ -219,8 +219,7 @@ LOCATION:Online (+Bangalore in-person option)
 URL:https://www.hackerrank.com/hackerrank-orchestrate-december26
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HackerRank Orchestrate (Holiday Edition) submissio
- ns
+SUMMARY:DEADLINE: HackerRank Orchestrate (Holiday Edition) submissions
 DTSTART:20261213T123000Z
 DTEND:20261213T133000Z
 UID:hack-hackerrank-orchestrate-dec2026-sub@hackathons-ics
@@ -230,8 +229,7 @@ LOCATION:Online (+Bangalore in-person option)
 URL:https://www.hackerrank.com/hackerrank-orchestrate-december26
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] SPAR Spring 2027 (AI safety research projects) — build win
- dow
+SUMMARY:SPAR Spring 2027 (AI safety research projects) — build window
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270114
 UID:hack-spar-spring-2027-window@hackathons-ics
@@ -241,8 +239,8 @@ LOCATION:Remote
 URL:https://sparai.org/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: SPAR Spring 2027 (AI safety research projects) sub
- missions
+SUMMARY:DEADLINE: SPAR Spring 2027 (AI safety research projects) submissio
+ ns
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 UID:hack-spar-spring-2027-sub@hackathons-ics
@@ -261,7 +259,7 @@ DESCRIPTION:Prize: $10\\\,000+ · Tags: ethereum\\\, longevity\\\, irl ·
 LOCATION:Chiang Mai\\\, Thailand
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Build on SGLang Online Hackathon — build window
+SUMMARY:Build on SGLang Online Hackathon — build window
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270118
 UID:hack-build-on-sglang-hackathon-window@hackathons-ics
@@ -271,7 +269,7 @@ LOCATION:Online
 URL:https://zero-to-sglang.datawhale.cc/eng/hackathon/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Build on SGLang Online Hackathon registration
+SUMMARY:DEADLINE: Build on SGLang Online Hackathon registration
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 UID:hack-build-on-sglang-hackathon-reg@hackathons-ics
@@ -281,7 +279,7 @@ LOCATION:Online
 URL:https://zero-to-sglang.datawhale.cc/eng/hackathon/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Frontier Security Hackathon 2027 — build window
+SUMMARY:Frontier Security Hackathon 2027 — build window
 DTSTART:20270115T170000Z
 DTEND:20270117T170000Z
 UID:hack-frontier-security-hackathon-2027-window@hackathons-ics
@@ -291,7 +289,7 @@ LOCATION:Online
 URL:https://luma.com/jdrcdows
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Frontier Security Hackathon 2027 submissions
+SUMMARY:DEADLINE: Frontier Security Hackathon 2027 submissions
 DTSTART:20270117T110000Z
 DTEND:20270117T120000Z
 UID:hack-frontier-security-hackathon-2027-sub@hackathons-ics
@@ -301,7 +299,7 @@ LOCATION:Online
 URL:https://luma.com/jdrcdows
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Beyond the Prompt 2027 — build window
+SUMMARY:Beyond the Prompt 2027 — build window
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270126
 UID:hack-beyond-the-prompt-2027-window@hackathons-ics
