@@ -6,22 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — hackerearth
 BEGIN:VEVENT
 SUMMARY:[NEW] FORGE 2027 — build window
-DTSTART;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270215
-UID:hack-hackerearth-he-forge-2027-2-window@hackathons-ics
+UID:hack-hackerearth-he-forge-2027-window@hackathons-ics
 DESCRIPTION:Source: hackerearth
 LOCATION:Online
-URL:https://www.hackerearth.com/challenges/hackathon/forge-2027-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Patram Innovision Hackathon by BharatGen — build window
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261229
-UID:hack-hackerearth-he-bharatgen-hackathon-2026-window@hackathons-ics
-DESCRIPTION:Source: hackerearth
-LOCATION:Online
-URL:https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2
- 026/
+URL:https://www.hackerearth.com/challenges/hackathon/forge-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Developer Specialist (Front-End) — build window

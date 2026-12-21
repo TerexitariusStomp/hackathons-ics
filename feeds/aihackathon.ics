@@ -285,28 +285,6 @@ LOCATION:Online
 URL:https://cognizant-agenticweb.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ROGII Wellbore curves recognition — build window
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261221
-UID:hack-aih-rogii-2-wellbore-curve-tracing-2026-window@hackathons-ics
-DESCRIPTION:Prize: $10\\\,001 total cash prizes: 1st place $3\\\,001\\\, a
- nd 2nd through 8th place $1\\\,000 each (eight cash prizes in total). · T
- ags: video-image\\\, industry\\\, kaggle · Source: aihackathon
-LOCATION:Online
-URL:https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: ROGII Wellbore curves recognition submissions
-DTSTART:20261220T230000Z
-DTEND:20261221T000000Z
-UID:hack-aih-rogii-2-wellbore-curve-tracing-2026-sub@hackathons-ics
-DESCRIPTION:Prize: $10\\\,001 total cash prizes: 1st place $3\\\,001\\\, a
- nd 2nd through 8th place $1\\\,000 each (eight cash prizes in total). · T
- ags: video-image\\\, industry\\\, kaggle · Source: aihackathon
-LOCATION:Online
-URL:https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Build with AI - Pico Space Program — build window
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270202
