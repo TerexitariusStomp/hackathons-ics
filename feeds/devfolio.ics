@@ -15,8 +15,8 @@ URL:https://skyvex.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] hack-mas — build window
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270101
 UID:hack-devfolio-devfolio-hack-mas-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:Online
@@ -104,15 +104,6 @@ LOCATION:TBA
 URL:https://hack-nexus.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hackpulse : The heist — build window
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270131
-UID:hack-devfolio-devfolio-hackpulse-the-heist-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hackpulse-the-heist.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Innerve 11.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
@@ -138,6 +129,15 @@ UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://haxfinity.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Convergence-1.0 — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devfolio-devfolio-convergence2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://convergence2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Hacksprint 3.0 — build window

@@ -400,40 +400,24 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dark Factory Hackathon — build window
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261222
-UID:hack-aih-dark-factory-hackathon-2026-window@hackathons-ics
-DESCRIPTION:Prize: $3\\\,500 total cash prizes across two prize categories
- : BAND overall prizes ($750 1st\\\, $500 2nd\\\, $250 3rd) and Starfield s
- mall-model prizes ($1\\\,000 1st\\\, $600 2nd\\\, $400 3rd). · Tags: agen
- ts\\\, vibe-coding\\\, starfield · Source: aihackathon
+SUMMARY:[NEW] Zyrelyx Global AI Hackathon — build window
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+UID:hack-aih-zyrelyx-global-ai-hackathon-32231-2026-window@hackathons-ics
+DESCRIPTION:Prize: $15\\\,000 — Total cash prizes: USD 15\\\,000 (1 cash
+  prize) · Tags: agents\\\, open\\\, devpost · Source: aihackathon
 LOCATION:Online
-URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
+URL:https://zyrelyx-global-ai-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DEADLINE: Dark Factory Hackathon registration
-DTSTART:20261221T170000Z
-DTEND:20261221T180000Z
-UID:hack-aih-dark-factory-hackathon-2026-reg@hackathons-ics
-DESCRIPTION:Prize: $3\\\,500 total cash prizes across two prize categories
- : BAND overall prizes ($750 1st\\\, $500 2nd\\\, $250 3rd) and Starfield s
- mall-model prizes ($1\\\,000 1st\\\, $600 2nd\\\, $400 3rd). · Tags: agen
- ts\\\, vibe-coding\\\, starfield · Source: aihackathon
+SUMMARY:[NEW] DEADLINE: Zyrelyx Global AI Hackathon submissions
+DTSTART:20261231T151500Z
+DTEND:20261231T161500Z
+UID:hack-aih-zyrelyx-global-ai-hackathon-32231-2026-sub@hackathons-ics
+DESCRIPTION:Prize: $15\\\,000 — Total cash prizes: USD 15\\\,000 (1 cash
+  prize) · Tags: agents\\\, open\\\, devpost · Source: aihackathon
 LOCATION:Online
-URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Dark Factory Hackathon submissions
-DTSTART:20261221T170000Z
-DTEND:20261221T180000Z
-UID:hack-aih-dark-factory-hackathon-2026-sub@hackathons-ics
-DESCRIPTION:Prize: $3\\\,500 total cash prizes across two prize categories
- : BAND overall prizes ($750 1st\\\, $500 2nd\\\, $250 3rd) and Starfield s
- mall-model prizes ($1\\\,000 1st\\\, $600 2nd\\\, $400 3rd). · Tags: agen
- ts\\\, vibe-coding\\\, starfield · Source: aihackathon
-LOCATION:Online
-URL:https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
+URL:https://zyrelyx-global-ai-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Fortify.is AI Game Challenge — build window
@@ -552,5 +536,60 @@ DESCRIPTION:Prize: $50\\\,000 — Total cash prizes: USD 50\\\,000 (4 cash
  \\\, 2 other) · Tags: open\\\, agents\\\, devpost · Source: aihackathon
 LOCATION:Online
 URL:https://nebiusaibuilderhackathon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Strela Challenge — build window
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270401
+UID:hack-aih-strela-challenge-2027-window@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 USD cash prize awarded to the winning verifi
+ ed submission on the private leaderboard (plus an opportunity for the high
+ est verified scorers to interview for a junior quant trading role at Strel
+ a). · Tags: industry\\\, kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/strela-challenge
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Strela Challenge submissions
+DTSTART:20270331T235900Z
+DTEND:20270401T005900Z
+UID:hack-aih-strela-challenge-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $10\\\,000 USD cash prize awarded to the winning verifi
+ ed submission on the private leaderboard (plus an opportunity for the high
+ est verified scorers to interview for a junior quant trading role at Strel
+ a). · Tags: industry\\\, kaggle · Source: aihackathon
+LOCATION:Online
+URL:https://www.kaggle.com/competitions/strela-challenge
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] VisionPsy Hackathon: Build Agents That See — build window
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270118
+UID:hack-aih-visionpsy-hackathon-2027-window@hackathons-ics
+DESCRIPTION:Prize: $2\\\,750 — Total cash prizes: USD 2\\\,750 (2\\\,750
+  USDT in builder prizes (pegged 1:1 to USD per Tether Terms): 1st place 1
+ \\\,250 USDT\\\, 2nd place 750 USDT\\\, 3rd place 500 USDT\\\, and Communi
+ ty Reach 250 USDT (plus up to 2\\\,250 USDT in separate host support and o
+ rganizer bonuses for optional local gatherings).)\\\; Credits (unknown): a
+ mount not stated (Not stated on the event page.) · Tags: agents\\\, video
+ -image\\\, dorahacks · Source: aihackathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/visionpsy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: VisionPsy Hackathon: Build Agents That See submiss
+ ions
+DTSTART:20270117T160000Z
+DTEND:20270117T170000Z
+UID:hack-aih-visionpsy-hackathon-2027-sub@hackathons-ics
+DESCRIPTION:Prize: $2\\\,750 — Total cash prizes: USD 2\\\,750 (2\\\,750
+  USDT in builder prizes (pegged 1:1 to USD per Tether Terms): 1st place 1
+ \\\,250 USDT\\\, 2nd place 750 USDT\\\, 3rd place 500 USDT\\\, and Communi
+ ty Reach 250 USDT (plus up to 2\\\,250 USDT in separate host support and o
+ rganizer bonuses for optional local gatherings).)\\\; Credits (unknown): a
+ mount not stated (Not stated on the event page.) · Tags: agents\\\, video
+ -image\\\, dorahacks · Source: aihackathon
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/visionpsy
 END:VEVENT
 END:VCALENDAR

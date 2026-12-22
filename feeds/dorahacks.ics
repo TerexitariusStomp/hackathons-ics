@@ -31,13 +31,4 @@ DESCRIPTION:Tags: web3 · Source: dorahacks
 LOCATION:Online
 URL:https://dorahacks.io/hackathon/bytex-trading-engine
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] VisionPsy Hackathon: Build Agents That See — build window
-DTSTART:20261218T095300Z
-DTEND:20270117T160000Z
-UID:hack-dorahacks-visionpsy-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/visionpsy
-END:VEVENT
 END:VCALENDAR
