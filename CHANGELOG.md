@@ -1,5 +1,88 @@
 ## 2026-12-22
 
+### Added (11)
+- unstop-unstop-1792152
+- unstop-unstop-1811349
+- unstop-unstop-1836681
+- unstop-unstop-1858769
+- unstop-unstop-1870719
+- unstop-unstop-1870928
+- unstop-unstop-1874967
+- unstop-unstop-1874969
+- unstop-unstop-1882093
+- unstop-unstop-1882172
+- unstop-unstop-1882204
+
+### Removed (9)
+- unstop-unstop-1830666
+- unstop-unstop-1845918
+- unstop-unstop-1846518
+- unstop-unstop-1852528
+- unstop-unstop-1853619
+- unstop-unstop-1854921
+- unstop-unstop-1866058
+- unstop-unstop-1874965
+- unstop-unstop-1880128
+
+### Rescheduled (50)
+- unstop-unstop-1855669
+- unstop-unstop-1871073
+- unstop-unstop-1857150
+- unstop-unstop-1868053
+- unstop-unstop-1874325
+- unstop-unstop-1876816
+- unstop-unstop-1880853
+- unstop-unstop-1868499
+- unstop-unstop-1876152
+- unstop-unstop-1881636
+- unstop-unstop-1873255
+- unstop-unstop-1865420
+- unstop-unstop-1878816
+- unstop-unstop-1869009
+- unstop-unstop-1877113
+- unstop-unstop-1858130
+- unstop-unstop-1879265
+- unstop-unstop-1874966
+- unstop-unstop-1870113
+- unstop-unstop-1862660
+- unstop-unstop-1874736
+- unstop-unstop-1845849
+- unstop-unstop-1878358
+- unstop-unstop-1874207
+- unstop-unstop-1760483
+- unstop-unstop-1874279
+- unstop-unstop-1875729
+- unstop-unstop-1868991
+- unstop-unstop-1851375
+- unstop-unstop-1866770
+- unstop-unstop-1870235
+- unstop-unstop-1881178
+- unstop-unstop-1870723
+- unstop-unstop-1786652
+- unstop-unstop-1872189
+- unstop-unstop-1867659
+- unstop-unstop-1878413
+- unstop-unstop-1867476
+- unstop-unstop-1868952
+- unstop-unstop-1869836
+- unstop-unstop-1881125
+- unstop-unstop-1879273
+- unstop-unstop-1844726
+- unstop-unstop-1870094
+- unstop-unstop-1868247
+- unstop-unstop-1866684
+- unstop-unstop-1874819
+- unstop-unstop-1858148
+- unstop-unstop-1874821
+- unstop-unstop-1868505
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-22
+
 ### Added (18)
 - aih-strela-challenge-2027
 - aih-visionpsy-hackathon-2027
