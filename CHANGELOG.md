@@ -1,5 +1,89 @@
 ## 2026-12-23
 
+### Added (10)
+- devfolio-devfolio-hacktu-8
+- devfolio-devfolio-skyvex
+- devnovate-devnovate-6b112c2e662a91d009d7ba65
+- unstop-unstop-1834806
+- unstop-unstop-1857225
+- unstop-unstop-1877958
+- unstop-unstop-1880095
+- unstop-unstop-1882095
+- unstop-unstop-1884677
+- unstop-unstop-1884813
+
+### Removed (11)
+- unstop-unstop-1827472
+- unstop-unstop-1827866
+- unstop-unstop-1828118
+- unstop-unstop-1839159
+- unstop-unstop-1841591
+- unstop-unstop-1844833
+- unstop-unstop-1853844
+- unstop-unstop-1854919
+- unstop-unstop-1868404
+- unstop-unstop-1874325
+- unstop-unstop-1882093
+
+### Rescheduled (50)
+- unstop-unstop-1857150
+- unstop-unstop-1882172
+- unstop-unstop-1883946
+- unstop-unstop-1881125
+- unstop-unstop-1878413
+- unstop-unstop-1880853
+- unstop-unstop-1861730
+- unstop-unstop-1882204
+- unstop-unstop-1881178
+- unstop-unstop-1878358
+- unstop-unstop-1883942
+- unstop-unstop-1874736
+- unstop-unstop-1883172
+- unstop-unstop-1878816
+- unstop-unstop-1870719
+- unstop-unstop-1865420
+- unstop-unstop-1879273
+- unstop-unstop-1862660
+- unstop-unstop-1881636
+- unstop-unstop-1876816
+- unstop-unstop-1874969
+- unstop-unstop-1870928
+- unstop-unstop-1877113
+- unstop-unstop-1879265
+- unstop-unstop-1874279
+- unstop-unstop-1871073
+- unstop-unstop-1874966
+- unstop-unstop-1874819
+- unstop-unstop-1873255
+- unstop-unstop-1874821
+- unstop-unstop-1866684
+- unstop-unstop-1869836
+- unstop-unstop-1883952
+- unstop-unstop-1874095
+- unstop-unstop-1858148
+- unstop-unstop-1870094
+- unstop-unstop-1883068
+- unstop-unstop-1851375
+- unstop-unstop-1874967
+- unstop-unstop-1868952
+- unstop-unstop-1874207
+- unstop-unstop-1876152
+- unstop-unstop-1871933
+- unstop-unstop-1872189
+- unstop-unstop-1870723
+- unstop-unstop-1760483
+- unstop-unstop-1786652
+- unstop-unstop-1814354
+- unstop-unstop-1883713
+- unstop-unstop-1875729
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-23
+
 ### Added (12)
 - unstop-unstop-1814354
 - unstop-unstop-1830666

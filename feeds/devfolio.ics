@@ -5,6 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
+SUMMARY:[NEW] SKYVEX'27 — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270110
+UID:hack-devfolio-devfolio-skyvex-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://skyvex.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] hack-mas — build window
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270101
@@ -138,6 +147,15 @@ UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://hacksprint-3.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] HackTU 8.0 — build window
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+UID:hack-devfolio-devfolio-hacktu-8-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hacktu-8.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Minefesto 2K27 — build window
