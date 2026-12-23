@@ -24,7 +24,7 @@ LOCATION:Microsoft Office Bangalore
 URL:https://devnovate.co/event/hack-with-bangalore-50
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Genisys — build window
+SUMMARY:Genisys — build window
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 UID:hack-devnovate-devnovate-6b223347b5b7166357829d73-window@hackathons-ic
@@ -34,7 +34,7 @@ LOCATION:VLTC\\\, MNIT JAIPUR
 URL:https://devnovate.co/event/genisys
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Genisys registration
+SUMMARY:DEADLINE: Genisys registration
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 UID:hack-devnovate-devnovate-6b223347b5b7166357829d73-reg@hackathons-ics
@@ -43,7 +43,7 @@ LOCATION:VLTC\\\, MNIT JAIPUR
 URL:https://devnovate.co/event/genisys
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Astronova — build window
+SUMMARY:Astronova — build window
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 UID:hack-devnovate-devnovate-6b216cacb5b7166357531137-window@hackathons-ic
@@ -53,7 +53,7 @@ LOCATION:NMAMIT\\\, Nitte\\\, Karkala\\\, Karnataka\\\, India – 574110.
 URL:https://devnovate.co/event/astronova
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Astronova registration
+SUMMARY:DEADLINE: Astronova registration
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 UID:hack-devnovate-devnovate-6b216cacb5b7166357531137-reg@hackathons-ics
@@ -62,7 +62,7 @@ LOCATION:NMAMIT\\\, Nitte\\\, Karkala\\\, Karnataka\\\, India – 574110.
 URL:https://devnovate.co/event/astronova
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] xyzT27 — build window
+SUMMARY:xyzT27 — build window
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 UID:hack-devnovate-devnovate-6b0c1fd2662a91d009bbb6f1-window@hackathons-ic
@@ -72,7 +72,7 @@ LOCATION:null
 URL:https://devnovate.co/event/vista-technova-2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: xyzT27 registration
+SUMMARY:DEADLINE: xyzT27 registration
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 UID:hack-devnovate-devnovate-6b0c1fd2662a91d009bbb6f1-reg@hackathons-ics

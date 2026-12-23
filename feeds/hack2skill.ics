@@ -95,7 +95,7 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/irys_hackathon
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] NEST 3.0 — build window
+SUMMARY:NEST 3.0 — build window
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270201
 UID:hack-hack2skill-h2s-6acdd86333dcbd6a9ae92b88-window@hackathons-ics
@@ -104,7 +104,7 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/nest3
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: NEST 3.0 registration
+SUMMARY:DEADLINE: NEST 3.0 registration
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 UID:hack-hack2skill-h2s-6acdd86333dcbd6a9ae92b88-reg@hackathons-ics
