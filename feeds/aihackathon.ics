@@ -163,28 +163,6 @@ URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-
  compilation
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Codegeist 2026 — build window
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261223
-UID:hack-aih-codegeist-2026-window@hackathons-ics
-DESCRIPTION:Prize: $120\\\,000 total pool across three tracks\\\, plus $1
- \\\,500 bonus awards. Per-track amounts not read on the organizer post. ·
-  Tags: agents\\\, devpost · Source: aihackathon
-LOCATION:Online
-URL:https://codegeist2026.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Codegeist 2026 submissions
-DTSTART:20261222T200000Z
-DTEND:20261222T210000Z
-UID:hack-aih-codegeist-2026-sub@hackathons-ics
-DESCRIPTION:Prize: $120\\\,000 total pool across three tracks\\\, plus $1
- \\\,500 bonus awards. Per-track amounts not read on the organizer post. ·
-  Tags: agents\\\, devpost · Source: aihackathon
-LOCATION:Online
-URL:https://codegeist2026.devpost.com/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ContextCon: Remember Everything — build window
 DTSTART:20261107T133000Z
 DTEND:20261107T143000Z

@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — devfolio
 BEGIN:VEVENT
-SUMMARY:[NEW] SKYVEX'27 — build window
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20270110
-UID:hack-devfolio-devfolio-skyvex-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://skyvex.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] hack-mas — build window
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270101

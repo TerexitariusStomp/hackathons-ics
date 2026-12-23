@@ -123,25 +123,6 @@ URL:https://devnovate.co/event/hackwithchennai-10-hackwithindia-x-microsof
  t-2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NeuraMorphix HackForge 2.0 — build window
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270215
-UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Chennai
-URL:https://devnovate.co/event/neuramorphix-hackforge-20
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: NeuraMorphix HackForge 2.0 registration
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Chennai
-URL:https://devnovate.co/event/neuramorphix-hackforge-20
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:XPLOITX 2.0 International Cybersecurity CTF 2027 — build window
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
