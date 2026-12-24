@@ -32,6 +32,15 @@ LOCATION:TBA
 URL:https://startup-sengal-2026.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Flat Hack — build window
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+UID:hack-devfolio-devfolio-flat-hack-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://flat-hack.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Winter of Code 6.0 — build window
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270120
@@ -147,15 +156,6 @@ UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://hacksprint-3.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] HackTU 8.0 — build window
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
-UID:hack-devfolio-devfolio-hacktu-8-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hacktu-8.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Minefesto 2K27 — build window
