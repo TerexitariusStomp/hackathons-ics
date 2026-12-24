@@ -81,25 +81,6 @@ LOCATION:null
 URL:https://devnovate.co/event/vista-technova-2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DotSlash 10.0 — build window
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270201
-UID:hack-devnovate-devnovate-6a61093bf04edb6113ce8e7e-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:SVNIT Campus\\\, SVNIT Surat
-URL:https://devnovate.co/event/dotslash-100
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: DotSlash 10.0 registration
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-UID:hack-devnovate-devnovate-6a61093bf04edb6113ce8e7e-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:SVNIT Campus\\\, SVNIT Surat
-URL:https://devnovate.co/event/dotslash-100
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] HackDrive Chennai 1.0 — build window
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207

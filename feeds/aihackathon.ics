@@ -429,7 +429,7 @@ URL:https://www.kaggle.com/competitions/fortify-dojo-army-strategy-challen
  ge
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] PetFinder.my - AI Fur Good — build window
+SUMMARY:PetFinder.my - AI Fur Good — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270301
 UID:hack-aih-petfinder-ai-fur-good-2027-window@hackathons-ics
@@ -443,7 +443,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/petfinder-ai-fur-good
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: PetFinder.my - AI Fur Good submissions
+SUMMARY:DEADLINE: PetFinder.my - AI Fur Good submissions
 DTSTART:20270228T235959Z
 DTEND:20270301T005959Z
 UID:hack-aih-petfinder-ai-fur-good-2027-sub@hackathons-ics
