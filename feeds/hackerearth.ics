@@ -14,7 +14,7 @@ LOCATION:Online
 URL:https://www.hackerearth.com/challenges/hackathon/forge-2027/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Developer Specialist (Front-End) — build window
+SUMMARY:Developer Specialist (Front-End) — build window
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270101
 UID:hack-hackerearth-he-google-operations-center-codequest-front-end-devel
@@ -25,8 +25,8 @@ URL:https://www.hackerearth.com/challenges/hackathon/google-operations-cen
  ter-codequest-front-end-developer-specialist/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Full Stack Developer Specialist – Applied AI and Engineeri
- ng — build window
+SUMMARY:Full Stack Developer Specialist – Applied AI and Engineering —
+  build window
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270101
 UID:hack-hackerearth-he-google-operations-center-codequest-full-stack-deve
