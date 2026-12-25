@@ -1,5 +1,94 @@
 ## 2026-12-25
 
+### Added (15)
+- unstop-unstop-1817243
+- unstop-unstop-1834806
+- unstop-unstop-1836653
+- unstop-unstop-1836681
+- unstop-unstop-1837310
+- unstop-unstop-1850696
+- unstop-unstop-1861730
+- unstop-unstop-1879955
+- unstop-unstop-1881048
+- unstop-unstop-1882169
+- unstop-unstop-1888216
+- unstop-unstop-1888781
+- unstop-unstop-1889657
+- unstop-unstop-1889873
+- unstop-unstop-1889876
+
+### Removed (15)
+- devpost-devpost-31972
+- hack2skill-h2s-6b16b5bfd8cf5756cebba777
+- unstop-unstop-1786652
+- unstop-unstop-1843390
+- unstop-unstop-1844916
+- unstop-unstop-1850647
+- unstop-unstop-1854921
+- unstop-unstop-1859609
+- unstop-unstop-1860594
+- unstop-unstop-1865683
+- unstop-unstop-1867330
+- unstop-unstop-1873255
+- unstop-unstop-1875729
+- unstop-unstop-1878413
+- unstop-unstop-1885153
+
+### Rescheduled (46)
+- unstop-unstop-1884813
+- unstop-unstop-1876152
+- unstop-unstop-1883353
+- unstop-unstop-1878816
+- unstop-unstop-1879273
+- unstop-unstop-1866684
+- unstop-unstop-1880095
+- unstop-unstop-1814354
+- unstop-unstop-1882204
+- unstop-unstop-1869009
+- unstop-unstop-1876816
+- unstop-unstop-1865420
+- unstop-unstop-1874525
+- unstop-unstop-1857225
+- unstop-unstop-1877958
+- unstop-unstop-1886554
+- unstop-unstop-1887116
+- unstop-unstop-1882172
+- unstop-unstop-1883952
+- unstop-unstop-1881178
+- unstop-unstop-1883713
+- unstop-unstop-1884677
+- unstop-unstop-1888814
+- unstop-unstop-1886805
+- unstop-unstop-1887398
+- unstop-unstop-1888850
+- unstop-unstop-1868991
+- unstop-unstop-1881125
+- unstop-unstop-1880853
+- unstop-unstop-1879265
+- unstop-unstop-1878358
+- unstop-unstop-1883172
+- unstop-unstop-1888478
+- unstop-unstop-1883068
+- unstop-unstop-1888373
+- unstop-unstop-1884563
+- unstop-unstop-1872189
+- unstop-unstop-1874207
+- unstop-unstop-1858148
+- unstop-unstop-1881636
+- unstop-unstop-1874095
+- unstop-unstop-1883946
+- unstop-unstop-1851454
+- unstop-unstop-1883942
+- unstop-unstop-1882198
+- unstop-unstop-1882095
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-25
+
 ### Added (23)
 - aih-ai-social-science-prediction-league-317-2028
 - devfolio-devfolio-convergence2027
