@@ -398,6 +398,30 @@ LOCATION:Online
 URL:https://zyrelyx-global-ai-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] AI & Social Science Prediction League — build window
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20280129
+UID:hack-aih-ai-social-science-prediction-league-317-2028-window@hackathon
+ s-ics
+DESCRIPTION:Prize: $500\\\,000 — Total cash prizes: USD 500\\\,000 · Ta
+ gs: open\\\, drivendata · Source: aihackathon
+LOCATION:Online
+URL:https://www.drivendata.org/competitions/317/ai-social-science-predicti
+ on-league/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: AI & Social Science Prediction League submissions
+DTSTART:20280128T235900Z
+DTEND:20280129T005900Z
+UID:hack-aih-ai-social-science-prediction-league-317-2028-sub@hackathons-i
+ cs
+DESCRIPTION:Prize: $500\\\,000 — Total cash prizes: USD 500\\\,000 · Ta
+ gs: open\\\, drivendata · Source: aihackathon
+LOCATION:Online
+URL:https://www.drivendata.org/competitions/317/ai-social-science-predicti
+ on-league/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Fortify.is AI Game Challenge — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270115

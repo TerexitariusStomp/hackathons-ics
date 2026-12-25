@@ -1,5 +1,13 @@
 {
  "events": {
+  "aih-ai-social-science-prediction-league-317-2028": {
+   "end": "2028-01-28T23:59:00+00:00",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "aihackathon",
+   "start": "2026-12-15",
+   "title": "AI & Social Science Prediction League"
+  },
   "aih-build-with-ai-pico-space-program-31886-2027": {
    "end": "2027-02-01T23:59:59+00:00",
    "first_seen": "2026-12-14",
@@ -208,6 +216,166 @@
    "start": "2026-12-01",
    "title": "Decentralize AI Hackathon \u2014 Round 2"
   },
+  "devfolio-devfolio-convergence2027": {
+   "end": "2027-02-06",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-02-05",
+   "title": "Convergence-1.0"
+  },
+  "devfolio-devfolio-devnexus-3": {
+   "end": "2027-01-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-24",
+   "title": "DevNexus Vidisha"
+  },
+  "devfolio-devfolio-doubleslash5": {
+   "end": "2027-02-28",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-02-27",
+   "title": "doubleSlash 5.0"
+  },
+  "devfolio-devfolio-electrothon-9": {
+   "end": "2027-03-07",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-03-05",
+   "title": "Electrothon 9.0"
+  },
+  "devfolio-devfolio-flat-hack": {
+   "end": "2027-01-10",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-09",
+   "title": "Flat Hack"
+  },
+  "devfolio-devfolio-goa-buildathon": {
+   "end": "2027-01-17",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-16",
+   "title": "GOA BUILDATHON 27"
+  },
+  "devfolio-devfolio-hack-1736": {
+   "end": "2027-01-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-22",
+   "title": "HACK 6.0"
+  },
+  "devfolio-devfolio-hack-mas": {
+   "end": "2026-12-31",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2026-12-30",
+   "title": "hack-mas"
+  },
+  "devfolio-devfolio-hack-nexus": {
+   "end": "2027-01-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-24",
+   "title": "Hack Nexus 2027"
+  },
+  "devfolio-devfolio-hack-with-gdg-s4": {
+   "end": "2027-01-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-22",
+   "title": "HACK WITH GDG S4"
+  },
+  "devfolio-devfolio-hacksprint-3": {
+   "end": "2027-02-06",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-02-05",
+   "title": "Hacksprint 3.0"
+  },
+  "devfolio-devfolio-haxfinity": {
+   "end": "2027-02-05",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-02-04",
+   "title": "haxfinity"
+  },
+  "devfolio-devfolio-innerve-11": {
+   "end": "2027-01-30",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-29",
+   "title": "Innerve 11.0"
+  },
+  "devfolio-devfolio-makeathon-9": {
+   "end": "2027-01-31",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-30",
+   "title": "Makeathon 9.0"
+  },
+  "devfolio-devfolio-minefesto2k27": {
+   "end": "2027-02-14",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-02-13",
+   "title": "Minefesto 2K27"
+  },
+  "devfolio-devfolio-peakhacks-2027": {
+   "end": "2027-01-17",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-16",
+   "title": "PeakHacks 2027"
+  },
+  "devfolio-devfolio-skyvex": {
+   "end": "2027-01-09",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2026-12-15",
+   "title": "SKYVEX'27"
+  },
+  "devfolio-devfolio-startup-sengal-2026": {
+   "end": "2027-01-07",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-06",
+   "title": "Startup Sengal 2027"
+  },
+  "devfolio-devfolio-techacks05": {
+   "end": "2027-01-16",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-15",
+   "title": "Techacks 5.0"
+  },
+  "devfolio-devfolio-woc6": {
+   "end": "2027-01-19",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "devfolio",
+   "start": "2027-01-09",
+   "title": "Winter of Code 6.0"
+  },
   "devnovate-devnovate-6a61093bf04edb6113ce8e7e": {
    "end": "2027-01-31",
    "first_seen": "2026-12-24",
@@ -215,14 +383,6 @@
    "source": "devnovate",
    "start": "2027-01-29",
    "title": "DotSlash 10.0"
-  },
-  "devnovate-devnovate-6b0807469aa56fddab5721d1": {
-   "end": "2027-02-06",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "source": "devnovate",
-   "start": "2027-02-05",
-   "title": "Hacksprint 3.O"
   },
   "devnovate-devnovate-6b0a64d89aa56fddab808e1d": {
    "end": "2027-02-19",
@@ -681,7 +841,7 @@
    "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club"
   },
   "unstop-unstop-1814354": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -768,13 +928,21 @@
    "start": null,
    "title": "ORIGINATE 2.0"
   },
-  "unstop-unstop-1839159": {
-   "end": "2027-01-24",
+  "unstop-unstop-1838869": {
+   "end": "2027-01-06",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "source": "unstop",
    "start": null,
-   "title": "SKYVEX'27"
+   "title": "Clone Hackathon"
+  },
+  "unstop-unstop-1839104": {
+   "end": "2027-02-10",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "source": "unstop",
+   "start": null,
+   "title": "Aurelion 2.0 International AI Innovation Camp and Hackathon"
   },
   "unstop-unstop-1839499": {
    "end": "2027-01-03",
@@ -806,15 +974,7 @@
    "last_seen": "2026-12-25",
    "source": "unstop",
    "start": null,
-   "title": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation \u2013 Build and Measure AI Agents"
-  },
-  "unstop-unstop-1841253": {
-   "end": "2027-02-01",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "Winter of Code Social 2026"
+   "title": "OfEd Agent Engineering Hackathon 2027: Find a Real Problem, Build an AI Agent, Prove It Works"
   },
   "unstop-unstop-1841367": {
    "end": "2027-01-02",
@@ -823,14 +983,6 @@
    "source": "unstop",
    "start": null,
    "title": "Operation Blackout: Doomsday Protocol CTF"
-  },
-  "unstop-unstop-1841591": {
-   "end": "2026-12-31",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "EchoVerse 2026"
   },
   "unstop-unstop-1842005": {
    "end": "2027-01-10",
@@ -1065,7 +1217,7 @@
    "title": "HACKMoR 2027"
   },
   "unstop-unstop-1851454": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1193,20 +1345,12 @@
    "title": "TechNova 2027"
   },
   "unstop-unstop-1857225": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
    "start": "2027-01-18",
    "title": "UEC BuildFest Hackathon 2027"
-  },
-  "unstop-unstop-1857389": {
-   "end": "2027-01-24",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "Hack Devengers 3.0"
   },
   "unstop-unstop-1858130": {
    "end": "2027-01-28",
@@ -1217,7 +1361,7 @@
    "title": "Cloudathon "
   },
   "unstop-unstop-1858148": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1271,14 +1415,6 @@
    "source": "unstop",
    "start": null,
    "title": "Open Source Code Camp 2.0 \u2013 Open-Source Coding Competition"
-  },
-  "unstop-unstop-1861730": {
-   "end": "2027-01-10",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "Innov-AI-thon"
   },
   "unstop-unstop-1862660": {
    "end": "2026-12-29",
@@ -1361,7 +1497,7 @@
    "title": "Showdownn"
   },
   "unstop-unstop-1865420": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1384,16 +1520,8 @@
    "start": null,
    "title": "HackOverflow 5.0"
   },
-  "unstop-unstop-1866438": {
-   "end": "2026-12-30",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "The CodeSolstice "
-  },
   "unstop-unstop-1866684": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1456,14 +1584,6 @@
    "start": null,
    "title": "Ai Agent Sprint Hackathon"
   },
-  "unstop-unstop-1867659": {
-   "end": "2027-02-27",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "HACK KRMU 6.0"
-  },
   "unstop-unstop-1868053": {
    "end": "2026-12-27",
    "first_seen": "2026-12-16",
@@ -1513,7 +1633,7 @@
    "title": "Innovators Hub Hackathon 2K27"
   },
   "unstop-unstop-1869009": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1593,7 +1713,7 @@
    "title": "HACKWARTS \u2013 The Wizarding Hackathon"
   },
   "unstop-unstop-1872189": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1601,7 +1721,7 @@
    "title": "CodeDreamer Hackathon"
   },
   "unstop-unstop-1873255": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1609,7 +1729,7 @@
    "title": "DotSlash 10.0 \u2013 Beyond the Binary"
   },
   "unstop-unstop-1874095": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1617,7 +1737,7 @@
    "title": "NIRMAAN Hackathon"
   },
   "unstop-unstop-1874207": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1633,7 +1753,7 @@
    "title": "HireXt DSA Dangal \u2014 24-Hour DSA Hackathon 2027"
   },
   "unstop-unstop-1874525": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1664,14 +1784,6 @@
    "start": null,
    "title": "Coderrr Hackathon 001 \u2014 \u20b930,000 Cash Prize Pool"
   },
-  "unstop-unstop-1874966": {
-   "end": "2027-01-25",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": null,
-   "title": "Hack&Chill 4.0"
-  },
   "unstop-unstop-1875729": {
    "end": "2027-01-23",
    "first_seen": "2026-12-20",
@@ -1681,7 +1793,7 @@
    "title": "Bharat AI Launchpad 2027 - National-level AI hackathon"
   },
   "unstop-unstop-1876152": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1689,7 +1801,7 @@
    "title": "DOOMVERSE Hackathon 2026"
   },
   "unstop-unstop-1876816": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1705,7 +1817,7 @@
    "title": "\u0906RAMBH"
   },
   "unstop-unstop-1877958": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1713,7 +1825,7 @@
    "title": "ZECKATHON | Mega-Hackathon 2027 \u2013 Win to Get Hired | \u20b930 Lakhs Worth of Stipends"
   },
   "unstop-unstop-1878358": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1721,7 +1833,7 @@
    "title": "KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge"
   },
   "unstop-unstop-1878413": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1729,7 +1841,7 @@
    "title": "Data Analytics Hackathon"
   },
   "unstop-unstop-1878816": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1737,7 +1849,7 @@
    "title": "Brand Rebrand 2026"
   },
   "unstop-unstop-1879265": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1745,7 +1857,7 @@
    "title": "INNERVE 11"
   },
   "unstop-unstop-1879273": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1753,7 +1865,7 @@
    "title": "OpenGrid 1.0"
   },
   "unstop-unstop-1880095": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1761,7 +1873,7 @@
    "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27"
   },
   "unstop-unstop-1880853": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1769,7 +1881,7 @@
    "title": "DREAMSPARK 2026 \u2013  Open Innovation Hackathon"
   },
   "unstop-unstop-1881125": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1777,7 +1889,7 @@
    "title": "UI/UX Showdown"
   },
   "unstop-unstop-1881178": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1785,7 +1897,7 @@
    "title": "XYRON FLAGFALL 2027"
   },
   "unstop-unstop-1881636": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1793,7 +1905,7 @@
    "title": "BuildAndBreak India National Hackathon"
   },
   "unstop-unstop-1882095": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1801,7 +1913,7 @@
    "title": "UNBound 1.0: 24-Hour Hackathon"
   },
   "unstop-unstop-1882172": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1809,7 +1921,7 @@
    "title": "Code Relay"
   },
   "unstop-unstop-1882198": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1817,7 +1929,7 @@
    "title": "Algo15 \u2013 24-Hour SDG Challenge (Software Edition)"
   },
   "unstop-unstop-1882204": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1825,7 +1937,7 @@
    "title": "VERTEX INNOVATE 2027"
   },
   "unstop-unstop-1883068": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1833,7 +1945,7 @@
    "title": "INVERTIX'27"
   },
   "unstop-unstop-1883172": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1841,7 +1953,7 @@
    "title": "DV Python Debugging Test "
   },
   "unstop-unstop-1883353": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1849,7 +1961,7 @@
    "title": "SOZO "
   },
   "unstop-unstop-1883713": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1857,7 +1969,7 @@
    "title": "DataQuest 2027"
   },
   "unstop-unstop-1883942": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1865,7 +1977,7 @@
    "title": "Coding Cascade"
   },
   "unstop-unstop-1883946": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1873,7 +1985,7 @@
    "title": "Alice, Bob, Go!"
   },
   "unstop-unstop-1883952": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1881,7 +1993,7 @@
    "title": "LNMHacks 9.0: CTF 4.O"
   },
   "unstop-unstop-1884563": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1889,7 +2001,7 @@
    "title": "Bit By Bit | Enyugma '27-IIIT Bhagalpur"
   },
   "unstop-unstop-1884677": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1897,7 +2009,7 @@
    "title": " Product Management Hackathon "
   },
   "unstop-unstop-1884813": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1905,7 +2017,7 @@
    "title": "QuantAI Hackathon "
   },
   "unstop-unstop-1885153": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1913,7 +2025,7 @@
    "title": "Ti Forge 2.0"
   },
   "unstop-unstop-1886554": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1921,7 +2033,7 @@
    "title": "Blinkpals AI Hackathon"
   },
   "unstop-unstop-1886805": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1929,7 +2041,7 @@
    "title": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027"
   },
   "unstop-unstop-1887116": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1937,23 +2049,15 @@
    "title": "CodeOrCope Hackathon"
   },
   "unstop-unstop-1887398": {
-   "end": "2027-01-10",
+   "end": "2027-01-08",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
    "start": "2027-01-18",
    "title": "VibeX 2.0 \u2013 Vibe Coding Hackathon| Google Developers Group On Campus"
   },
-  "unstop-unstop-1888216": {
-   "end": "2027-01-10",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "source": "unstop",
-   "start": "2027-01-18",
-   "title": "HACK-A-THON 7.0"
-  },
   "unstop-unstop-1888373": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1961,7 +2065,7 @@
    "title": "0xTi 2.0 "
   },
   "unstop-unstop-1888478": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1969,7 +2073,7 @@
    "title": "CHEM-HACK \u201927"
   },
   "unstop-unstop-1888814": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1977,7 +2081,7 @@
    "title": "CTF \u2013 Capture The Flag"
   },
   "unstop-unstop-1888850": {
-   "end": "2027-01-10",
+   "end": "2027-03-02",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
    "source": "unstop",
@@ -1987,11 +2091,11 @@
  },
  "health": {
   "aggregator_api": {
-   "count": 227,
+   "count": 245,
    "ok": true
   },
   "aihackathon": {
-   "count": 25,
+   "count": 26,
    "ok": true
   },
   "colosseum": {
