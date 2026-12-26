@@ -184,6 +184,25 @@ LOCATION:Virtual
 URL:https://devnovate.co/event/vgis-2027-6-hour-global-innovation-sprint
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] NavaSrushti'27 — build window
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+UID:hack-devnovate-devnovate-6b2fd41496ad7be40400efce-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:SNIST Campus\\\, Hyderabad
+URL:https://devnovate.co/event/navasrushti27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: NavaSrushti'27 registration
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+UID:hack-devnovate-devnovate-6b2fd41496ad7be40400efce-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:SNIST Campus\\\, Hyderabad
+URL:https://devnovate.co/event/navasrushti27
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HackVerse 1.0 2027 — build window
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417

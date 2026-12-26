@@ -14,13 +14,13 @@ LOCATION:Online
 URL:https://skyvex.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Texus 2027 — build window
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261228
-UID:hack-devfolio-devfolio-texus27-window@hackathons-ics
+SUMMARY:[NEW] UEC BuildFest Hackathon 2027 — build window
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270104
+UID:hack-devfolio-devfolio-uec-buildfest-window@hackathons-ics
 DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://texus27.devfolio.co
+LOCATION:Online
+URL:https://uec-buildfest.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] hack-mas — build window

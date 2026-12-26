@@ -1,5 +1,97 @@
 ## 2026-12-26
 
+### Added (15)
+- devfolio-devfolio-uec-buildfest
+- devnovate-devnovate-6b2fd41496ad7be40400efce
+- unstop-unstop-1843390
+- unstop-unstop-1854921
+- unstop-unstop-1878413
+- unstop-unstop-1879484
+- unstop-unstop-1881640
+- unstop-unstop-1882531
+- unstop-unstop-1885153
+- unstop-unstop-1887611
+- unstop-unstop-1891302
+- unstop-unstop-1892385
+- unstop-unstop-1892665
+- unstop-unstop-1892667
+- unstop-unstop-1892683
+
+### Removed (17)
+- devfolio-devfolio-texus27
+- unstop-unstop-1836681
+- unstop-unstop-1837310
+- unstop-unstop-1838869
+- unstop-unstop-1839104
+- unstop-unstop-1839499
+- unstop-unstop-1843198
+- unstop-unstop-1844897
+- unstop-unstop-1848793
+- unstop-unstop-1857225
+- unstop-unstop-1879265
+- unstop-unstop-1879955
+- unstop-unstop-1880853
+- unstop-unstop-1881048
+- unstop-unstop-1888216
+- unstop-unstop-1888814
+- unstop-unstop-1889876
+
+### Rescheduled (47)
+- unstop-unstop-1814354
+- unstop-unstop-1886805
+- unstop-unstop-1878358
+- unstop-unstop-1882198
+- unstop-unstop-1882095
+- unstop-unstop-1886554
+- unstop-unstop-1884813
+- unstop-unstop-1888781
+- unstop-unstop-1881636
+- unstop-unstop-1882204
+- unstop-unstop-1883946
+- unstop-unstop-1866812
+- unstop-unstop-1877958
+- unstop-unstop-1889920
+- unstop-unstop-1801235
+- unstop-unstop-1883952
+- unstop-unstop-1884677
+- unstop-unstop-1884563
+- unstop-unstop-1870235
+- unstop-unstop-1892403
+- unstop-unstop-1888373
+- unstop-unstop-1874207
+- unstop-unstop-1869009
+- unstop-unstop-1883068
+- unstop-unstop-1883713
+- unstop-unstop-1891199
+- unstop-unstop-1872189
+- unstop-unstop-1888850
+- unstop-unstop-1881178
+- unstop-unstop-1786652
+- unstop-unstop-1887398
+- unstop-unstop-1888478
+- unstop-unstop-1878816
+- unstop-unstop-1889657
+- unstop-unstop-1851454
+- unstop-unstop-1887116
+- unstop-unstop-1889873
+- unstop-unstop-1876816
+- unstop-unstop-1874525
+- unstop-unstop-1883942
+- unstop-unstop-1883172
+- unstop-unstop-1882169
+- unstop-unstop-1879273
+- unstop-unstop-1882172
+- unstop-unstop-1883353
+- unstop-unstop-1881125
+- unstop-unstop-1880095
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-26
+
 ### Added (6)
 - devfolio-devfolio-minefesto2k27
 - devfolio-devfolio-texus27
