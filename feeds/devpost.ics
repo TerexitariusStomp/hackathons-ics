@@ -24,7 +24,7 @@ LOCATION:Online
 URL:https://cloud9.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Cosmo Hacks 2026 — build window
+SUMMARY:Cosmo Hacks 2026 — build window
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270119
 UID:hack-devpost-devpost-30455-window@hackathons-ics

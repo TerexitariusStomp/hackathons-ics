@@ -23,6 +23,16 @@ LOCATION:Online
 URL:https://hack-mas.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Incursion of Coders -Hackathon (8 Hour) — build window
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+UID:hack-devfolio-devfolio-incursion-of-coders-hackathon-hour-window@hacka
+ thons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://incursion-of-coders-hackathon-hour.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Startup Sengal 2027 — build window
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270108
@@ -156,15 +166,6 @@ UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://hacksprint-3.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Minefesto 2K27 — build window
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
-UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://minefesto2k27.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] doubleSlash 5.0 — build window

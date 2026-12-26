@@ -41,6 +41,24 @@ LOCATION:TBA
 URL:https://vision.hack2skill.com/event/hacknovate8
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] A&T Ownlython 2027 — build window
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270223
+UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-window@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/atownlython2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: A&T Ownlython 2027 registration
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+UID:hack-hack2skill-h2s-6b16b5bfd8cf5756cebba777-reg@hackathons-ics
+DESCRIPTION:Source: hack2skill
+LOCATION:Online
+URL:https://vision.hack2skill.com/event/atownlython2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Agentic Architect Accelerator India — build window
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270201
