@@ -24,6 +24,15 @@ LOCATION:Online
 URL:https://cloud9.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Syntax Hacks 2026 — build window
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270118
+UID:hack-devpost-devpost-32103-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://syntax-hacks-2026.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cosmo Hacks 2026 — build window
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270119

@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — dorahacks
 BEGIN:VEVENT
-SUMMARY:Cortensor Hackathon #5 — build window
-DTSTART:20261016T070000Z
-DTEND:20261219T075900Z
-UID:hack-dorahacks-2418-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/2418
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Stellar Hacks: Full Orbit — build window
 DTSTART:20261210T160000Z
 DTEND:20261229T200000Z
@@ -30,5 +21,14 @@ UID:hack-dorahacks-bytex-trading-engine-window@hackathons-ics
 DESCRIPTION:Tags: web3 · Source: dorahacks
 LOCATION:Online
 URL:https://dorahacks.io/hackathon/bytex-trading-engine
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] LNMHacks 9.0 — build window
+DTSTART:20261216T103000Z
+DTEND:20270124T063000Z
+UID:hack-dorahacks-lnmhacks9-window@hackathons-ics
+DESCRIPTION:Tags: web3 · Source: dorahacks
+LOCATION:Online
+URL:https://dorahacks.io/hackathon/lnmhacks9
 END:VEVENT
 END:VCALENDAR
