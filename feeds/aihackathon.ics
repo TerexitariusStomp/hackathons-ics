@@ -430,7 +430,7 @@ URL:https://www.drivendata.org/competitions/317/ai-social-science-predicti
  on-league/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Fortify.is AI Game Challenge — build window
+SUMMARY:Fortify.is AI Game Challenge — build window
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270115
 UID:hack-aih-fortify-dojo-army-strategy-challenge-2027-window@hackathons-i
@@ -446,7 +446,7 @@ URL:https://www.kaggle.com/competitions/fortify-dojo-army-strategy-challen
  ge
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Fortify.is AI Game Challenge submissions
+SUMMARY:DEADLINE: Fortify.is AI Game Challenge submissions
 DTSTART:20270114T170000Z
 DTEND:20270114T180000Z
 UID:hack-aih-fortify-dojo-army-strategy-challenge-2027-sub@hackathons-ics
@@ -489,8 +489,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/petfinder-ai-fur-good
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Novartis - Breast Cancer Progression Prediction — build wi
- ndow
+SUMMARY:Novartis - Breast Cancer Progression Prediction — build window
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270319
 UID:hack-aih-novartis-breastcancer-2027-window@hackathons-ics
@@ -502,8 +501,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/novartis-breastcancer
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Novartis - Breast Cancer Progression Prediction re
- gistration
+SUMMARY:DEADLINE: Novartis - Breast Cancer Progression Prediction registra
+ tion
 DTSTART:20270311T235900Z
 DTEND:20270312T005900Z
 UID:hack-aih-novartis-breastcancer-2027-reg@hackathons-ics
@@ -515,8 +514,8 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/novartis-breastcancer
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Novartis - Breast Cancer Progression Prediction su
- bmissions
+SUMMARY:DEADLINE: Novartis - Breast Cancer Progression Prediction submissi
+ ons
 DTSTART:20270318T235900Z
 DTEND:20270319T005900Z
 UID:hack-aih-novartis-breastcancer-2027-sub@hackathons-ics
@@ -528,7 +527,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/novartis-breastcancer
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Nebius AI Builder Hackathon — build window
+SUMMARY:Nebius AI Builder Hackathon — build window
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270312
 UID:hack-aih-nebius-ai-builder-hackathon-32197-2027-window@hackathons-ics
@@ -538,7 +537,7 @@ LOCATION:Online
 URL:https://nebiusaibuilderhackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Nebius AI Builder Hackathon submissions
+SUMMARY:DEADLINE: Nebius AI Builder Hackathon submissions
 DTSTART:20270311T235959Z
 DTEND:20270312T005959Z
 UID:hack-aih-nebius-ai-builder-hackathon-32197-2027-sub@hackathons-ics

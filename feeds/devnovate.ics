@@ -100,7 +100,7 @@ LOCATION:SVNIT Campus\\\, SVNIT Surat
 URL:https://devnovate.co/event/dotslash-100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] HackDrive Chennai 1.0 — build window
+SUMMARY:HackDrive Chennai 1.0 — build window
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 UID:hack-devnovate-devnovate-6b276baeb5b716635760d27f-window@hackathons-ic
@@ -112,7 +112,7 @@ URL:https://devnovate.co/event/hackwithchennai-10-hackwithindia-x-microsof
  t-2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: HackDrive Chennai 1.0 registration
+SUMMARY:DEADLINE: HackDrive Chennai 1.0 registration
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 UID:hack-devnovate-devnovate-6b276baeb5b716635760d27f-reg@hackathons-ics
