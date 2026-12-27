@@ -1,5 +1,91 @@
 ## 2026-12-27
 
+### Added (16)
+- devfolio-devfolio-devnexus-3
+- unstop-unstop-1831381
+- unstop-unstop-1843198
+- unstop-unstop-1844897
+- unstop-unstop-1875904
+- unstop-unstop-1877961
+- unstop-unstop-1877977
+- unstop-unstop-1879955
+- unstop-unstop-1881319
+- unstop-unstop-1881869
+- unstop-unstop-1883949
+- unstop-unstop-1890458
+- unstop-unstop-1892385
+- unstop-unstop-1893905
+- unstop-unstop-1894842
+- unstop-unstop-1895289
+
+### Removed (12)
+- devfolio-devfolio-minefesto2k27
+- unstop-unstop-1759192
+- unstop-unstop-1794479
+- unstop-unstop-1825823
+- unstop-unstop-1831389
+- unstop-unstop-1832285
+- unstop-unstop-1839990
+- unstop-unstop-1840412
+- unstop-unstop-1867352
+- unstop-unstop-1878413
+- unstop-unstop-1883172
+- unstop-unstop-1883952
+
+### Rescheduled (45)
+- unstop-unstop-1872189
+- unstop-unstop-1884813
+- unstop-unstop-1869009
+- unstop-unstop-1887611
+- unstop-unstop-1892403
+- unstop-unstop-1888478
+- unstop-unstop-1878358
+- unstop-unstop-1888850
+- unstop-unstop-1883713
+- unstop-unstop-1886805
+- unstop-unstop-1886554
+- unstop-unstop-1889920
+- unstop-unstop-1892667
+- unstop-unstop-1887116
+- unstop-unstop-1885153
+- unstop-unstop-1874525
+- unstop-unstop-1881640
+- unstop-unstop-1881178
+- unstop-unstop-1888373
+- unstop-unstop-1879484
+- unstop-unstop-1884563
+- unstop-unstop-1883353
+- unstop-unstop-1883068
+- unstop-unstop-1884677
+- unstop-unstop-1882169
+- unstop-unstop-1889873
+- unstop-unstop-1892665
+- unstop-unstop-1881636
+- unstop-unstop-1851454
+- unstop-unstop-1877958
+- unstop-unstop-1882172
+- unstop-unstop-1891302
+- unstop-unstop-1880095
+- unstop-unstop-1877443
+- unstop-unstop-1891199
+- unstop-unstop-1882531
+- unstop-unstop-1883946
+- unstop-unstop-1892683
+- unstop-unstop-1888781
+- unstop-unstop-1882095
+- unstop-unstop-1887398
+- unstop-unstop-1889657
+- unstop-unstop-1882198
+- unstop-unstop-1883942
+- unstop-unstop-1882204
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-27
+
 ### Added (2)
 - devpost-devpost-30740
 - unstop-unstop-1877443
