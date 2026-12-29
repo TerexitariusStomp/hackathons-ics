@@ -23,15 +23,6 @@ LOCATION:Online
 URL:https://uec-buildfest.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hacksprint 3.0 — build window
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261230
-UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hacksprint-3.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] hack-mas — build window
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270101
@@ -168,9 +159,18 @@ LOCATION:TBA
 URL:https://haxfinity.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Hacksprint 3.0 — build window
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hacksprint-3.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Minefesto 2K27 — build window
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270215
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
 UID:hack-devfolio-devfolio-minefesto2k27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
