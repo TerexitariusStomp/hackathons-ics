@@ -171,15 +171,6 @@ DESCRIPTION:Prize: ~$85\\\,000 · Tags: ai-agents\\\, crypto · Source: ma
 LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MERGE Agent Pay Hackathon — build window
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261130
-UID:hack-merge-agent-pay-hackathon-window@hackathons-ics
-DESCRIPTION:Prize: €25\\\,000+ · Tags: ai-agents\\\, agent-payments\\\,
-  irl · Source: manual
-LOCATION:Madrid\\\, Spain
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Decentralize AI Hackathon — Round 2 — build window
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270401

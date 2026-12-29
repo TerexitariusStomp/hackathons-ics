@@ -378,7 +378,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Zyrelyx Global AI Hackathon — build window
+SUMMARY:Zyrelyx Global AI Hackathon — build window
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 UID:hack-aih-zyrelyx-global-ai-hackathon-32231-2026-window@hackathons-ics
@@ -388,7 +388,7 @@ LOCATION:Online
 URL:https://zyrelyx-global-ai-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Zyrelyx Global AI Hackathon submissions
+SUMMARY:DEADLINE: Zyrelyx Global AI Hackathon submissions
 DTSTART:20261231T151500Z
 DTEND:20261231T161500Z
 UID:hack-aih-zyrelyx-global-ai-hackathon-32231-2026-sub@hackathons-ics
@@ -547,7 +547,7 @@ LOCATION:Online
 URL:https://nebiusaibuilderhackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Strela Challenge — build window
+SUMMARY:Strela Challenge — build window
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270401
 UID:hack-aih-strela-challenge-2027-window@hackathons-ics
@@ -559,7 +559,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/strela-challenge
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Strela Challenge submissions
+SUMMARY:DEADLINE: Strela Challenge submissions
 DTSTART:20270331T235900Z
 DTEND:20270401T005900Z
 UID:hack-aih-strela-challenge-2027-sub@hackathons-ics
@@ -571,7 +571,7 @@ LOCATION:Online
 URL:https://www.kaggle.com/competitions/strela-challenge
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] VisionPsy Hackathon: Build Agents That See — build window
+SUMMARY:VisionPsy Hackathon: Build Agents That See — build window
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270118
 UID:hack-aih-visionpsy-hackathon-2027-window@hackathons-ics
@@ -586,8 +586,7 @@ LOCATION:Online
 URL:https://dorahacks.io/hackathon/visionpsy
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: VisionPsy Hackathon: Build Agents That See submiss
- ions
+SUMMARY:DEADLINE: VisionPsy Hackathon: Build Agents That See submissions
 DTSTART:20270117T160000Z
 DTEND:20270117T170000Z
 UID:hack-aih-visionpsy-hackathon-2027-sub@hackathons-ics

@@ -23,6 +23,15 @@ LOCATION:Online
 URL:https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Respawn Hackathon — build window
+DTSTART:20270122T160000Z
+DTEND:20270125T160000Z
+UID:hack-lablab-respawn-hackathon-window@hackathons-ics
+DESCRIPTION:Tags: ai · Source: lablab
+LOCATION:Online
+URL:https://lablab.build/ai-hackathons/respawn-hackathon
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TechEx Global London Hackathon 2027 — build window
 DTSTART:20270126T150000Z
 DTEND:20270204T150000Z
@@ -30,5 +39,14 @@ UID:hack-lablab-techex-global-london-hackathon-window@hackathons-ics
 DESCRIPTION:Tags: ai · Source: lablab
 LOCATION:Online
 URL:https://lablab.build/ai-hackathons/techex-global-london-hackathon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] AI Agents & Copilots Hackathon — build window
+DTSTART:20270212T160000Z
+DTEND:20270215T160000Z
+UID:hack-lablab-ai-agents-copilots-hackathon-window@hackathons-ics
+DESCRIPTION:Tags: ai · Source: lablab
+LOCATION:Online
+URL:https://lablab.build/ai-hackathons/ai-agents-copilots-hackathon
 END:VEVENT
 END:VCALENDAR
