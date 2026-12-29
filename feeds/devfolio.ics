@@ -16,7 +16,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] UEC BuildFest Hackathon 2027 — build window
 DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270116
 UID:hack-devfolio-devfolio-uec-buildfest-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:Online
@@ -150,22 +150,13 @@ LOCATION:TBA
 URL:https://makeathon-9.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] haxfinity — build window
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-UID:hack-devfolio-devfolio-haxfinity-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://haxfinity.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Hacksprint 3.0 — build window
+SUMMARY:[NEW] Convergence-1.0 — build window
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
-UID:hack-devfolio-devfolio-hacksprint-3-window@hackathons-ics
+UID:hack-devfolio-devfolio-convergence2027-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
-URL:https://hacksprint-3.devfolio.co
+URL:https://convergence2027.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Minefesto 2K27 — build window
@@ -184,5 +175,14 @@ UID:hack-devfolio-devfolio-doubleslash5-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://doubleslash5.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Electrothon 9.0 — build window
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+UID:hack-devfolio-devfolio-electrothon-9-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://electrothon-9.devfolio.co
 END:VEVENT
 END:VCALENDAR
