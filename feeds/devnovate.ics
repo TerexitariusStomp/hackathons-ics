@@ -83,29 +83,6 @@ LOCATION:null
 URL:https://devnovate.co/event/vista-technova-2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Cyberfest 2027 - 24 Hour National Level Cybersecurity Concla
- ve — build window
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270131
-UID:hack-devnovate-devnovate-6b3494b696ad7be404c3911f-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:Chaitanya Bharathi Institute of Technology
-URL:https://devnovate.co/event/cyberfest-2027-24-hour-national-level-cyber
- security-conclave
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: Cyberfest 2027 - 24 Hour National Level Cybersecur
- ity Conclave registration
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-UID:hack-devnovate-devnovate-6b3494b696ad7be404c3911f-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:Chaitanya Bharathi Institute of Technology
-URL:https://devnovate.co/event/cyberfest-2027-24-hour-national-level-cyber
- security-conclave
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] DotSlash 10.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
