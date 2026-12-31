@@ -26,6 +26,44 @@ LOCATION: VP5J+J3W\\\, Jayendra Saraswathi Street\\\,\\\, Enathur\\\, Tami
 URL:https://devnovate.co/event/moneychest-hackathon-27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] Ai unlocked 2k27 — build window
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+UID:hack-devnovate-devnovate-6b35cb9196ad7be4045ce906-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Online 
+URL:https://devnovate.co/event/ai-unlocked-2k27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Ai unlocked 2k27 registration
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+UID:hack-devnovate-devnovate-6b35cb9196ad7be4045ce906-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Online 
+URL:https://devnovate.co/event/ai-unlocked-2k27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Hack With Bangalore 5.0 — build window
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+UID:hack-devnovate-devnovate-6b1835f3662a91d0097f6030-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Microsoft Office Bangalore
+URL:https://devnovate.co/event/hack-with-bangalore-50
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Hack With Bangalore 5.0 registration
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:hack-devnovate-devnovate-6b1835f3662a91d0097f6030-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Microsoft Office Bangalore
+URL:https://devnovate.co/event/hack-with-bangalore-50
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Genisys — build window
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
@@ -83,7 +121,30 @@ LOCATION:null
 URL:https://devnovate.co/event/vista-technova-2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DotSlash 10.0 — build window
+SUMMARY:[NEW] Cyberfest 2027 - 24 Hour National Level Cybersecurity Concla
+ ve — build window
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270131
+UID:hack-devnovate-devnovate-6b3494b696ad7be404c3911f-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Chaitanya Bharathi Institute of Technology
+URL:https://devnovate.co/event/cyberfest-2027-24-hour-national-level-cyber
+ security-conclave
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: Cyberfest 2027 - 24 Hour National Level Cybersecur
+ ity Conclave registration
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+UID:hack-devnovate-devnovate-6b3494b696ad7be404c3911f-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Chaitanya Bharathi Institute of Technology
+URL:https://devnovate.co/event/cyberfest-2027-24-hour-national-level-cyber
+ security-conclave
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DotSlash 10.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 UID:hack-devnovate-devnovate-6a61093bf04edb6113ce8e7e-window@hackathons-ic
@@ -93,7 +154,7 @@ LOCATION:SVNIT Campus\\\, SVNIT Surat
 URL:https://devnovate.co/event/dotslash-100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] DEADLINE: DotSlash 10.0 registration
+SUMMARY:DEADLINE: DotSlash 10.0 registration
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 UID:hack-devnovate-devnovate-6a61093bf04edb6113ce8e7e-reg@hackathons-ics
