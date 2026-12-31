@@ -5,24 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — hack2skill
 BEGIN:VEVENT
-SUMMARY:Build with AI: PromptWars — build window
-DTSTART;VALUE=DATE:20260215
-DTEND;VALUE=DATE:20270101
-UID:hack-hack2skill-h2s-6991a6b1f55c0f157226ed0b-window@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/promptwarsdelhincr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Build with AI: PromptWars registration
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-UID:hack-hack2skill-h2s-6991a6b1f55c0f157226ed0b-reg@hackathons-ics
-DESCRIPTION:Source: hack2skill
-LOCATION:TBA
-URL:https://vision.hack2skill.com/event/promptwarsdelhincr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HACKNOVATE 8.0 — build window
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270121
