@@ -41,4 +41,13 @@ DESCRIPTION:Source: devpost
 LOCATION:Online
 URL:https://cosmohacks.devpost.com/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Learn AR with SPECS — build window
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270126
+UID:hack-devpost-devpost-32423-window@hackathons-ics
+DESCRIPTION:Source: devpost
+LOCATION:Online
+URL:https://learn-specs.devpost.com/
+END:VEVENT
 END:VCALENDAR

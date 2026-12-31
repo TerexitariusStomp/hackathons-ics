@@ -1,5 +1,106 @@
 ## 2026-12-31
 
+### Added (18)
+- devfolio-devfolio-astrathon
+- devfolio-devfolio-curex-2k27
+- devfolio-devfolio-day-zero27
+- devfolio-devfolio-hack2027
+- devpost-devpost-32423
+- unstop-unstop-1730325
+- unstop-unstop-1801235
+- unstop-unstop-1842626
+- unstop-unstop-1847292
+- unstop-unstop-1847928
+- unstop-unstop-1849847
+- unstop-unstop-1857225
+- unstop-unstop-1868404
+- unstop-unstop-1880576
+- unstop-unstop-1896177
+- unstop-unstop-1899652
+- unstop-unstop-1905740
+- unstop-unstop-1905771
+
+### Removed (20)
+- devfolio-devfolio-goa-buildathon
+- devfolio-devfolio-hack-nexus
+- devfolio-devfolio-horizonfest2027
+- devfolio-devfolio-techacks05
+- devfolio-devfolio-uec-buildfest
+- devnovate-devnovate-6b112c2e662a91d009d7ba65
+- lablab-amd-lablab-ai-academy-challenge
+- unstop-unstop-1831381
+- unstop-unstop-1831390
+- unstop-unstop-1831393
+- unstop-unstop-1831394
+- unstop-unstop-1858769
+- unstop-unstop-1861730
+- unstop-unstop-1868505
+- unstop-unstop-1878816
+- unstop-unstop-1880095
+- unstop-unstop-1886805
+- unstop-unstop-1889920
+- unstop-unstop-1897608
+- unstop-unstop-1897756
+
+### Rescheduled (52)
+- unstop-unstop-1906840
+- unstop-unstop-1801661
+- unstop-unstop-1881319
+- hackerearth-he-google-operations-center-codequest-front-end-developer-specialist
+- unstop-unstop-1896163
+- unstop-unstop-1902420
+- unstop-unstop-1877961
+- unstop-unstop-1895289
+- unstop-unstop-1905076
+- unstop-unstop-1902457
+- unstop-unstop-1902670
+- hackerearth-he-google-operations-center-codequest-full-stack-developer-specialis
+- unstop-unstop-1842258
+- unstop-unstop-1882531
+- unstop-unstop-1903973
+- unstop-unstop-1897001
+- unstop-unstop-1890458
+- unstop-unstop-1906626
+- unstop-unstop-1899726
+- unstop-unstop-1907549
+- unstop-unstop-1879484
+- unstop-unstop-1881640
+- unstop-unstop-1905339
+- unstop-unstop-1901496
+- unstop-unstop-1901539
+- unstop-unstop-1877977
+- unstop-unstop-1882664
+- unstop-unstop-1877963
+- unstop-unstop-1899209
+- unstop-unstop-1902873
+- unstop-unstop-1894842
+- unstop-unstop-1875905
+- unstop-unstop-1899191
+- unstop-unstop-1888850
+- unstop-unstop-1903120
+- unstop-unstop-1898100
+- unstop-unstop-1899284
+- unstop-unstop-1877443
+- unstop-unstop-1893905
+- unstop-unstop-1906319
+- unstop-unstop-1862324
+- unstop-unstop-1888883
+- unstop-unstop-1883760
+- unstop-unstop-1906593
+- unstop-unstop-1891373
+- unstop-unstop-1877801
+- unstop-unstop-1881869
+- unstop-unstop-1892393
+- unstop-unstop-1901533
+- unstop-unstop-1876231
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
+## 2026-12-31
+
 ### Added (31)
 - devfolio-devfolio-convergence2027
 - devfolio-devfolio-devnexus-3

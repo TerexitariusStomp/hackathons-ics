@@ -14,24 +14,6 @@ LOCATION:Online
 URL:https://skyvex.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] UEC BuildFest Hackathon 2027 — build window
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20270116
-UID:hack-devfolio-devfolio-uec-buildfest-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://uec-buildfest.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] HorizonFest 2027 — build window
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270103
-UID:hack-devfolio-devfolio-horizonfest2027-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://horizonfest2027.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Incursion of Coders -Hackathon (8 Hour) — build window
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -58,24 +40,6 @@ UID:hack-devfolio-devfolio-woc6-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://woc6.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] Techacks 5.0 — build window
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270117
-UID:hack-devfolio-devfolio-techacks05-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://techacks05.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] GOA BUILDATHON 27 — build window
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270118
-UID:hack-devfolio-devfolio-goa-buildathon-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://goa-buildathon.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] PeakHacks 2027 — build window
@@ -105,15 +69,6 @@ LOCATION:TBA
 URL:https://devnexus-3.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] Hack Nexus 2027 — build window
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-UID:hack-devfolio-devfolio-hack-nexus-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:TBA
-URL:https://hack-nexus.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] HackJNU5.0 — build window
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
@@ -130,6 +85,15 @@ UID:hack-devfolio-devfolio-innerve-11-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://innerve-11.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Astrathon — build window
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+UID:hack-devfolio-devfolio-astrathon-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://astrathon.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NEW] Makeathon 9.0 — build window
@@ -159,6 +123,15 @@ LOCATION:TBA
 URL:https://hacktu-8.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] HACK2027 — build window
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+UID:hack-devfolio-devfolio-hack2027-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://hack2027.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Minefesto 2K27 — build window
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
@@ -184,5 +157,23 @@ UID:hack-devfolio-devfolio-electrothon-9-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://electrothon-9.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DAY ZERO 2027 — build window
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+UID:hack-devfolio-devfolio-day-zero27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://day-zero27.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] CUREX 2K27  National-Level Hackathon — build window
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+UID:hack-devfolio-devfolio-curex-2k27-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://curex-2k27.devfolio.co
 END:VEVENT
 END:VCALENDAR

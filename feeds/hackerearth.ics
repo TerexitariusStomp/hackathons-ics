@@ -16,7 +16,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Developer Specialist (Front-End) — build window
 DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270125
 UID:hack-hackerearth-he-google-operations-center-codequest-front-end-devel
  oper-specialist-window@hackathons-ics
 DESCRIPTION:Source: hackerearth
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Full Stack Developer Specialist – Applied AI and Engineering —
   build window
 DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270125
 UID:hack-hackerearth-he-google-operations-center-codequest-full-stack-deve
  loper-specialis-window@hackathons-ics
 DESCRIPTION:Source: hackerearth
