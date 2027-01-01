@@ -36,4 +36,13 @@ LOCATION:Online
 URL:https://www.hackerearth.com/challenges/hackathon/google-operations-cen
  ter-codequest-full-stack-developer-specialist-2/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] Tata InnFuze 2027 — build window
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270201
+UID:hack-hackerearth-he-tata-innfuze-2027-window@hackathons-ics
+DESCRIPTION:Source: hackerearth
+LOCATION:Online
+URL:https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/
+END:VEVENT
 END:VCALENDAR

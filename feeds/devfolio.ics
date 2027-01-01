@@ -14,15 +14,6 @@ LOCATION:Online
 URL:https://skyvex.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NEW] UEC BuildFest Hackathon 2027 — build window
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20270116
-UID:hack-devfolio-devfolio-uec-buildfest-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://uec-buildfest.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NEW] Incursion of Coders -Hackathon (8 Hour) — build window
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -132,6 +123,15 @@ LOCATION:TBA
 URL:https://hacktu-8.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] CODERAVE 2.0 — build window
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+UID:hack-devfolio-devfolio-coderave-2-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:TBA
+URL:https://coderave-2.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] HACK2027 — build window
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270220
@@ -175,14 +175,5 @@ UID:hack-devfolio-devfolio-day-zero27-window@hackathons-ics
 DESCRIPTION:Source: devfolio
 LOCATION:TBA
 URL:https://day-zero27.devfolio.co
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NEW] CUREX 2K27  National-Level Hackathon — build window
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270328
-UID:hack-devfolio-devfolio-curex-2k27-window@hackathons-ics
-DESCRIPTION:Source: devfolio
-LOCATION:Online
-URL:https://curex-2k27.devfolio.co
 END:VEVENT
 END:VCALENDAR
