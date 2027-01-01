@@ -45,25 +45,6 @@ LOCATION:Online
 URL:https://devnovate.co/event/ai-unlocked-2k27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Genisys — build window
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270118
-UID:hack-devnovate-devnovate-6b223347b5b7166357829d73-window@hackathons-ic
- s
-DESCRIPTION:Source: devnovate
-LOCATION:VLTC\\\, MNIT JAIPUR
-URL:https://devnovate.co/event/genisys
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DEADLINE: Genisys registration
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-UID:hack-devnovate-devnovate-6b223347b5b7166357829d73-reg@hackathons-ics
-DESCRIPTION:Source: devnovate
-LOCATION:VLTC\\\, MNIT JAIPUR
-URL:https://devnovate.co/event/genisys
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Astronova — build window
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
@@ -165,6 +146,25 @@ LOCATION:Chennai Institute of Technology\\\, https://maps.app.goo.gl/d6rCg
  9uo63e3Ph1E8
 URL:https://devnovate.co/event/hackwithchennai-10-hackwithindia-x-microsof
  t-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] NeuraMorphix HackForge 2.0 — build window
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-window@hackathons-ic
+ s
+DESCRIPTION:Source: devnovate
+LOCATION:Chennai
+URL:https://devnovate.co/event/neuramorphix-hackforge-20
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NEW] DEADLINE: NeuraMorphix HackForge 2.0 registration
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+UID:hack-devnovate-devnovate-6b112c2e662a91d009d7ba65-reg@hackathons-ics
+DESCRIPTION:Source: devnovate
+LOCATION:Chennai
+URL:https://devnovate.co/event/neuramorphix-hackforge-20
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:XPLOITX 2.0 International Cybersecurity CTF 2027 — build window

@@ -14,6 +14,15 @@ LOCATION:Online
 URL:https://skyvex.devfolio.co
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NEW] UEC BuildFest Hackathon 2027 — build window
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270116
+UID:hack-devfolio-devfolio-uec-buildfest-window@hackathons-ics
+DESCRIPTION:Source: devfolio
+LOCATION:Online
+URL:https://uec-buildfest.devfolio.co
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NEW] Incursion of Coders -Hackathon (8 Hour) — build window
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
