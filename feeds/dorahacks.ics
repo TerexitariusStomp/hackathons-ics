@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hackathon Megaplan — dorahacks
 BEGIN:VEVENT
-SUMMARY:Stellar Hacks: Full Orbit — build window
-DTSTART:20261210T160000Z
-DTEND:20270101T170000Z
-UID:hack-dorahacks-stellar-hacks-full-orbit-window@hackathons-ics
-DESCRIPTION:Tags: web3 · Source: dorahacks
-LOCATION:Online
-URL:https://dorahacks.io/hackathon/stellar-hacks-full-orbit
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bytex Open-Source Trading Engine Hackathon — build window
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270107

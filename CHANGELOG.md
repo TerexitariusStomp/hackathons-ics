@@ -1,3 +1,26 @@
+## 2027-01-02
+
+### Added (4)
+- devfolio-devfolio-uec-buildfest
+- devnovate-devnovate-6b112c2e662a91d009d7ba65
+- hack2skill-h2s-6aed817f31468ea8310e45e5
+- unstop-unstop-1862324
+
+### Removed (8)
+- devnovate-devnovate-6b34bdca96ad7be404e68d80
+- dorahacks-stellar-hacks-full-orbit
+- unstop-unstop-1852166
+- unstop-unstop-1857225
+- unstop-unstop-1868404
+- unstop-unstop-1880095
+- unstop-unstop-1896177
+- unstop-unstop-1906321
+
+### Source health
+- EMPTY colosseum (0 events)
+- EMPTY ethstars (0 events)
+
+
 ## 2027-01-01
 
 ### Added (14)
